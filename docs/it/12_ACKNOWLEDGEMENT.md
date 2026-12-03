@@ -2,7 +2,9 @@
 
 La funzione è disabilitata per default e ha una sezione autonoma nel form. Il docente inserisce testo formattato e sceglie “in qualsiasi momento” oppure “dopo l’ultimo secondo”. L’hash versione include testo, formato e modalità.
 
-La conferma usa un form POST con `sesskey`. La modalità fine video è verificata due volte: il player abilita i controlli dopo il salvataggio del segmento finale e il server controlla il progresso persistito con tolleranza di un secondo. Un POST manuale non aggira il controllo server.
+Quando la visione raggiunge la durata impostata dal docente, il player invia subito il segmento a Moodle. Se il tratto salvato copre quel punto, la casella diventa disponibile anche mentre scorrono i titoli di coda. Lo studente deve spuntarla e inviare la conferma. Al termine naturale del video si applica la tolleranza di un secondo. Il server verifica nuovamente il progresso salvato quando riceve il form POST con `sesskey`.
+
+Se è attiva la pausa rigida per perdita di focus, una nuova conferma a fine video richiede un intervallo di visione salvato che raggiunga l’ultimo secondo. La sola posizione di ripresa del player non abilita la conferma. Le conferme già registrate conservano l’hash originale della dichiarazione.
 
 `videotrack_acknowledge` salva utente/attività, hash, versione attività, data e fotografia immutabile di secondi/percentuale. I record storici senza fotografia sono “non disponibili”, non zero. Cambiare testo/modalità richiede una nuova conferma corrente.
 

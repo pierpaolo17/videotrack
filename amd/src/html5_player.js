@@ -23,8 +23,9 @@ define([
     'mod_videotrack/core/player/forum',
     'mod_videotrack/core/player/timed_text',
     'mod_videotrack/core/player/focus_guard',
+    'mod_videotrack/core/player/acknowledgement',
     'mod_videotrack/core/debug'
-], function(Log, Api, Adapter, Utils, Ui, Progress, State, Reactions, Tracker, PlayerCore, Forum, TimedText, FocusGuard, Debug) {
+], function(Log, Api, Adapter, Utils, Ui, Progress, State, Reactions, Tracker, PlayerCore, Forum, TimedText, FocusGuard, Acknowledgement, Debug) {
     'use strict';
 
 
@@ -395,7 +396,12 @@ define([
             errorMessage: 'html5-player-event',
             requestScope: state.ajaxRequestScope,
             wallclockstart: wallclockstart
-        }).then(updateProgress);
+        }).then(function(response) {
+            if (response && response.accepted === true) {
+                Acknowledgement.confirmCoverage(config, response.intervaljson, false);
+            }
+            return updateProgress(response);
+        });
     }
 
     function hasMedia(capability) {
@@ -486,6 +492,9 @@ define([
 
     function startHeartbeat() {
         Tracker.startPolling(state, function() {
+            if (focusGuard) {
+                focusGuard.checkStrictFocus();
+            }
             Tracker.runHeartbeat({
                 state: state,
                 heartbeatInterval: HEARTBEAT_INTERVAL,
@@ -1102,8 +1111,8 @@ define([
 
     function attachTrackingEvents() {
         media.addEventListener('play', function() {
-            if (focusGuard) {
-                focusGuard.setPlaying(true);
+            if (focusGuard && !focusGuard.setPlaying(true)) {
+                return;
             }
             state.ended = false;
             markHTML5PlaybackObserved();
@@ -1151,7 +1160,10 @@ define([
             state.ended = true;
             stopHeartbeat();
             closeSegment('ended').then(function() {
-                Ui.notifyVideoEnded();
+                if (!focusGuard || focusGuard.mayAnnounceEnd(getMaxWatchedFromIntervals(state.intervaljson))) {
+                    Acknowledgement.confirmCoverage(config, state.intervaljson, true);
+                    Ui.notifyVideoEnded();
+                }
             });
             setReactionButtons(false); // Keep learner controls available while recording the ended state.
         });
@@ -1197,6 +1209,12 @@ define([
         });
 
         media.addEventListener('timeupdate', function() {
+            if (focusGuard) {
+                focusGuard.checkStrictFocus();
+            }
+            if (state.focusSuspended) {
+                return;
+            }
             if (document.hidden) {
                 return;
             }
@@ -1221,6 +1239,7 @@ define([
             Tracker.syncTime(state, current, rate);
             markAllowedForwardTime(current);
             Progress.updateLiveProgress(state, current, Utils, PlayerCore, Log);
+            Acknowledgement.observe(config, state, current, saveSegment);
             if (Tracker.shouldStopReplay(state, current)) {
                 Adapter.pause(function() {
                     return media.pause();
@@ -1514,6 +1533,7 @@ define([
             config: config,
             state: state,
             getCurrentTime: getCurrentVideoTime,
+            saveSegment: saveSegment,
             pause: function() {
                 return media ? media.pause() : null;
             },

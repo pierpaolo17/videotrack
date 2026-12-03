@@ -120,6 +120,9 @@ $acknowledgementrecord = $islearner
 $acknowledgementrequiresend = \mod_videotrack\local\acknowledgement::requires_video_end($videotrack);
 $acknowledgementcanconfirm = $islearner
     && \mod_videotrack\local\acknowledgement::can_confirm($videotrack, $state ?: null);
+$acknowledgementpending = $islearner && !isguestuser()
+    && \mod_videotrack\local\acknowledgement::is_enabled($videotrack)
+    && $acknowledgementrequiresend && !$acknowledgementrecord && !$acknowledgementcanconfirm;
 $reactionfeatureenabled = !empty($videotrack->reactionsenabled);
 $hasactivereactions = $reactionfeatureenabled && !empty($reactions);
 $showreactioncontrols = !isguestuser() && $hasactivereactions;
@@ -279,6 +282,7 @@ $playerconfig = [
     'requiredpercent'        => (int)$videotrack->completionpercent,
     'origin'                 => (string)$CFG->wwwroot,
     'trackingenabled'        => $islearner,
+    'ackendpending'          => $acknowledgementpending,
     'reactionsenabled'       => $islearner && $hasactivereactions,
     'studentnotesenabled'    => $islearner && !empty($videotrack->studentnotesenabled),
     'bookmarksenabled'       => $islearner && !empty($videotrack->bookmarksenabled),
@@ -438,14 +442,7 @@ if ($source === 'vimeo') {
 } else {
     $PAGE->requires->js_call_amd('mod_videotrack/player', 'init', [['configid' => $playerconfigid]]);
 }
-if (
-    \mod_videotrack\local\acknowledgement::is_enabled($videotrack)
-    && $acknowledgementrequiresend
-    && !$acknowledgementrecord
-    && !$acknowledgementcanconfirm
-    && !isguestuser()
-    && $islearner
-) {
+if ($acknowledgementpending) {
     $PAGE->requires->js_call_amd('mod_videotrack/core/player/acknowledgement', 'init', [[
         'formid' => 'videotrack-acknowledgement-form',
         'checkboxid' => 'id_ackconfirm',

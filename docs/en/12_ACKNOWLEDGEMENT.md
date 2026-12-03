@@ -2,7 +2,9 @@
 
 The feature is disabled by default and has a dedicated activity-form section. The teacher supplies formatted text and selects “any time” or “after the final video second”. The current version hash includes text, format and timing.
 
-Confirmation uses a normal POST form with `sesskey`. “Final second” mode is enforced twice: the player enables controls after the end segment is saved, and the server checks persisted progress with a one-second tolerance. Manual POST cannot bypass the server check.
+When playback reaches the duration set by the teacher, the player immediately sends the viewing segment to Moodle. If the saved interval covers that point, the checkbox becomes available while any remaining credits continue to play. The learner must select it and submit the confirmation. The one-second tolerance applies at the natural media end. The server checks saved progress again on form submission using `sesskey`.
+
+With strict focus pausing in effect, a new end-gated confirmation requires a saved viewing interval that reaches the final second. The player’s last resume position alone cannot enable confirmation. Existing confirmations remain valid under the original statement hash.
 
 `videotrack_acknowledge` stores the user/activity ids, statement hash, activity version, confirmation time and immutable viewed-seconds/percentage snapshot. Older records without snapshots are reported as unavailable, not zero. A text/timing change requires a new current confirmation.
 

@@ -1,4 +1,8 @@
-# Documentation audit — 1.8.0 / 2026-11-30
+# Documentation audit — 1.8.1 / 2026-12-03
+
+VideoTrack **1.8.1** (`2026120300`). Strict focus handling and end-gated acknowledgement are described in [the changelog](../../CHANGELOG.md).
+
+## Documentation audit — 1.8.0 / 2026-11-30
 
 VideoTrack **1.8.0** (`2026113000`).
 

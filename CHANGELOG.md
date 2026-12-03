@@ -1,5 +1,16 @@
 # VideoTrack changelog
 
+## 1.8.1 - 2026-12-03
+
+- Pause strict-policy learner playback when the document loses focus beyond the configured grace period,
+  including when a provider iframe retains keyboard focus on a second monitor. Hidden tabs pause immediately.
+- Close the active viewing segment at suspension and cancel pending playback starts. Returning focus
+  allows the learner to resume. End-gated acknowledgement requires saved coverage in the final second
+  for learners subject to strict focus pausing.
+- Save progress when playback reaches the duration set by the teacher. An accepted interval covering
+  that point enables the acknowledgement while any remaining credits continue to play.
+- Existing acknowledgements, completion records and viewing history require no migration or recalculation.
+
 ## 1.8.0 - 2026-11-30
 
 ### Consolidate 1.7.275 as the first 1.8 release

@@ -1,4 +1,8 @@
-# Audit documentazione — 1.8.0 / 2026-11-30
+# Audit documentazione — 1.8.1 / 2026-12-03
+
+VideoTrack **1.8.1** (`2026120300`). La [cronologia](../../CHANGELOG.md) descrive la correzione della pausa per perdita di focus e della presa visione a fine video.
+
+## Audit documentazione — 1.8.0 / 2026-11-30
 
 VideoTrack **1.8.0** (`2026113000`).
 

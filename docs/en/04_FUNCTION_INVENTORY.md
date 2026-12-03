@@ -1,8 +1,8 @@
 # Function inventory
 
-Generated from the VideoTrack 1.8.0 source tree. PHP entries include named functions and methods; AMD entries include named declarations, assigned function expressions and object-method functions.
+Generated from the VideoTrack 1.8.1 source tree. PHP entries include named functions and methods; AMD entries include named declarations, assigned function expressions and object-method functions.
 
-**PHP functions/methods:** 1639 (1632 distributed and 7 repository-only CI helpers). **Named AMD callables:** 668.
+**PHP functions/methods:** 1639 (1632 distributed and 7 repository-only CI helpers). **Named AMD callables:** 677.
 
 | Location | Callable | Responsibility |
 |---|---|---|
@@ -126,7 +126,10 @@ Generated from the VideoTrack 1.8.0 source tree. PHP entries include named funct
 | `amd/src/core/player.js:206` | `installBookmarkHandler` | Named callable `installBookmarkHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/core/player.js:219` | `removePoster` | Named callable `removePoster` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/core/player.js:229` | `getPlayerShell` | Named callable `getPlayerShell` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/acknowledgement.js:17` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/acknowledgement.js:20` | `observe` | Save the active segment at the configured end. |
+| `amd/src/core/player/acknowledgement.js:49` | `confirmCoverage` | Enable acknowledgement when saved coverage reaches the configured end. |
+| `amd/src/core/player/acknowledgement.js:79` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/acknowledgement.js:88` | `enable` | Enable the acknowledgement form controls. |
 | `amd/src/core/player/bookmarks.js:10` | `resolveBookmarkTime` | Named callable `resolveBookmarkTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/core/player/bookmarks.js:19` | `appendRow` | Named callable `appendRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/core/player/bookmarks.js:77` | `installHandler` | Named callable `installHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
@@ -135,24 +138,30 @@ Generated from the VideoTrack 1.8.0 source tree. PHP entries include named funct
 | `amd/src/core/player/bookmarks.js:117` | `saveHandler` | Named callable `saveHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/core/player/bookmarks.js:172` | `listHandler` | Named callable `listHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/core/player/bookmarks.js:219` | `cleanup` | Named callable `cleanup` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:26` | `randomInteger` | Named callable `randomInteger` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:43` | `create` | Named callable `create` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:64` | `currentTime` | Named callable `currentTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:84` | `record` | Named callable `record` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:106` | `clearRandomTimer` | Named callable `clearRandomTimer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:114` | `clearBlurTimer` | Named callable `clearBlurTimer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:126` | `showMessage` | Named callable `showMessage` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:138` | `pausePlayback` | Named callable `pausePlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:156` | `scheduleRandomPause` | Named callable `scheduleRandomPause` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:180` | `noteAction` | Named callable `noteAction` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:193` | `setPlaying` | Named callable `setPlaying` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:206` | `noteProgress` | Named callable `noteProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:228` | `applyPictureInPicturePolicy` | Named callable `applyPictureInPicturePolicy` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:259` | `onVisibilityChange` | Named callable `onVisibilityChange` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:274` | `onWindowFocus` | Named callable `onWindowFocus` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:278` | `onWindowBlur` | Named callable `onWindowBlur` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:310` | `onShellInteraction` | Named callable `onShellInteraction` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/core/player/focus_guard.js:335` | `destroy` | Named callable `destroy` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:27` | `randomInteger` | Named callable `randomInteger` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:44` | `create` | Named callable `create` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:73` | `currentTime` | Named callable `currentTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:93` | `record` | Named callable `record` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:115` | `clearRandomTimer` | Named callable `clearRandomTimer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:123` | `clearBlurTimer` | Named callable `clearBlurTimer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:135` | `showMessage` | Named callable `showMessage` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:147` | `pausePlayback` | Named callable `pausePlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:165` | `clearDeadline` | Cancel the pending window-focus deadline. |
+| `amd/src/core/player/focus_guard.js:173` | `hasDocumentFocus` | Check document and embedded frame focus. |
+| `amd/src/core/player/focus_guard.js:182` | `suspend` | Stop recording and pause playback. |
+| `amd/src/core/player/focus_guard.js:217` | `startDeadline` | Start the configured grace period once. |
+| `amd/src/core/player/focus_guard.js:230` | `checkStrictFocus` | Check sustained focus loss during playback. |
+| `amd/src/core/player/focus_guard.js:258` | `mayAnnounceEnd` | Check persisted end coverage for the player notification. |
+| `amd/src/core/player/focus_guard.js:264` | `scheduleRandomPause` | Named callable `scheduleRandomPause` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:288` | `noteAction` | Named callable `noteAction` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:302` | `setPlaying` | Named callable `setPlaying` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:335` | `noteProgress` | Named callable `noteProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:357` | `applyPictureInPicturePolicy` | Named callable `applyPictureInPicturePolicy` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:388` | `onVisibilityChange` | Named callable `onVisibilityChange` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:407` | `onWindowFocus` | Named callable `onWindowFocus` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:412` | `onWindowBlur` | Named callable `onWindowBlur` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:444` | `onShellInteraction` | Named callable `onShellInteraction` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/core/player/focus_guard.js:469` | `destroy` | Named callable `destroy` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/core/player/forum.js:19` | `resolveForumTime` | Named AMD callable `resolveForumTime`; see JSDoc and callers for the current contract. |
 | `amd/src/core/player/forum.js:34` | `install` | Named callable `install` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/core/player/forum.js:43` | `setBusy` | Named callable `setBusy` in the module; see its JSDoc and callers for parameter and side-effect details. |
@@ -385,168 +394,168 @@ Generated from the VideoTrack 1.8.0 source tree. PHP entries include named funct
 | `amd/src/form/duration.js:728` | `run` | Named callable `run` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/form/duration.js:741` | `sourceChanged` | Named callable `sourceChanged` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/form/duration.js:786` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:56` | `resolveConfig` | Named callable `resolveConfig` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:67` | `uuid` | Named callable `uuid` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:71` | `safeNumber` | Named callable `safeNumber` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:76` | `getMaxWatchedFromIntervals` | Named callable `getMaxWatchedFromIntervals` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:99` | `resolveResumePosition` | Named AMD callable `resolveResumePosition`; see JSDoc and callers for the current contract. |
-| `amd/src/html5_player.js:111` | `markAllowedForwardTime` | Named callable `markAllowedForwardTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:115` | `getAllowedForwardLimit` | Named callable `getAllowedForwardLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:120` | `normaliseControls` | Named callable `normaliseControls` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:139` | `getConfiguredMaxPlaybackRate` | Named callable `getConfiguredMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:150` | `getPlaybackRatePenalty` | Named callable `getPlaybackRatePenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:158` | `getNaturalPlaybackTolerance` | Named callable `getNaturalPlaybackTolerance` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:166` | `setSpeedButtonState` | Named callable `setSpeedButtonState` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:176` | `writePlaybackRate` | Named callable `writePlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:187` | `enforceMaxPlaybackRate` | Named callable `enforceMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:205` | `getBlockedSeekPlaybackRate` | Named callable `getBlockedSeekPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:214` | `applyBlockedSeekPenalty` | Named callable `applyBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:218` | `retryBlockedSeekPenalty` | Named callable `retryBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:231` | `markHTML5PlaybackObserved` | Named callable `markHTML5PlaybackObserved` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:235` | `resolveHTML5SeekWasPlaying` | Named callable `resolveHTML5SeekWasPlaying` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:240` | `playHTML5AfterSeek` | Named callable `playHTML5AfterSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:245` | `attempt` | Named callable `attempt` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:289` | `scheduleBlockedSeekResume` | Named callable `scheduleBlockedSeekResume` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:301` | `finishProgrammaticSeek` | Named callable `finishProgrammaticSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:314` | `scheduleProgrammaticSeekFallback` | Named callable `scheduleProgrammaticSeekFallback` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:325` | `rotatePlayingSegmentForSeek` | Named AMD callable `rotatePlayingSegmentForSeek`; see JSDoc and callers for the current contract. |
-| `amd/src/html5_player.js:338` | `startProgrammaticSeek` | Named callable `startProgrammaticSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:346` | `blockForwardSeek` | Named callable `blockForwardSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:391` | `saveSegment` | Named callable `saveSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:401` | `hasMedia` | Named callable `hasMedia` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:408` | `saveCurrentProgress` | Named callable `saveCurrentProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:418` | `updateProgress` | Named callable `updateProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:429` | `resolveReactionTime` | Named callable `resolveReactionTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:438` | `isDefinitiveReactionFailure` | Named callable `isDefinitiveReactionFailure` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:452` | `removeReactionRow` | Named callable `removeReactionRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:460` | `startSegment` | Named callable `startSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:479` | `closeSegment` | Named callable `closeSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:487` | `startHeartbeat` | Named callable `startHeartbeat` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:492` | `getCurrentTime` | Named callable `getCurrentTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:496` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:499` | `shouldSkip` | Named callable `shouldSkip` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:507` | `stopHeartbeat` | Named callable `stopHeartbeat` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:511` | `showResumeNotice` | Named callable `showResumeNotice` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:524` | `replayHTML5Fragment` | Named callable `replayHTML5Fragment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:539` | `installGlobalListeners` | Named callable `installGlobalListeners` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:543` | `onVisible` | Tracking continuity/recovery callable; see source contract and regression tests. |
-| `amd/src/html5_player.js:560` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:561` | `sendBeacon` | Named callable `sendBeacon` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:564` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:566` | `sendSegment` | Named callable `sendSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:576` | `handleReplayClick` | Named callable `handleReplayClick` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:600` | `buildPlayer` | Named callable `buildPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:690` | `formatElapsedTime` | Named callable `formatElapsedTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:706` | `updateElapsedDisplays` | Named callable `updateElapsedDisplays` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:717` | `buildControlBar` | Named callable `buildControlBar` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:943` | `updatePipPressed` | Named callable `updatePipPressed` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:953` | `cleanupPipHandler` | Named callable `cleanupPipHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:971` | `updateFullscreenPressed` | Named callable `updateFullscreenPressed` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:974` | `cleanupFullscreenHandler` | Named callable `cleanupFullscreenHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1090` | `makeBtn` | Named callable `makeBtn` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1103` | `attachTrackingEvents` | Named callable `attachTrackingEvents` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1247` | `setReactionButtons` | Named callable `setReactionButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1252` | `announceReactionUnavailable` | Named callable `announceReactionUnavailable` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1260` | `installReactionHandler` | Named callable `installReactionHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1264` | `appendReactionRow` | Named callable `appendReactionRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1334` | `reactionKeydownHandler` | Named callable `reactionKeydownHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1343` | `reactionClickHandler` | Named callable `reactionClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1477` | `cleanupReactionRootHandlers` | Named callable `cleanupReactionRootHandlers` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1493` | `getCurrentVideoTime` | Named callable `getCurrentVideoTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1504` | `getInteractionVideoTime` | Named AMD callable `getInteractionVideoTime`; see JSDoc and callers for the current contract. |
-| `amd/src/html5_player.js:1512` | `initialiseFocusGuard` | Named callable `initialiseFocusGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1517` | `pause` | Named callable `pause` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1520` | `showMessage` | Named callable `showMessage` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1529` | `installNotesToggle` | Named callable `installNotesToggle` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1538` | `installNoteHandler` | Named callable `installNoteHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1553` | `installBookmarkHandler` | Named callable `installBookmarkHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1571` | `navigateTimedText` | Named callable `navigateTimedText` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1592` | `installPosterHandler` | Named callable `installPosterHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1596` | `removePoster` | Named callable `removePoster` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1601` | `posterClickHandler` | Named callable `posterClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1616` | `_posterPlayListener` | Named AMD callable `_posterPlayListener`; see JSDoc and callers for the current contract. |
-| `amd/src/html5_player.js:1621` | `_posterCleanup` | Named AMD callable `_posterCleanup`; see JSDoc and callers for the current contract. |
-| `amd/src/html5_player.js:1639` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/html5_player.js:1674` | `getDuration` | Named callable `getDuration` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:42` | `resolveConfig` | Named callable `resolveConfig` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:53` | `uuid` | Named callable `uuid` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:57` | `loadApi` | Named callable `loadApi` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:63` | `onYouTubeIframeAPIReady` | Named AMD callable `onYouTubeIframeAPIReady`; see JSDoc and callers for the current contract. |
-| `amd/src/player.js:75` | `updateProgress` | Named callable `updateProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:86` | `resolveReactionTime` | Named callable `resolveReactionTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:102` | `updateIntervalBar` | Named callable `updateIntervalBar` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:106` | `updateLiveIntervalBar` | Named callable `updateLiveIntervalBar` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:110` | `markAllowedForwardTime` | Named callable `markAllowedForwardTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:115` | `getAllowedForwardLimit` | Named callable `getAllowedForwardLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:119` | `isForwardTargetAlreadyWatched` | Named callable `isForwardTargetAlreadyWatched` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:124` | `isNormalForwardPlayback` | Named callable `isNormalForwardPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:136` | `isForwardSeekRecoveryPlayback` | Named callable `isForwardSeekRecoveryPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:141` | `resetForwardSeekRecovery` | Named callable `resetForwardSeekRecovery` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:153` | `getMaxWatchedFromIntervals` | Named callable `getMaxWatchedFromIntervals` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:176` | `getResumeStorageKey` | Named callable `getResumeStorageKey` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:180` | `readStoredResumePosition` | Named callable `readStoredResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:192` | `rememberResumePosition` | Named callable `rememberResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:206` | `resolveResumePosition` | Named callable `resolveResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:220` | `initialiseKnownProgress` | Named callable `initialiseKnownProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:231` | `getBlockedSeekPlaybackRate` | Named callable `getBlockedSeekPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:240` | `blockForwardSeek` | Named callable `blockForwardSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:275` | `saveSegment` | Named callable `saveSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:285` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:289` | `saveCurrentProgress` | Named callable `saveCurrentProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:299` | `closeCurrentSegment` | Named callable `closeCurrentSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:306` | `getConfiguredMaxPlaybackRate` | Named callable `getConfiguredMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:320` | `getPlaybackRatePenalty` | Named callable `getPlaybackRatePenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:328` | `writePlaybackRate` | Named callable `writePlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:349` | `applyBlockedSeekPenalty` | Named callable `applyBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:353` | `retryBlockedSeekPenalty` | Named callable `retryBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:364` | `enforceMaxPlaybackRate` | Named callable `enforceMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:394` | `installPlaybackRateGuard` | Named callable `installPlaybackRateGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:405` | `cleanupPlaybackRateGuard` | Named callable `cleanupPlaybackRateGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:412` | `startCurrentSegment` | Named callable `startCurrentSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:433` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:434` | `shouldSkip` | Tracking continuity/recovery callable; see source contract and regression tests. |
-| `amd/src/player.js:442` | `setReactionButtons` | Named callable `setReactionButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:447` | `announceReactionUnavailable` | Named callable `announceReactionUnavailable` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:451` | `seekProgrammatically` | Named AMD callable `seekProgrammatically`; see JSDoc and callers for the current contract. |
-| `amd/src/player.js:472` | `replayFragment` | Named callable `replayFragment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:485` | `handleSeekByPolling` | Named callable `handleSeekByPolling` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:605` | `onPlayerStateChange` | Named callable `onPlayerStateChange` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:654` | `showResumeNotice` | Named callable `showResumeNotice` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:661` | `installGlobalListeners` | Named callable `installGlobalListeners` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:665` | `onVisible` | Tracking continuity/recovery callable; see source contract and regression tests. |
-| `amd/src/player.js:683` | `onHidden` | Named callable `onHidden` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:686` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:687` | `sendBeacon` | Named callable `sendBeacon` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:690` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:692` | `sendSegment` | Named callable `sendSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:708` | `reactionKeydownHandler` | Named callable `reactionKeydownHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:717` | `reactionClickHandler` | Named callable `reactionClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:844` | `cleanupReactionRootHandlers` | Named callable `cleanupReactionRootHandlers` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:863` | `appendReactionRow` | Named callable `appendReactionRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:939` | `buildPlayer` | Named callable `buildPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:967` | `onReady` | Named callable `onReady` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:999` | `onPlaybackRateChange` | Named callable `onPlaybackRateChange` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1002` | `onAutoplayBlocked` | Named callable `onAutoplayBlocked` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1016` | `removeNotice` | Named callable `removeNotice` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1034` | `onError` | Named callable `onError` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1050` | `buildYouTubeSkipButtons` | Named callable `buildYouTubeSkipButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1122` | `getCurrentVideoTime` | Named callable `getCurrentVideoTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1133` | `getInteractionVideoTime` | Named AMD callable `getInteractionVideoTime`; see JSDoc and callers for the current contract. |
-| `amd/src/player.js:1141` | `initialiseFocusGuard` | Named callable `initialiseFocusGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1146` | `pause` | Named callable `pause` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1149` | `showMessage` | Named callable `showMessage` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1166` | `installReactionHandler` | Named callable `installReactionHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1175` | `installNotesToggle` | Named callable `installNotesToggle` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1184` | `installNoteHandler` | Named callable `installNoteHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1199` | `installBookmarkHandler` | Named callable `installBookmarkHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1217` | `navigateTimedText` | Named callable `navigateTimedText` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1239` | `installPosterHandler` | Named callable `installPosterHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1243` | `removePoster` | Named callable `removePoster` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1248` | `posterClickHandler` | Named callable `posterClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1265` | `_posterPlayListener` | Named AMD callable `_posterPlayListener`; see JSDoc and callers for the current contract. |
-| `amd/src/player.js:1270` | `_posterCleanup` | Named AMD callable `_posterCleanup`; see JSDoc and callers for the current contract. |
-| `amd/src/player.js:1286` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/player.js:1323` | `getDuration` | Named callable `getDuration` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:57` | `resolveConfig` | Named callable `resolveConfig` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:68` | `uuid` | Named callable `uuid` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:72` | `safeNumber` | Named callable `safeNumber` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:77` | `getMaxWatchedFromIntervals` | Named callable `getMaxWatchedFromIntervals` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:100` | `resolveResumePosition` | Named AMD callable `resolveResumePosition`; see JSDoc and callers for the current contract. |
+| `amd/src/html5_player.js:112` | `markAllowedForwardTime` | Named callable `markAllowedForwardTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:116` | `getAllowedForwardLimit` | Named callable `getAllowedForwardLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:121` | `normaliseControls` | Named callable `normaliseControls` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:140` | `getConfiguredMaxPlaybackRate` | Named callable `getConfiguredMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:151` | `getPlaybackRatePenalty` | Named callable `getPlaybackRatePenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:159` | `getNaturalPlaybackTolerance` | Named callable `getNaturalPlaybackTolerance` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:167` | `setSpeedButtonState` | Named callable `setSpeedButtonState` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:177` | `writePlaybackRate` | Named callable `writePlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:188` | `enforceMaxPlaybackRate` | Named callable `enforceMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:206` | `getBlockedSeekPlaybackRate` | Named callable `getBlockedSeekPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:215` | `applyBlockedSeekPenalty` | Named callable `applyBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:219` | `retryBlockedSeekPenalty` | Named callable `retryBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:232` | `markHTML5PlaybackObserved` | Named callable `markHTML5PlaybackObserved` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:236` | `resolveHTML5SeekWasPlaying` | Named callable `resolveHTML5SeekWasPlaying` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:241` | `playHTML5AfterSeek` | Named callable `playHTML5AfterSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:246` | `attempt` | Named callable `attempt` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:290` | `scheduleBlockedSeekResume` | Named callable `scheduleBlockedSeekResume` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:302` | `finishProgrammaticSeek` | Named callable `finishProgrammaticSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:315` | `scheduleProgrammaticSeekFallback` | Named callable `scheduleProgrammaticSeekFallback` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:326` | `rotatePlayingSegmentForSeek` | Named AMD callable `rotatePlayingSegmentForSeek`; see JSDoc and callers for the current contract. |
+| `amd/src/html5_player.js:339` | `startProgrammaticSeek` | Named callable `startProgrammaticSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:347` | `blockForwardSeek` | Named callable `blockForwardSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:392` | `saveSegment` | Named callable `saveSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:407` | `hasMedia` | Named callable `hasMedia` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:414` | `saveCurrentProgress` | Named callable `saveCurrentProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:424` | `updateProgress` | Named callable `updateProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:435` | `resolveReactionTime` | Named callable `resolveReactionTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:444` | `isDefinitiveReactionFailure` | Named callable `isDefinitiveReactionFailure` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:458` | `removeReactionRow` | Named callable `removeReactionRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:466` | `startSegment` | Named callable `startSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:485` | `closeSegment` | Named callable `closeSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:493` | `startHeartbeat` | Named callable `startHeartbeat` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:501` | `getCurrentTime` | Named callable `getCurrentTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:505` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:508` | `shouldSkip` | Named callable `shouldSkip` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:516` | `stopHeartbeat` | Named callable `stopHeartbeat` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:520` | `showResumeNotice` | Named callable `showResumeNotice` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:533` | `replayHTML5Fragment` | Named callable `replayHTML5Fragment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:548` | `installGlobalListeners` | Named callable `installGlobalListeners` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:552` | `onVisible` | Tracking continuity/recovery callable; see source contract and regression tests. |
+| `amd/src/html5_player.js:569` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:570` | `sendBeacon` | Named callable `sendBeacon` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:573` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:575` | `sendSegment` | Named callable `sendSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:585` | `handleReplayClick` | Named callable `handleReplayClick` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:609` | `buildPlayer` | Named callable `buildPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:699` | `formatElapsedTime` | Named callable `formatElapsedTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:715` | `updateElapsedDisplays` | Named callable `updateElapsedDisplays` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:726` | `buildControlBar` | Named callable `buildControlBar` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:952` | `updatePipPressed` | Named callable `updatePipPressed` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:962` | `cleanupPipHandler` | Named callable `cleanupPipHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:980` | `updateFullscreenPressed` | Named callable `updateFullscreenPressed` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:983` | `cleanupFullscreenHandler` | Named callable `cleanupFullscreenHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1099` | `makeBtn` | Named callable `makeBtn` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1112` | `attachTrackingEvents` | Named callable `attachTrackingEvents` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1266` | `setReactionButtons` | Named callable `setReactionButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1271` | `announceReactionUnavailable` | Named callable `announceReactionUnavailable` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1279` | `installReactionHandler` | Named callable `installReactionHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1283` | `appendReactionRow` | Named callable `appendReactionRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1353` | `reactionKeydownHandler` | Named callable `reactionKeydownHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1362` | `reactionClickHandler` | Named callable `reactionClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1496` | `cleanupReactionRootHandlers` | Named callable `cleanupReactionRootHandlers` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1512` | `getCurrentVideoTime` | Named callable `getCurrentVideoTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1523` | `getInteractionVideoTime` | Named AMD callable `getInteractionVideoTime`; see JSDoc and callers for the current contract. |
+| `amd/src/html5_player.js:1531` | `initialiseFocusGuard` | Named callable `initialiseFocusGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1537` | `pause` | Named callable `pause` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1540` | `showMessage` | Named callable `showMessage` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1549` | `installNotesToggle` | Named callable `installNotesToggle` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1558` | `installNoteHandler` | Named callable `installNoteHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1573` | `installBookmarkHandler` | Named callable `installBookmarkHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1591` | `navigateTimedText` | Named callable `navigateTimedText` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1612` | `installPosterHandler` | Named callable `installPosterHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1616` | `removePoster` | Named callable `removePoster` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1621` | `posterClickHandler` | Named callable `posterClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1636` | `_posterPlayListener` | Named AMD callable `_posterPlayListener`; see JSDoc and callers for the current contract. |
+| `amd/src/html5_player.js:1641` | `_posterCleanup` | Named AMD callable `_posterCleanup`; see JSDoc and callers for the current contract. |
+| `amd/src/html5_player.js:1659` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/html5_player.js:1694` | `getDuration` | Named callable `getDuration` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:43` | `resolveConfig` | Named callable `resolveConfig` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:54` | `uuid` | Named callable `uuid` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:58` | `loadApi` | Named callable `loadApi` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:64` | `onYouTubeIframeAPIReady` | Named AMD callable `onYouTubeIframeAPIReady`; see JSDoc and callers for the current contract. |
+| `amd/src/player.js:76` | `updateProgress` | Named callable `updateProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:87` | `resolveReactionTime` | Named callable `resolveReactionTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:103` | `updateIntervalBar` | Named callable `updateIntervalBar` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:107` | `updateLiveIntervalBar` | Named callable `updateLiveIntervalBar` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:111` | `markAllowedForwardTime` | Named callable `markAllowedForwardTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:116` | `getAllowedForwardLimit` | Named callable `getAllowedForwardLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:120` | `isForwardTargetAlreadyWatched` | Named callable `isForwardTargetAlreadyWatched` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:125` | `isNormalForwardPlayback` | Named callable `isNormalForwardPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:137` | `isForwardSeekRecoveryPlayback` | Named callable `isForwardSeekRecoveryPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:142` | `resetForwardSeekRecovery` | Named callable `resetForwardSeekRecovery` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:154` | `getMaxWatchedFromIntervals` | Named callable `getMaxWatchedFromIntervals` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:177` | `getResumeStorageKey` | Named callable `getResumeStorageKey` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:181` | `readStoredResumePosition` | Named callable `readStoredResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:193` | `rememberResumePosition` | Named callable `rememberResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:207` | `resolveResumePosition` | Named callable `resolveResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:221` | `initialiseKnownProgress` | Named callable `initialiseKnownProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:232` | `getBlockedSeekPlaybackRate` | Named callable `getBlockedSeekPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:241` | `blockForwardSeek` | Named callable `blockForwardSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:276` | `saveSegment` | Named callable `saveSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:291` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:295` | `saveCurrentProgress` | Named callable `saveCurrentProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:305` | `closeCurrentSegment` | Named callable `closeCurrentSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:312` | `getConfiguredMaxPlaybackRate` | Named callable `getConfiguredMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:326` | `getPlaybackRatePenalty` | Named callable `getPlaybackRatePenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:334` | `writePlaybackRate` | Named callable `writePlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:355` | `applyBlockedSeekPenalty` | Named callable `applyBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:359` | `retryBlockedSeekPenalty` | Named callable `retryBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:370` | `enforceMaxPlaybackRate` | Named callable `enforceMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:400` | `installPlaybackRateGuard` | Named callable `installPlaybackRateGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:411` | `cleanupPlaybackRateGuard` | Named callable `cleanupPlaybackRateGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:418` | `startCurrentSegment` | Named callable `startCurrentSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:439` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:440` | `shouldSkip` | Tracking continuity/recovery callable; see source contract and regression tests. |
+| `amd/src/player.js:448` | `setReactionButtons` | Named callable `setReactionButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:453` | `announceReactionUnavailable` | Named callable `announceReactionUnavailable` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:457` | `seekProgrammatically` | Named AMD callable `seekProgrammatically`; see JSDoc and callers for the current contract. |
+| `amd/src/player.js:478` | `replayFragment` | Named callable `replayFragment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:491` | `handleSeekByPolling` | Named callable `handleSeekByPolling` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:620` | `onPlayerStateChange` | Named callable `onPlayerStateChange` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:672` | `showResumeNotice` | Named callable `showResumeNotice` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:679` | `installGlobalListeners` | Named callable `installGlobalListeners` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:683` | `onVisible` | Tracking continuity/recovery callable; see source contract and regression tests. |
+| `amd/src/player.js:701` | `onHidden` | Named callable `onHidden` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:704` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:705` | `sendBeacon` | Named callable `sendBeacon` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:708` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:710` | `sendSegment` | Named callable `sendSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:726` | `reactionKeydownHandler` | Named callable `reactionKeydownHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:735` | `reactionClickHandler` | Named callable `reactionClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:862` | `cleanupReactionRootHandlers` | Named callable `cleanupReactionRootHandlers` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:881` | `appendReactionRow` | Named callable `appendReactionRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:957` | `buildPlayer` | Named callable `buildPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:985` | `onReady` | Named callable `onReady` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1017` | `onPlaybackRateChange` | Named callable `onPlaybackRateChange` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1020` | `onAutoplayBlocked` | Named callable `onAutoplayBlocked` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1034` | `removeNotice` | Named callable `removeNotice` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1052` | `onError` | Named callable `onError` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1068` | `buildYouTubeSkipButtons` | Named callable `buildYouTubeSkipButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1140` | `getCurrentVideoTime` | Named callable `getCurrentVideoTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1151` | `getInteractionVideoTime` | Named AMD callable `getInteractionVideoTime`; see JSDoc and callers for the current contract. |
+| `amd/src/player.js:1159` | `initialiseFocusGuard` | Named callable `initialiseFocusGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1165` | `pause` | Named callable `pause` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1168` | `showMessage` | Named callable `showMessage` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1185` | `installReactionHandler` | Named callable `installReactionHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1194` | `installNotesToggle` | Named callable `installNotesToggle` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1203` | `installNoteHandler` | Named callable `installNoteHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1218` | `installBookmarkHandler` | Named callable `installBookmarkHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1236` | `navigateTimedText` | Named callable `navigateTimedText` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1258` | `installPosterHandler` | Named callable `installPosterHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1262` | `removePoster` | Named callable `removePoster` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1267` | `posterClickHandler` | Named callable `posterClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1284` | `_posterPlayListener` | Named AMD callable `_posterPlayListener`; see JSDoc and callers for the current contract. |
+| `amd/src/player.js:1289` | `_posterCleanup` | Named AMD callable `_posterCleanup`; see JSDoc and callers for the current contract. |
+| `amd/src/player.js:1305` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/player.js:1342` | `getDuration` | Named callable `getDuration` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/presets.js:29` | `cssEscape` | Named callable `cssEscape` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/presets.js:36` | `queryByName` | Named callable `queryByName` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/presets.js:43` | `findPicker` | Named callable `findPicker` in the module; see its JSDoc and callers for parameter and side-effect details. |
@@ -565,122 +574,122 @@ Generated from the VideoTrack 1.8.0 source tree. PHP entries include named funct
 | `amd/src/report.js:55` | `initialiseExportFormat` | Named callable `initialiseExportFormat` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/report.js:61` | `update` | Named callable `update` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `amd/src/report.js:80` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:56` | `resolveConfig` | Named callable `resolveConfig` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:67` | `uuid` | Named callable `uuid` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:72` | `saveSegment` | Named callable `saveSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:82` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:86` | `saveCurrentProgress` | Named callable `saveCurrentProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:96` | `updateProgress` | Named callable `updateProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:107` | `resolveReactionTime` | Named callable `resolveReactionTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:116` | `updateLiveIntervalBar` | Named callable `updateLiveIntervalBar` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:120` | `markAllowedForwardTime` | Named callable `markAllowedForwardTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:125` | `getAllowedForwardLimit` | Named callable `getAllowedForwardLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:129` | `getBlockedForwardGuardLimit` | Named callable `getBlockedForwardGuardLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:139` | `getBlockedForwardRecoveryLimit` | Named callable `getBlockedForwardRecoveryLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:153` | `isBlockedForwardRecoveryPlayback` | Named callable `isBlockedForwardRecoveryPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:158` | `isVimeoForwardTimeBlocked` | Named callable `isVimeoForwardTimeBlocked` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:164` | `markVimeoProgrammaticSeek` | Named callable `markVimeoProgrammaticSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:170` | `clearVimeoProgrammaticSeekTarget` | Named callable `clearVimeoProgrammaticSeekTarget` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:175` | `consumeVimeoProgrammaticSeek` | Named callable `consumeVimeoProgrammaticSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:190` | `isNormalForwardPlayback` | Named callable `isNormalForwardPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:202` | `isForwardSeekRecoveryPlayback` | Named callable `isForwardSeekRecoveryPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:207` | `resetForwardSeekRecovery` | Named callable `resetForwardSeekRecovery` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:221` | `getMaxWatchedFromIntervals` | Named callable `getMaxWatchedFromIntervals` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:243` | `isVimeoBackwardSeekAllowed` | Named callable `isVimeoBackwardSeekAllowed` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:249` | `isReplaySeekActive` | Named callable `isReplaySeekActive` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:253` | `getRecentVimeoUserSeek` | Named callable `getRecentVimeoUserSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:262` | `clearRecentVimeoUserSeek` | Named callable `clearRecentVimeoUserSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:266` | `markVimeoPlaybackObserved` | Named callable `markVimeoPlaybackObserved` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:270` | `resolveVimeoSeekWasPlaying` | Named callable `resolveVimeoSeekWasPlaying` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:277` | `rememberVimeoUserSeek` | Named callable `rememberVimeoUserSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:292` | `clearBlockedSeekRecoveryTimers` | Named AMD callable `clearBlockedSeekRecoveryTimers`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:301` | `nextBlockedSeekRecoveryId` | Named AMD callable `nextBlockedSeekRecoveryId`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:308` | `isBlockedSeekRecoveryCurrent` | Named AMD callable `isBlockedSeekRecoveryCurrent`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:312` | `scheduleBlockedSeekRecoveryTimer` | Named AMD callable `scheduleBlockedSeekRecoveryTimer`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:330` | `clearBlockedSeekResumeState` | Named callable `clearBlockedSeekResumeState` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:340` | `clearBlockedSeekResumeRequest` | Named callable `clearBlockedSeekResumeRequest` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:360` | `playVimeoAfterSeek` | Named callable `playVimeoAfterSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:373` | `recoveryIsCurrent` | Named AMD callable `recoveryIsCurrent`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:377` | `attemptIsCurrent` | Named AMD callable `attemptIsCurrent`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:381` | `complete` | Named callable `complete` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:401` | `attempt` | Named callable `attempt` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:526` | `ensureVimeoRuntimePlaying` | Named callable `ensureVimeoRuntimePlaying` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:561` | `getResumeStorageKey` | Named callable `getResumeStorageKey` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:565` | `readStoredResumePosition` | Named callable `readStoredResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:587` | `rememberResumePosition` | Named callable `rememberResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:601` | `resolveResumePosition` | Named callable `resolveResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:615` | `startVimeoRuntimePolling` | Named callable `startVimeoRuntimePolling` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:623` | `stopVimeoRuntimePolling` | Named callable `stopVimeoRuntimePolling` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:631` | `readVimeoValue` | Named callable `readVimeoValue` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:641` | `pauseRuntimeSegment` | Named callable `pauseRuntimeSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:651` | `pollVimeoRuntime` | Named callable `pollVimeoRuntime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:686` | `getCurrentTime` | Named callable `getCurrentTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:690` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:698` | `handleVimeoTime` | Named callable `handleVimeoTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:779` | `initialiseKnownProgress` | Named callable `initialiseKnownProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:790` | `resumeBlockedSeekIfPaused` | Named AMD callable `resumeBlockedSeekIfPaused`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:809` | `scheduleBlockedSeekResume` | Named callable `scheduleBlockedSeekResume` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:834` | `recoverBlockedSeek` | Named callable `recoverBlockedSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:851` | `finish` | Named callable `finish` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:905` | `getBlockedSeekPlaybackRate` | Named callable `getBlockedSeekPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:914` | `persistBlockedSeekFrontier` | Named AMD callable `persistBlockedSeekFrontier`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:921` | `blockForwardSeek` | Named callable `blockForwardSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:949` | `getConfiguredMaxPlaybackRate` | Named callable `getConfiguredMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:960` | `getPlaybackRatePenalty` | Named callable `getPlaybackRatePenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:968` | `applyBlockedSeekPenalty` | Named callable `applyBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:972` | `retryBlockedSeekPenalty` | Named callable `retryBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:990` | `writePlaybackRate` | Named callable `writePlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1004` | `retryPlaybackRateLimit` | Named callable `retryPlaybackRateLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1019` | `enforcePlaybackRateValue` | Named callable `enforcePlaybackRateValue` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1039` | `enforceMaxPlaybackRate` | Named callable `enforceMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1051` | `installPlaybackRateGuard` | Named callable `installPlaybackRateGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1060` | `cleanupPlaybackRateGuard` | Named callable `cleanupPlaybackRateGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1069` | `startSegment` | Named callable `startSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1083` | `closeSegment` | Named callable `closeSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1091` | `startHeartbeat` | Named callable `startHeartbeat` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1096` | `getCurrentTime` | Named callable `getCurrentTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1100` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1108` | `stopHeartbeat` | Named callable `stopHeartbeat` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1118` | `showResumeNotice` | Named callable `showResumeNotice` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1122` | `installGlobalListeners` | Named callable `installGlobalListeners` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1126` | `onVisible` | Tracking continuity/recovery callable; see source contract and regression tests. |
-| `amd/src/vimeo_player.js:1152` | `onHidden` | Named callable `onHidden` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1155` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1156` | `sendBeacon` | Named callable `sendBeacon` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1159` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1160` | `sendSegment` | Named callable `sendSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1170` | `forgetRequireModule` | Named AMD callable `forgetRequireModule`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:1180` | `loadVimeoSDK` | Named callable `loadVimeoSDK` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1216` | `showVimeoSdkError` | Named AMD callable `showVimeoSdkError`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:1236` | `resolveVimeoSource` | Named callable `resolveVimeoSource` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1271` | `buildVimeoIframe` | Named callable `buildVimeoIframe` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1310` | `replayVimeoFragment` | Named callable `replayVimeoFragment` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1354` | `buildPlayer` | Named callable `buildPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1662` | `handleReplayClick` | Named callable `handleReplayClick` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1691` | `buildVimeoSkipButtons` | Named callable `buildVimeoSkipButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1775` | `setReactionButtons` | Named callable `setReactionButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1780` | `announceReactionUnavailable` | Named callable `announceReactionUnavailable` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1785` | `installReactionHandler` | Named callable `installReactionHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1789` | `appendReactionRow` | Named callable `appendReactionRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1859` | `reactionKeydownHandler` | Named callable `reactionKeydownHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1868` | `reactionClickHandler` | Named callable `reactionClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1972` | `cleanupReactionRootHandlers` | Named callable `cleanupReactionRootHandlers` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:1992` | `getCurrentVideoTime` | Named callable `getCurrentVideoTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2009` | `getInteractionVideoTime` | Named AMD callable `getInteractionVideoTime`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:2018` | `initialiseFocusGuard` | Named callable `initialiseFocusGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2023` | `pause` | Named callable `pause` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2026` | `showMessage` | Named callable `showMessage` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2035` | `installNotesToggle` | Named callable `installNotesToggle` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2044` | `installNoteHandler` | Named callable `installNoteHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2059` | `installBookmarkHandler` | Named callable `installBookmarkHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2077` | `navigateTimedText` | Named callable `navigateTimedText` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2111` | `installPosterHandler` | Named callable `installPosterHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2115` | `removePoster` | Named callable `removePoster` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2120` | `posterClickHandler` | Named callable `posterClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2140` | `_posterPlayListener` | Named AMD callable `_posterPlayListener`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:2145` | `_posterCleanup` | Named AMD callable `_posterCleanup`; see JSDoc and callers for the current contract. |
-| `amd/src/vimeo_player.js:2163` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
-| `amd/src/vimeo_player.js:2199` | `getDuration` | Named callable `getDuration` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:57` | `resolveConfig` | Named callable `resolveConfig` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:68` | `uuid` | Named callable `uuid` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:73` | `saveSegment` | Named callable `saveSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:88` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:92` | `saveCurrentProgress` | Named callable `saveCurrentProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:102` | `updateProgress` | Named callable `updateProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:113` | `resolveReactionTime` | Named callable `resolveReactionTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:122` | `updateLiveIntervalBar` | Named callable `updateLiveIntervalBar` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:126` | `markAllowedForwardTime` | Named callable `markAllowedForwardTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:131` | `getAllowedForwardLimit` | Named callable `getAllowedForwardLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:135` | `getBlockedForwardGuardLimit` | Named callable `getBlockedForwardGuardLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:145` | `getBlockedForwardRecoveryLimit` | Named callable `getBlockedForwardRecoveryLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:159` | `isBlockedForwardRecoveryPlayback` | Named callable `isBlockedForwardRecoveryPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:164` | `isVimeoForwardTimeBlocked` | Named callable `isVimeoForwardTimeBlocked` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:170` | `markVimeoProgrammaticSeek` | Named callable `markVimeoProgrammaticSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:176` | `clearVimeoProgrammaticSeekTarget` | Named callable `clearVimeoProgrammaticSeekTarget` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:181` | `consumeVimeoProgrammaticSeek` | Named callable `consumeVimeoProgrammaticSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:196` | `isNormalForwardPlayback` | Named callable `isNormalForwardPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:208` | `isForwardSeekRecoveryPlayback` | Named callable `isForwardSeekRecoveryPlayback` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:213` | `resetForwardSeekRecovery` | Named callable `resetForwardSeekRecovery` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:227` | `getMaxWatchedFromIntervals` | Named callable `getMaxWatchedFromIntervals` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:249` | `isVimeoBackwardSeekAllowed` | Named callable `isVimeoBackwardSeekAllowed` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:255` | `isReplaySeekActive` | Named callable `isReplaySeekActive` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:259` | `getRecentVimeoUserSeek` | Named callable `getRecentVimeoUserSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:268` | `clearRecentVimeoUserSeek` | Named callable `clearRecentVimeoUserSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:272` | `markVimeoPlaybackObserved` | Named callable `markVimeoPlaybackObserved` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:276` | `resolveVimeoSeekWasPlaying` | Named callable `resolveVimeoSeekWasPlaying` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:283` | `rememberVimeoUserSeek` | Named callable `rememberVimeoUserSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:298` | `clearBlockedSeekRecoveryTimers` | Named AMD callable `clearBlockedSeekRecoveryTimers`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:307` | `nextBlockedSeekRecoveryId` | Named AMD callable `nextBlockedSeekRecoveryId`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:314` | `isBlockedSeekRecoveryCurrent` | Named AMD callable `isBlockedSeekRecoveryCurrent`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:318` | `scheduleBlockedSeekRecoveryTimer` | Named AMD callable `scheduleBlockedSeekRecoveryTimer`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:336` | `clearBlockedSeekResumeState` | Named callable `clearBlockedSeekResumeState` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:346` | `clearBlockedSeekResumeRequest` | Named callable `clearBlockedSeekResumeRequest` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:366` | `playVimeoAfterSeek` | Named callable `playVimeoAfterSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:379` | `recoveryIsCurrent` | Named AMD callable `recoveryIsCurrent`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:383` | `attemptIsCurrent` | Named AMD callable `attemptIsCurrent`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:387` | `complete` | Named callable `complete` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:407` | `attempt` | Named callable `attempt` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:532` | `ensureVimeoRuntimePlaying` | Named callable `ensureVimeoRuntimePlaying` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:569` | `getResumeStorageKey` | Named callable `getResumeStorageKey` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:573` | `readStoredResumePosition` | Named callable `readStoredResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:595` | `rememberResumePosition` | Named callable `rememberResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:609` | `resolveResumePosition` | Named callable `resolveResumePosition` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:623` | `startVimeoRuntimePolling` | Named callable `startVimeoRuntimePolling` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:631` | `stopVimeoRuntimePolling` | Named callable `stopVimeoRuntimePolling` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:639` | `readVimeoValue` | Named callable `readVimeoValue` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:649` | `pauseRuntimeSegment` | Named callable `pauseRuntimeSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:659` | `pollVimeoRuntime` | Named callable `pollVimeoRuntime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:694` | `getCurrentTime` | Named callable `getCurrentTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:698` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:706` | `handleVimeoTime` | Named callable `handleVimeoTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:796` | `initialiseKnownProgress` | Named callable `initialiseKnownProgress` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:807` | `resumeBlockedSeekIfPaused` | Named AMD callable `resumeBlockedSeekIfPaused`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:826` | `scheduleBlockedSeekResume` | Named callable `scheduleBlockedSeekResume` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:851` | `recoverBlockedSeek` | Named callable `recoverBlockedSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:868` | `finish` | Named callable `finish` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:922` | `getBlockedSeekPlaybackRate` | Named callable `getBlockedSeekPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:931` | `persistBlockedSeekFrontier` | Named AMD callable `persistBlockedSeekFrontier`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:938` | `blockForwardSeek` | Named callable `blockForwardSeek` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:966` | `getConfiguredMaxPlaybackRate` | Named callable `getConfiguredMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:977` | `getPlaybackRatePenalty` | Named callable `getPlaybackRatePenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:985` | `applyBlockedSeekPenalty` | Named callable `applyBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:989` | `retryBlockedSeekPenalty` | Named callable `retryBlockedSeekPenalty` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1007` | `writePlaybackRate` | Named callable `writePlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1021` | `retryPlaybackRateLimit` | Named callable `retryPlaybackRateLimit` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1036` | `enforcePlaybackRateValue` | Named callable `enforcePlaybackRateValue` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1056` | `enforceMaxPlaybackRate` | Named callable `enforceMaxPlaybackRate` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1068` | `installPlaybackRateGuard` | Named callable `installPlaybackRateGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1077` | `cleanupPlaybackRateGuard` | Named callable `cleanupPlaybackRateGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1086` | `startSegment` | Named callable `startSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1100` | `closeSegment` | Named callable `closeSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1108` | `startHeartbeat` | Named callable `startHeartbeat` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1116` | `getCurrentTime` | Named callable `getCurrentTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1120` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1128` | `stopHeartbeat` | Named callable `stopHeartbeat` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1138` | `showResumeNotice` | Named callable `showResumeNotice` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1142` | `installGlobalListeners` | Named callable `installGlobalListeners` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1146` | `onVisible` | Tracking continuity/recovery callable; see source contract and regression tests. |
+| `amd/src/vimeo_player.js:1172` | `onHidden` | Named callable `onHidden` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1175` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1176` | `sendBeacon` | Named callable `sendBeacon` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1179` | `hasPlayer` | Named callable `hasPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1180` | `sendSegment` | Named callable `sendSegment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1190` | `forgetRequireModule` | Named AMD callable `forgetRequireModule`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:1200` | `loadVimeoSDK` | Named callable `loadVimeoSDK` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1236` | `showVimeoSdkError` | Named AMD callable `showVimeoSdkError`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:1256` | `resolveVimeoSource` | Named callable `resolveVimeoSource` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1291` | `buildVimeoIframe` | Named callable `buildVimeoIframe` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1330` | `replayVimeoFragment` | Named callable `replayVimeoFragment` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1374` | `buildPlayer` | Named callable `buildPlayer` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1685` | `handleReplayClick` | Named callable `handleReplayClick` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1714` | `buildVimeoSkipButtons` | Named callable `buildVimeoSkipButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1798` | `setReactionButtons` | Named callable `setReactionButtons` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1803` | `announceReactionUnavailable` | Named callable `announceReactionUnavailable` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1808` | `installReactionHandler` | Named callable `installReactionHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1812` | `appendReactionRow` | Named callable `appendReactionRow` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1882` | `reactionKeydownHandler` | Named callable `reactionKeydownHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1891` | `reactionClickHandler` | Named callable `reactionClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:1995` | `cleanupReactionRootHandlers` | Named callable `cleanupReactionRootHandlers` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2015` | `getCurrentVideoTime` | Named callable `getCurrentVideoTime` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2032` | `getInteractionVideoTime` | Named AMD callable `getInteractionVideoTime`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:2041` | `initialiseFocusGuard` | Named callable `initialiseFocusGuard` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2047` | `pause` | Named callable `pause` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2050` | `showMessage` | Named callable `showMessage` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2059` | `installNotesToggle` | Named callable `installNotesToggle` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2068` | `installNoteHandler` | Named callable `installNoteHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2083` | `installBookmarkHandler` | Named callable `installBookmarkHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2101` | `navigateTimedText` | Named callable `navigateTimedText` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2135` | `installPosterHandler` | Named callable `installPosterHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2139` | `removePoster` | Named callable `removePoster` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2144` | `posterClickHandler` | Named callable `posterClickHandler` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2164` | `_posterPlayListener` | Named AMD callable `_posterPlayListener`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:2169` | `_posterCleanup` | Named AMD callable `_posterCleanup`; see JSDoc and callers for the current contract. |
+| `amd/src/vimeo_player.js:2187` | `init` | Named callable `init` in the module; see its JSDoc and callers for parameter and side-effect details. |
+| `amd/src/vimeo_player.js:2223` | `getDuration` | Named callable `getDuration` in the module; see its JSDoc and callers for parameter and side-effect details. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:37` | `define_my_settings` | PHP callable `define_my_settings`; see its DocBlock and callers for parameter, return-value and side-effect details. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:43` | `define_my_steps` | PHP callable `define_my_steps`; see its DocBlock and callers for parameter, return-value and side-effect details. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:53` | `encode_content_links` | PHP callable `encode_content_links`; see its DocBlock and callers for parameter, return-value and side-effect details. |
@@ -871,12 +880,12 @@ Generated from the VideoTrack 1.8.0 source tree. PHP entries include named funct
 | `classes/local/acknowledgement.php:94` | `statement_hash` | PHP callable `statement_hash`; see its DocBlock and callers for parameter, return-value and side-effect details. |
 | `classes/local/acknowledgement.php:108` | `progress_snapshot` | PHP callable `progress_snapshot`; see its DocBlock and callers for parameter, return-value and side-effect details. |
 | `classes/local/acknowledgement.php:133` | `has_reached_video_end` | PHP callable `has_reached_video_end`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `classes/local/acknowledgement.php:156` | `can_confirm` | PHP callable `can_confirm`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `classes/local/acknowledgement.php:168` | `analytics_summary` | Delegates privacy-safe reporting to the focused acknowledgement analytics service. |
-| `classes/local/acknowledgement.php:179` | `current_record` | PHP callable `current_record`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `classes/local/acknowledgement.php:203` | `confirm` | PHP callable `confirm`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `classes/local/acknowledgement.php:261` | `require_available_confirmation` | Rejects confirmation if the statement is disabled or the learner/module id is invalid. |
-| `classes/local/acknowledgement.php:274` | `current_records` | PHP callable `current_records`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `classes/local/acknowledgement.php:167` | `can_confirm` | PHP callable `can_confirm`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `classes/local/acknowledgement.php:179` | `analytics_summary` | Delegates privacy-safe reporting to the focused acknowledgement analytics service. |
+| `classes/local/acknowledgement.php:190` | `current_record` | PHP callable `current_record`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `classes/local/acknowledgement.php:214` | `confirm` | PHP callable `confirm`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `classes/local/acknowledgement.php:272` | `require_available_confirmation` | Rejects confirmation if the statement is disabled or the learner/module id is invalid. |
+| `classes/local/acknowledgement.php:285` | `current_records` | PHP callable `current_records`; see its DocBlock and callers for parameter, return-value and side-effect details. |
 | `classes/local/acknowledgement_analytics.php:38` | `summary` | Calculates privacy-safe counts, progress averages and suppression indicators. |
 | `classes/local/acknowledgement_analytics.php:83` | `count_analytics_records` | Counts valid confirmations, distinct learners and immutable progress snapshots. |
 | `classes/local/acknowledgement_analytics.php:127` | `mask_counts` | Masks exact counts below the configured privacy threshold. |
@@ -1475,15 +1484,15 @@ Generated from the VideoTrack 1.8.0 source tree. PHP entries include named funct
 | `reports_course.php:88` | `videotrack_course_report_drop_cell` | PHP callable `videotrack_course_report_drop_cell`; see its DocBlock and callers for parameter, return-value and side-effect details. |
 | `tests/accessibility_contract_test.php:35` | `test_chapter_buttons_have_visible_keyboard_focus_contract` | PHP callable `test_chapter_buttons_have_visible_keyboard_focus_contract`; verifies explicit keyboard focus and forced-colour chapter styling. |
 | `tests/accessibility_contract_test.php:50` | `test_chapter_navigation_keeps_native_button_semantics` | PHP callable `test_chapter_navigation_keeps_native_button_semantics`; verifies native button semantics and accessible chapter labels. |
-| `tests/acknowledgement_test.php:38` | `test_statement_hash_versions_the_statement_content` | PHP callable `test_statement_hash_versions_the_statement_content`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `tests/acknowledgement_test.php:60` | `test_current_record_rejects_superseded_statement_versions` | PHP callable `test_current_record_rejects_superseded_statement_versions`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `tests/acknowledgement_test.php:97` | `test_video_end_requirement_uses_persisted_intervals` | PHP callable `test_video_end_requirement_uses_persisted_intervals`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `tests/acknowledgement_test.php:122` | `test_progress_snapshot_uses_unique_coverage` | PHP callable `test_progress_snapshot_uses_unique_coverage`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `tests/acknowledgement_test.php:140` | `test_video_end_requires_teacher_configured_duration` | PHP callable `test_video_end_requires_teacher_configured_duration`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `tests/acknowledgement_test.php:165` | `test_enabled_state_requires_nonempty_visible_text` | PHP callable `test_enabled_state_requires_nonempty_visible_text`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `tests/acknowledgement_test.php:185` | `test_analytics_summary_supports_exact_single_user_reporting` | Named PHP function/method `test_analytics_summary_supports_exact_single_user_reporting`; see source DocBlock and callers for the current contract. |
-| `tests/acknowledgement_test.php:203` | `test_analytics_summary_preserves_legacy_and_privacy_rules` | PHP callable `test_analytics_summary_preserves_legacy_and_privacy_rules`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `tests/acknowledgement_test.php:233` | `test_analytics_summary_preserves_empty_and_repeat_user_boundaries` | Checks empty results, invalid users, repeat users and privacy masking. |
+| `tests/acknowledgement_test.php:39` | `test_statement_hash_versions_the_statement_content` | PHP callable `test_statement_hash_versions_the_statement_content`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `tests/acknowledgement_test.php:61` | `test_current_record_rejects_superseded_statement_versions` | PHP callable `test_current_record_rejects_superseded_statement_versions`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `tests/acknowledgement_test.php:98` | `test_video_end_requirement_uses_persisted_intervals` | PHP callable `test_video_end_requirement_uses_persisted_intervals`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `tests/acknowledgement_test.php:142` | `test_progress_snapshot_uses_unique_coverage` | PHP callable `test_progress_snapshot_uses_unique_coverage`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `tests/acknowledgement_test.php:160` | `test_video_end_requires_teacher_configured_duration` | PHP callable `test_video_end_requires_teacher_configured_duration`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `tests/acknowledgement_test.php:185` | `test_enabled_state_requires_nonempty_visible_text` | PHP callable `test_enabled_state_requires_nonempty_visible_text`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `tests/acknowledgement_test.php:205` | `test_analytics_summary_supports_exact_single_user_reporting` | Named PHP function/method `test_analytics_summary_supports_exact_single_user_reporting`; see source DocBlock and callers for the current contract. |
+| `tests/acknowledgement_test.php:223` | `test_analytics_summary_preserves_legacy_and_privacy_rules` | PHP callable `test_analytics_summary_preserves_legacy_and_privacy_rules`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `tests/acknowledgement_test.php:253` | `test_analytics_summary_preserves_empty_and_repeat_user_boundaries` | Checks empty results, invalid users, repeat users and privacy masking. |
 | `tests/activity_settings_restore_test.php:35` | `setUp` | Load the native controllers and real form callbacks on an isolated test site. |
 | `tests/activity_settings_restore_test.php:51` | `test_duplicate_preserves_all_settings_without_copying_owned_notes` | Actual single-activity duplication preserves every scalar setting and the same-course Forum. |
 | `tests/activity_settings_restore_test.php:82` | `test_course_restore_remaps_a_later_forum_without_user_data` | A Forum created after VideoTrack must be resolved after the complete course restore. |
