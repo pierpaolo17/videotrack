@@ -1,8 +1,8 @@
 # Inventario delle funzioni
 
-Generato dall’albero sorgente VideoTrack 1.8.0. Le voci PHP includono funzioni e metodi nominati; le voci AMD includono dichiarazioni nominate, espressioni funzione assegnate e funzioni-metodo di oggetti.
+Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni e metodi nominati; le voci AMD includono dichiarazioni nominate, espressioni funzione assegnate e funzioni-metodo di oggetti.
 
-**Funzioni/metodi PHP:** 1639 (1632 distribuite e 7 helper CI solo repository). **Callable AMD nominati:** 668.
+**Funzioni/metodi PHP:** 1639 (1632 distribuite e 7 helper CI solo repository). **Callable AMD nominati:** 677.
 
 | Posizione | Callable | Responsabilità |
 |---|---|---|
@@ -126,7 +126,10 @@ Generato dall’albero sorgente VideoTrack 1.8.0. Le voci PHP includono funzioni
 | `amd/src/core/player.js:206` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player.js:219` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player.js:229` | `getPlayerShell` | Callable `getPlayerShell` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/acknowledgement.js:17` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/acknowledgement.js:20` | `observe` | Salva il segmento attivo alla durata configurata. |
+| `amd/src/core/player/acknowledgement.js:49` | `confirmCoverage` | Abilita la conferma quando la visione salvata raggiunge la durata configurata. |
+| `amd/src/core/player/acknowledgement.js:79` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/acknowledgement.js:88` | `enable` | Abilita i controlli del modulo di presa visione. |
 | `amd/src/core/player/bookmarks.js:10` | `resolveBookmarkTime` | Callable `resolveBookmarkTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/bookmarks.js:19` | `appendRow` | Callable `appendRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/bookmarks.js:77` | `installHandler` | Callable `installHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -135,24 +138,30 @@ Generato dall’albero sorgente VideoTrack 1.8.0. Le voci PHP includono funzioni
 | `amd/src/core/player/bookmarks.js:117` | `saveHandler` | Callable `saveHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/bookmarks.js:172` | `listHandler` | Callable `listHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/bookmarks.js:219` | `cleanup` | Callable `cleanup` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:26` | `randomInteger` | Callable `randomInteger` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:43` | `create` | Callable `create` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:64` | `currentTime` | Callable `currentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:84` | `record` | Callable `record` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:106` | `clearRandomTimer` | Callable `clearRandomTimer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:114` | `clearBlurTimer` | Callable `clearBlurTimer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:126` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:138` | `pausePlayback` | Callable `pausePlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:156` | `scheduleRandomPause` | Callable `scheduleRandomPause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:180` | `noteAction` | Callable `noteAction` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:193` | `setPlaying` | Callable `setPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:206` | `noteProgress` | Callable `noteProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:228` | `applyPictureInPicturePolicy` | Callable `applyPictureInPicturePolicy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:259` | `onVisibilityChange` | Callable `onVisibilityChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:274` | `onWindowFocus` | Callable `onWindowFocus` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:278` | `onWindowBlur` | Callable `onWindowBlur` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:310` | `onShellInteraction` | Callable `onShellInteraction` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:335` | `destroy` | Callable `destroy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:27` | `randomInteger` | Callable `randomInteger` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:44` | `create` | Callable `create` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:73` | `currentTime` | Callable `currentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:93` | `record` | Callable `record` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:115` | `clearRandomTimer` | Callable `clearRandomTimer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:123` | `clearBlurTimer` | Callable `clearBlurTimer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:135` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:147` | `pausePlayback` | Callable `pausePlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:165` | `clearDeadline` | Annulla la scadenza per la perdita di focus. |
+| `amd/src/core/player/focus_guard.js:173` | `hasDocumentFocus` | Verifica il focus del documento e dei frame incorporati. |
+| `amd/src/core/player/focus_guard.js:182` | `suspend` | Chiude il segmento visto e mette in pausa il player. |
+| `amd/src/core/player/focus_guard.js:217` | `startDeadline` | Avvia la tolleranza configurata. |
+| `amd/src/core/player/focus_guard.js:230` | `checkStrictFocus` | Verifica la perdita prolungata di focus durante la riproduzione. |
+| `amd/src/core/player/focus_guard.js:258` | `mayAnnounceEnd` | Verifica la copertura finale salvata prima di abilitare la conferma. |
+| `amd/src/core/player/focus_guard.js:264` | `scheduleRandomPause` | Callable `scheduleRandomPause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:288` | `noteAction` | Callable `noteAction` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:302` | `setPlaying` | Callable `setPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:335` | `noteProgress` | Callable `noteProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:357` | `applyPictureInPicturePolicy` | Callable `applyPictureInPicturePolicy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:388` | `onVisibilityChange` | Callable `onVisibilityChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:407` | `onWindowFocus` | Callable `onWindowFocus` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:412` | `onWindowBlur` | Callable `onWindowBlur` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:444` | `onShellInteraction` | Callable `onShellInteraction` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:469` | `destroy` | Callable `destroy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/forum.js:19` | `resolveForumTime` | Callable AMD nominato `resolveForumTime`; vedere JSDoc e chiamanti per il contratto corrente. |
 | `amd/src/core/player/forum.js:34` | `install` | Callable `install` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/forum.js:43` | `setBusy` | Callable `setBusy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -385,168 +394,168 @@ Generato dall’albero sorgente VideoTrack 1.8.0. Le voci PHP includono funzioni
 | `amd/src/form/duration.js:728` | `run` | Callable `run` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/form/duration.js:741` | `sourceChanged` | Callable `sourceChanged` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/form/duration.js:786` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:56` | `resolveConfig` | Callable `resolveConfig` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:67` | `uuid` | Callable `uuid` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:71` | `safeNumber` | Callable `safeNumber` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:76` | `getMaxWatchedFromIntervals` | Callable `getMaxWatchedFromIntervals` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:99` | `resolveResumePosition` | Callable AMD nominato `resolveResumePosition`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:111` | `markAllowedForwardTime` | Callable `markAllowedForwardTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:115` | `getAllowedForwardLimit` | Callable `getAllowedForwardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:120` | `normaliseControls` | Callable `normaliseControls` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:139` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:150` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:158` | `getNaturalPlaybackTolerance` | Callable `getNaturalPlaybackTolerance` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:166` | `setSpeedButtonState` | Callable `setSpeedButtonState` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:176` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:187` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:205` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:214` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:218` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:231` | `markHTML5PlaybackObserved` | Callable `markHTML5PlaybackObserved` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:235` | `resolveHTML5SeekWasPlaying` | Callable `resolveHTML5SeekWasPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:240` | `playHTML5AfterSeek` | Callable `playHTML5AfterSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:245` | `attempt` | Callable `attempt` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:289` | `scheduleBlockedSeekResume` | Callable `scheduleBlockedSeekResume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:301` | `finishProgrammaticSeek` | Callable `finishProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:314` | `scheduleProgrammaticSeekFallback` | Callable `scheduleProgrammaticSeekFallback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:325` | `rotatePlayingSegmentForSeek` | Callable AMD nominato `rotatePlayingSegmentForSeek`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:338` | `startProgrammaticSeek` | Callable `startProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:346` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:391` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:401` | `hasMedia` | Callable `hasMedia` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:408` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:418` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:429` | `resolveReactionTime` | Callable `resolveReactionTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:438` | `isDefinitiveReactionFailure` | Callable `isDefinitiveReactionFailure` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:452` | `removeReactionRow` | Callable `removeReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:460` | `startSegment` | Callable `startSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:479` | `closeSegment` | Callable `closeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:487` | `startHeartbeat` | Callable `startHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:492` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:496` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:499` | `shouldSkip` | Callable `shouldSkip` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:507` | `stopHeartbeat` | Callable `stopHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:511` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:524` | `replayHTML5Fragment` | Callable `replayHTML5Fragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:539` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:543` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `amd/src/html5_player.js:560` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:561` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:564` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:566` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:576` | `handleReplayClick` | Callable `handleReplayClick` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:600` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:690` | `formatElapsedTime` | Callable `formatElapsedTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:706` | `updateElapsedDisplays` | Callable `updateElapsedDisplays` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:717` | `buildControlBar` | Callable `buildControlBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:943` | `updatePipPressed` | Callable `updatePipPressed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:953` | `cleanupPipHandler` | Callable `cleanupPipHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:971` | `updateFullscreenPressed` | Callable `updateFullscreenPressed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:974` | `cleanupFullscreenHandler` | Callable `cleanupFullscreenHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1090` | `makeBtn` | Callable `makeBtn` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1103` | `attachTrackingEvents` | Callable `attachTrackingEvents` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1247` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1252` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1260` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1264` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1334` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1343` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1477` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1493` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1504` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:1512` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1517` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1520` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1529` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1538` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1553` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1571` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1592` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1596` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1601` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1616` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:1621` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:1639` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1674` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:42` | `resolveConfig` | Callable `resolveConfig` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:53` | `uuid` | Callable `uuid` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:57` | `loadApi` | Callable `loadApi` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:63` | `onYouTubeIframeAPIReady` | Callable AMD nominato `onYouTubeIframeAPIReady`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:75` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:86` | `resolveReactionTime` | Callable `resolveReactionTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:102` | `updateIntervalBar` | Callable `updateIntervalBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:106` | `updateLiveIntervalBar` | Callable `updateLiveIntervalBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:110` | `markAllowedForwardTime` | Callable `markAllowedForwardTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:115` | `getAllowedForwardLimit` | Callable `getAllowedForwardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:119` | `isForwardTargetAlreadyWatched` | Callable `isForwardTargetAlreadyWatched` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:124` | `isNormalForwardPlayback` | Callable `isNormalForwardPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:136` | `isForwardSeekRecoveryPlayback` | Callable `isForwardSeekRecoveryPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:141` | `resetForwardSeekRecovery` | Callable `resetForwardSeekRecovery` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:153` | `getMaxWatchedFromIntervals` | Callable `getMaxWatchedFromIntervals` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:176` | `getResumeStorageKey` | Callable `getResumeStorageKey` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:180` | `readStoredResumePosition` | Callable `readStoredResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:192` | `rememberResumePosition` | Callable `rememberResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:206` | `resolveResumePosition` | Callable `resolveResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:220` | `initialiseKnownProgress` | Callable `initialiseKnownProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:231` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:240` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:275` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:285` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:289` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:299` | `closeCurrentSegment` | Callable `closeCurrentSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:306` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:320` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:328` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:349` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:353` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:364` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:394` | `installPlaybackRateGuard` | Callable `installPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:405` | `cleanupPlaybackRateGuard` | Callable `cleanupPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:412` | `startCurrentSegment` | Callable `startCurrentSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:433` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:434` | `shouldSkip` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `amd/src/player.js:442` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:447` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:451` | `seekProgrammatically` | Callable AMD nominato `seekProgrammatically`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:472` | `replayFragment` | Callable `replayFragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:485` | `handleSeekByPolling` | Callable `handleSeekByPolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:605` | `onPlayerStateChange` | Callable `onPlayerStateChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:654` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:661` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:665` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `amd/src/player.js:683` | `onHidden` | Callable `onHidden` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:686` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:687` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:690` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:692` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:708` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:717` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:844` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:863` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:939` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:967` | `onReady` | Callable `onReady` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:999` | `onPlaybackRateChange` | Callable `onPlaybackRateChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1002` | `onAutoplayBlocked` | Callable `onAutoplayBlocked` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1016` | `removeNotice` | Callable `removeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1034` | `onError` | Callable `onError` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1050` | `buildYouTubeSkipButtons` | Callable `buildYouTubeSkipButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1122` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1133` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:1141` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1146` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1149` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1166` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1175` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1184` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1199` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1217` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1239` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1243` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1248` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1265` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:1270` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:1286` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1323` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:57` | `resolveConfig` | Callable `resolveConfig` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:68` | `uuid` | Callable `uuid` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:72` | `safeNumber` | Callable `safeNumber` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:77` | `getMaxWatchedFromIntervals` | Callable `getMaxWatchedFromIntervals` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:100` | `resolveResumePosition` | Callable AMD nominato `resolveResumePosition`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:112` | `markAllowedForwardTime` | Callable `markAllowedForwardTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:116` | `getAllowedForwardLimit` | Callable `getAllowedForwardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:121` | `normaliseControls` | Callable `normaliseControls` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:140` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:151` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:159` | `getNaturalPlaybackTolerance` | Callable `getNaturalPlaybackTolerance` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:167` | `setSpeedButtonState` | Callable `setSpeedButtonState` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:177` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:188` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:206` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:215` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:219` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:232` | `markHTML5PlaybackObserved` | Callable `markHTML5PlaybackObserved` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:236` | `resolveHTML5SeekWasPlaying` | Callable `resolveHTML5SeekWasPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:241` | `playHTML5AfterSeek` | Callable `playHTML5AfterSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:246` | `attempt` | Callable `attempt` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:290` | `scheduleBlockedSeekResume` | Callable `scheduleBlockedSeekResume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:302` | `finishProgrammaticSeek` | Callable `finishProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:315` | `scheduleProgrammaticSeekFallback` | Callable `scheduleProgrammaticSeekFallback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:326` | `rotatePlayingSegmentForSeek` | Callable AMD nominato `rotatePlayingSegmentForSeek`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:339` | `startProgrammaticSeek` | Callable `startProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:347` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:392` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:407` | `hasMedia` | Callable `hasMedia` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:414` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:424` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:435` | `resolveReactionTime` | Callable `resolveReactionTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:444` | `isDefinitiveReactionFailure` | Callable `isDefinitiveReactionFailure` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:458` | `removeReactionRow` | Callable `removeReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:466` | `startSegment` | Callable `startSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:485` | `closeSegment` | Callable `closeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:493` | `startHeartbeat` | Callable `startHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:501` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:505` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:508` | `shouldSkip` | Callable `shouldSkip` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:516` | `stopHeartbeat` | Callable `stopHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:520` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:533` | `replayHTML5Fragment` | Callable `replayHTML5Fragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:548` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:552` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `amd/src/html5_player.js:569` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:570` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:573` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:575` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:585` | `handleReplayClick` | Callable `handleReplayClick` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:609` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:699` | `formatElapsedTime` | Callable `formatElapsedTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:715` | `updateElapsedDisplays` | Callable `updateElapsedDisplays` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:726` | `buildControlBar` | Callable `buildControlBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:952` | `updatePipPressed` | Callable `updatePipPressed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:962` | `cleanupPipHandler` | Callable `cleanupPipHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:980` | `updateFullscreenPressed` | Callable `updateFullscreenPressed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:983` | `cleanupFullscreenHandler` | Callable `cleanupFullscreenHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1099` | `makeBtn` | Callable `makeBtn` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1112` | `attachTrackingEvents` | Callable `attachTrackingEvents` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1266` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1271` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1279` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1283` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1353` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1362` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1496` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1512` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1523` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:1531` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1537` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1540` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1549` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1558` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1573` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1591` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1612` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1616` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1621` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1636` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:1641` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:1659` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1694` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:43` | `resolveConfig` | Callable `resolveConfig` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:54` | `uuid` | Callable `uuid` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:58` | `loadApi` | Callable `loadApi` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:64` | `onYouTubeIframeAPIReady` | Callable AMD nominato `onYouTubeIframeAPIReady`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:76` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:87` | `resolveReactionTime` | Callable `resolveReactionTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:103` | `updateIntervalBar` | Callable `updateIntervalBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:107` | `updateLiveIntervalBar` | Callable `updateLiveIntervalBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:111` | `markAllowedForwardTime` | Callable `markAllowedForwardTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:116` | `getAllowedForwardLimit` | Callable `getAllowedForwardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:120` | `isForwardTargetAlreadyWatched` | Callable `isForwardTargetAlreadyWatched` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:125` | `isNormalForwardPlayback` | Callable `isNormalForwardPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:137` | `isForwardSeekRecoveryPlayback` | Callable `isForwardSeekRecoveryPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:142` | `resetForwardSeekRecovery` | Callable `resetForwardSeekRecovery` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:154` | `getMaxWatchedFromIntervals` | Callable `getMaxWatchedFromIntervals` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:177` | `getResumeStorageKey` | Callable `getResumeStorageKey` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:181` | `readStoredResumePosition` | Callable `readStoredResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:193` | `rememberResumePosition` | Callable `rememberResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:207` | `resolveResumePosition` | Callable `resolveResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:221` | `initialiseKnownProgress` | Callable `initialiseKnownProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:232` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:241` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:276` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:291` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:295` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:305` | `closeCurrentSegment` | Callable `closeCurrentSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:312` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:326` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:334` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:355` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:359` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:370` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:400` | `installPlaybackRateGuard` | Callable `installPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:411` | `cleanupPlaybackRateGuard` | Callable `cleanupPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:418` | `startCurrentSegment` | Callable `startCurrentSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:439` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:440` | `shouldSkip` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `amd/src/player.js:448` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:453` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:457` | `seekProgrammatically` | Callable AMD nominato `seekProgrammatically`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:478` | `replayFragment` | Callable `replayFragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:491` | `handleSeekByPolling` | Callable `handleSeekByPolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:620` | `onPlayerStateChange` | Callable `onPlayerStateChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:672` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:679` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:683` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `amd/src/player.js:701` | `onHidden` | Callable `onHidden` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:704` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:705` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:708` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:710` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:726` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:735` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:862` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:881` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:957` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:985` | `onReady` | Callable `onReady` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1017` | `onPlaybackRateChange` | Callable `onPlaybackRateChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1020` | `onAutoplayBlocked` | Callable `onAutoplayBlocked` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1034` | `removeNotice` | Callable `removeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1052` | `onError` | Callable `onError` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1068` | `buildYouTubeSkipButtons` | Callable `buildYouTubeSkipButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1140` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1151` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:1159` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1165` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1168` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1185` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1194` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1203` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1218` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1236` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1258` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1262` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1267` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1284` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:1289` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:1305` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1342` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/presets.js:29` | `cssEscape` | Callable `cssEscape` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/presets.js:36` | `queryByName` | Callable `queryByName` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/presets.js:43` | `findPicker` | Callable `findPicker` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -565,122 +574,122 @@ Generato dall’albero sorgente VideoTrack 1.8.0. Le voci PHP includono funzioni
 | `amd/src/report.js:55` | `initialiseExportFormat` | Callable `initialiseExportFormat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/report.js:61` | `update` | Callable `update` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/report.js:80` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:56` | `resolveConfig` | Callable `resolveConfig` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:67` | `uuid` | Callable `uuid` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:72` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:82` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:86` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:96` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:107` | `resolveReactionTime` | Callable `resolveReactionTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:116` | `updateLiveIntervalBar` | Callable `updateLiveIntervalBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:120` | `markAllowedForwardTime` | Callable `markAllowedForwardTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:125` | `getAllowedForwardLimit` | Callable `getAllowedForwardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:129` | `getBlockedForwardGuardLimit` | Callable `getBlockedForwardGuardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:139` | `getBlockedForwardRecoveryLimit` | Callable `getBlockedForwardRecoveryLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:153` | `isBlockedForwardRecoveryPlayback` | Callable `isBlockedForwardRecoveryPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:158` | `isVimeoForwardTimeBlocked` | Callable `isVimeoForwardTimeBlocked` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:164` | `markVimeoProgrammaticSeek` | Callable `markVimeoProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:170` | `clearVimeoProgrammaticSeekTarget` | Callable `clearVimeoProgrammaticSeekTarget` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:175` | `consumeVimeoProgrammaticSeek` | Callable `consumeVimeoProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:190` | `isNormalForwardPlayback` | Callable `isNormalForwardPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:202` | `isForwardSeekRecoveryPlayback` | Callable `isForwardSeekRecoveryPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:207` | `resetForwardSeekRecovery` | Callable `resetForwardSeekRecovery` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:221` | `getMaxWatchedFromIntervals` | Callable `getMaxWatchedFromIntervals` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:243` | `isVimeoBackwardSeekAllowed` | Callable `isVimeoBackwardSeekAllowed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:249` | `isReplaySeekActive` | Callable `isReplaySeekActive` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:253` | `getRecentVimeoUserSeek` | Callable `getRecentVimeoUserSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:262` | `clearRecentVimeoUserSeek` | Callable `clearRecentVimeoUserSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:266` | `markVimeoPlaybackObserved` | Callable `markVimeoPlaybackObserved` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:270` | `resolveVimeoSeekWasPlaying` | Callable `resolveVimeoSeekWasPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:277` | `rememberVimeoUserSeek` | Callable `rememberVimeoUserSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:292` | `clearBlockedSeekRecoveryTimers` | Callable AMD nominato `clearBlockedSeekRecoveryTimers`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:301` | `nextBlockedSeekRecoveryId` | Callable AMD nominato `nextBlockedSeekRecoveryId`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:308` | `isBlockedSeekRecoveryCurrent` | Callable AMD nominato `isBlockedSeekRecoveryCurrent`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:312` | `scheduleBlockedSeekRecoveryTimer` | Callable AMD nominato `scheduleBlockedSeekRecoveryTimer`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:330` | `clearBlockedSeekResumeState` | Callable `clearBlockedSeekResumeState` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:340` | `clearBlockedSeekResumeRequest` | Callable `clearBlockedSeekResumeRequest` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:360` | `playVimeoAfterSeek` | Callable `playVimeoAfterSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:373` | `recoveryIsCurrent` | Callable AMD nominato `recoveryIsCurrent`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:377` | `attemptIsCurrent` | Callable AMD nominato `attemptIsCurrent`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:381` | `complete` | Callable `complete` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:401` | `attempt` | Callable `attempt` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:526` | `ensureVimeoRuntimePlaying` | Callable `ensureVimeoRuntimePlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:561` | `getResumeStorageKey` | Callable `getResumeStorageKey` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:565` | `readStoredResumePosition` | Callable `readStoredResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:587` | `rememberResumePosition` | Callable `rememberResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:601` | `resolveResumePosition` | Callable `resolveResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:615` | `startVimeoRuntimePolling` | Callable `startVimeoRuntimePolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:623` | `stopVimeoRuntimePolling` | Callable `stopVimeoRuntimePolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:631` | `readVimeoValue` | Callable `readVimeoValue` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:641` | `pauseRuntimeSegment` | Callable `pauseRuntimeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:651` | `pollVimeoRuntime` | Callable `pollVimeoRuntime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:686` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:690` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:698` | `handleVimeoTime` | Callable `handleVimeoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:779` | `initialiseKnownProgress` | Callable `initialiseKnownProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:790` | `resumeBlockedSeekIfPaused` | Callable AMD nominato `resumeBlockedSeekIfPaused`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:809` | `scheduleBlockedSeekResume` | Callable `scheduleBlockedSeekResume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:834` | `recoverBlockedSeek` | Callable `recoverBlockedSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:851` | `finish` | Callable `finish` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:905` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:914` | `persistBlockedSeekFrontier` | Callable AMD nominato `persistBlockedSeekFrontier`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:921` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:949` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:960` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:968` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:972` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:990` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1004` | `retryPlaybackRateLimit` | Callable `retryPlaybackRateLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1019` | `enforcePlaybackRateValue` | Callable `enforcePlaybackRateValue` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1039` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1051` | `installPlaybackRateGuard` | Callable `installPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1060` | `cleanupPlaybackRateGuard` | Callable `cleanupPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1069` | `startSegment` | Callable `startSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1083` | `closeSegment` | Callable `closeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1091` | `startHeartbeat` | Callable `startHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1096` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1100` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1108` | `stopHeartbeat` | Callable `stopHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1118` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1122` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1126` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `amd/src/vimeo_player.js:1152` | `onHidden` | Callable `onHidden` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1155` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1156` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1159` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1160` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1170` | `forgetRequireModule` | Callable AMD nominato `forgetRequireModule`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:1180` | `loadVimeoSDK` | Callable `loadVimeoSDK` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1216` | `showVimeoSdkError` | Callable AMD nominato `showVimeoSdkError`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:1236` | `resolveVimeoSource` | Callable `resolveVimeoSource` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1271` | `buildVimeoIframe` | Callable `buildVimeoIframe` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1310` | `replayVimeoFragment` | Callable `replayVimeoFragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1354` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1662` | `handleReplayClick` | Callable `handleReplayClick` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1691` | `buildVimeoSkipButtons` | Callable `buildVimeoSkipButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1775` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1780` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1785` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1789` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1859` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1868` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1972` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1992` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2009` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:2018` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2023` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2026` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2035` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2044` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2059` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2077` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2111` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2115` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2120` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2140` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:2145` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:2163` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2199` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:57` | `resolveConfig` | Callable `resolveConfig` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:68` | `uuid` | Callable `uuid` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:73` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:88` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:92` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:102` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:113` | `resolveReactionTime` | Callable `resolveReactionTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:122` | `updateLiveIntervalBar` | Callable `updateLiveIntervalBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:126` | `markAllowedForwardTime` | Callable `markAllowedForwardTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:131` | `getAllowedForwardLimit` | Callable `getAllowedForwardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:135` | `getBlockedForwardGuardLimit` | Callable `getBlockedForwardGuardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:145` | `getBlockedForwardRecoveryLimit` | Callable `getBlockedForwardRecoveryLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:159` | `isBlockedForwardRecoveryPlayback` | Callable `isBlockedForwardRecoveryPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:164` | `isVimeoForwardTimeBlocked` | Callable `isVimeoForwardTimeBlocked` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:170` | `markVimeoProgrammaticSeek` | Callable `markVimeoProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:176` | `clearVimeoProgrammaticSeekTarget` | Callable `clearVimeoProgrammaticSeekTarget` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:181` | `consumeVimeoProgrammaticSeek` | Callable `consumeVimeoProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:196` | `isNormalForwardPlayback` | Callable `isNormalForwardPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:208` | `isForwardSeekRecoveryPlayback` | Callable `isForwardSeekRecoveryPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:213` | `resetForwardSeekRecovery` | Callable `resetForwardSeekRecovery` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:227` | `getMaxWatchedFromIntervals` | Callable `getMaxWatchedFromIntervals` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:249` | `isVimeoBackwardSeekAllowed` | Callable `isVimeoBackwardSeekAllowed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:255` | `isReplaySeekActive` | Callable `isReplaySeekActive` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:259` | `getRecentVimeoUserSeek` | Callable `getRecentVimeoUserSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:268` | `clearRecentVimeoUserSeek` | Callable `clearRecentVimeoUserSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:272` | `markVimeoPlaybackObserved` | Callable `markVimeoPlaybackObserved` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:276` | `resolveVimeoSeekWasPlaying` | Callable `resolveVimeoSeekWasPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:283` | `rememberVimeoUserSeek` | Callable `rememberVimeoUserSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:298` | `clearBlockedSeekRecoveryTimers` | Callable AMD nominato `clearBlockedSeekRecoveryTimers`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:307` | `nextBlockedSeekRecoveryId` | Callable AMD nominato `nextBlockedSeekRecoveryId`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:314` | `isBlockedSeekRecoveryCurrent` | Callable AMD nominato `isBlockedSeekRecoveryCurrent`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:318` | `scheduleBlockedSeekRecoveryTimer` | Callable AMD nominato `scheduleBlockedSeekRecoveryTimer`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:336` | `clearBlockedSeekResumeState` | Callable `clearBlockedSeekResumeState` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:346` | `clearBlockedSeekResumeRequest` | Callable `clearBlockedSeekResumeRequest` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:366` | `playVimeoAfterSeek` | Callable `playVimeoAfterSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:379` | `recoveryIsCurrent` | Callable AMD nominato `recoveryIsCurrent`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:383` | `attemptIsCurrent` | Callable AMD nominato `attemptIsCurrent`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:387` | `complete` | Callable `complete` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:407` | `attempt` | Callable `attempt` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:532` | `ensureVimeoRuntimePlaying` | Callable `ensureVimeoRuntimePlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:569` | `getResumeStorageKey` | Callable `getResumeStorageKey` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:573` | `readStoredResumePosition` | Callable `readStoredResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:595` | `rememberResumePosition` | Callable `rememberResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:609` | `resolveResumePosition` | Callable `resolveResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:623` | `startVimeoRuntimePolling` | Callable `startVimeoRuntimePolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:631` | `stopVimeoRuntimePolling` | Callable `stopVimeoRuntimePolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:639` | `readVimeoValue` | Callable `readVimeoValue` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:649` | `pauseRuntimeSegment` | Callable `pauseRuntimeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:659` | `pollVimeoRuntime` | Callable `pollVimeoRuntime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:694` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:698` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:706` | `handleVimeoTime` | Callable `handleVimeoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:796` | `initialiseKnownProgress` | Callable `initialiseKnownProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:807` | `resumeBlockedSeekIfPaused` | Callable AMD nominato `resumeBlockedSeekIfPaused`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:826` | `scheduleBlockedSeekResume` | Callable `scheduleBlockedSeekResume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:851` | `recoverBlockedSeek` | Callable `recoverBlockedSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:868` | `finish` | Callable `finish` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:922` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:931` | `persistBlockedSeekFrontier` | Callable AMD nominato `persistBlockedSeekFrontier`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:938` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:966` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:977` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:985` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:989` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1007` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1021` | `retryPlaybackRateLimit` | Callable `retryPlaybackRateLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1036` | `enforcePlaybackRateValue` | Callable `enforcePlaybackRateValue` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1056` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1068` | `installPlaybackRateGuard` | Callable `installPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1077` | `cleanupPlaybackRateGuard` | Callable `cleanupPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1086` | `startSegment` | Callable `startSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1100` | `closeSegment` | Callable `closeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1108` | `startHeartbeat` | Callable `startHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1116` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1120` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1128` | `stopHeartbeat` | Callable `stopHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1138` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1142` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1146` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `amd/src/vimeo_player.js:1172` | `onHidden` | Callable `onHidden` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1175` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1176` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1179` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1180` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1190` | `forgetRequireModule` | Callable AMD nominato `forgetRequireModule`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:1200` | `loadVimeoSDK` | Callable `loadVimeoSDK` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1236` | `showVimeoSdkError` | Callable AMD nominato `showVimeoSdkError`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:1256` | `resolveVimeoSource` | Callable `resolveVimeoSource` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1291` | `buildVimeoIframe` | Callable `buildVimeoIframe` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1330` | `replayVimeoFragment` | Callable `replayVimeoFragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1374` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1685` | `handleReplayClick` | Callable `handleReplayClick` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1714` | `buildVimeoSkipButtons` | Callable `buildVimeoSkipButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1798` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1803` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1808` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1812` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1882` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1891` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1995` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2015` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2032` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:2041` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2047` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2050` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2059` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2068` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2083` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2101` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2135` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2139` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2144` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2164` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:2169` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:2187` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2223` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:37` | `define_my_settings` | Callable PHP `define_my_settings`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:43` | `define_my_steps` | Callable PHP `define_my_steps`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:53` | `encode_content_links` | Callable PHP `encode_content_links`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
@@ -871,12 +880,12 @@ Generato dall’albero sorgente VideoTrack 1.8.0. Le voci PHP includono funzioni
 | `classes/local/acknowledgement.php:94` | `statement_hash` | Callable PHP `statement_hash`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/acknowledgement.php:108` | `progress_snapshot` | Callable PHP `progress_snapshot`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/acknowledgement.php:133` | `has_reached_video_end` | Callable PHP `has_reached_video_end`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/acknowledgement.php:156` | `can_confirm` | Callable PHP `can_confirm`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/acknowledgement.php:168` | `analytics_summary` | Delega i riepiloghi con soglia privacy al servizio di analisi delle prese visione. |
-| `classes/local/acknowledgement.php:179` | `current_record` | Callable PHP `current_record`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/acknowledgement.php:203` | `confirm` | Callable PHP `confirm`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/acknowledgement.php:261` | `require_available_confirmation` | Rifiuta la conferma se la dichiarazione è disabilitata o gli id di utente/modulo sono invalidi. |
-| `classes/local/acknowledgement.php:274` | `current_records` | Callable PHP `current_records`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/acknowledgement.php:167` | `can_confirm` | Callable PHP `can_confirm`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/acknowledgement.php:179` | `analytics_summary` | Delega i riepiloghi con soglia privacy al servizio di analisi delle prese visione. |
+| `classes/local/acknowledgement.php:190` | `current_record` | Callable PHP `current_record`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/acknowledgement.php:214` | `confirm` | Callable PHP `confirm`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/acknowledgement.php:272` | `require_available_confirmation` | Rifiuta la conferma se la dichiarazione è disabilitata o gli id di utente/modulo sono invalidi. |
+| `classes/local/acknowledgement.php:285` | `current_records` | Callable PHP `current_records`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/acknowledgement_analytics.php:38` | `summary` | Calcola conteggi, medie di avanzamento e indicatori di soppressione con soglia privacy. |
 | `classes/local/acknowledgement_analytics.php:83` | `count_analytics_records` | Conta conferme valide, studenti distinti e snapshot di avanzamento immutabili. |
 | `classes/local/acknowledgement_analytics.php:127` | `mask_counts` | Nasconde i conteggi esatti al di sotto della soglia privacy configurata. |
@@ -1475,15 +1484,15 @@ Generato dall’albero sorgente VideoTrack 1.8.0. Le voci PHP includono funzioni
 | `reports_course.php:88` | `videotrack_course_report_drop_cell` | Callable PHP `videotrack_course_report_drop_cell`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `tests/accessibility_contract_test.php:35` | `test_chapter_buttons_have_visible_keyboard_focus_contract` | Callable PHP `test_chapter_buttons_have_visible_keyboard_focus_contract`; verifica focus tastiera esplicito e stili capitolo in colori forzati. |
 | `tests/accessibility_contract_test.php:50` | `test_chapter_navigation_keeps_native_button_semantics` | Callable PHP `test_chapter_navigation_keeps_native_button_semantics`; verifica semantica button nativa e label accessibili dei capitoli. |
-| `tests/acknowledgement_test.php:38` | `test_statement_hash_versions_the_statement_content` | Callable PHP `test_statement_hash_versions_the_statement_content`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/acknowledgement_test.php:60` | `test_current_record_rejects_superseded_statement_versions` | Callable PHP `test_current_record_rejects_superseded_statement_versions`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/acknowledgement_test.php:97` | `test_video_end_requirement_uses_persisted_intervals` | Callable PHP `test_video_end_requirement_uses_persisted_intervals`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/acknowledgement_test.php:122` | `test_progress_snapshot_uses_unique_coverage` | Callable PHP `test_progress_snapshot_uses_unique_coverage`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/acknowledgement_test.php:140` | `test_video_end_requires_teacher_configured_duration` | Callable PHP `test_video_end_requires_teacher_configured_duration`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/acknowledgement_test.php:165` | `test_enabled_state_requires_nonempty_visible_text` | Callable PHP `test_enabled_state_requires_nonempty_visible_text`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/acknowledgement_test.php:185` | `test_analytics_summary_supports_exact_single_user_reporting` | Funzione/metodo PHP nominato `test_analytics_summary_supports_exact_single_user_reporting`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/acknowledgement_test.php:203` | `test_analytics_summary_preserves_legacy_and_privacy_rules` | Callable PHP `test_analytics_summary_preserves_legacy_and_privacy_rules`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/acknowledgement_test.php:233` | `test_analytics_summary_preserves_empty_and_repeat_user_boundaries` | Verifica risultati vuoti, utenti non validi, utenti ripetuti e mascheramento privacy. |
+| `tests/acknowledgement_test.php:39` | `test_statement_hash_versions_the_statement_content` | Callable PHP `test_statement_hash_versions_the_statement_content`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/acknowledgement_test.php:61` | `test_current_record_rejects_superseded_statement_versions` | Callable PHP `test_current_record_rejects_superseded_statement_versions`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/acknowledgement_test.php:98` | `test_video_end_requirement_uses_persisted_intervals` | Callable PHP `test_video_end_requirement_uses_persisted_intervals`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/acknowledgement_test.php:142` | `test_progress_snapshot_uses_unique_coverage` | Callable PHP `test_progress_snapshot_uses_unique_coverage`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/acknowledgement_test.php:160` | `test_video_end_requires_teacher_configured_duration` | Callable PHP `test_video_end_requires_teacher_configured_duration`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/acknowledgement_test.php:185` | `test_enabled_state_requires_nonempty_visible_text` | Callable PHP `test_enabled_state_requires_nonempty_visible_text`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/acknowledgement_test.php:205` | `test_analytics_summary_supports_exact_single_user_reporting` | Funzione/metodo PHP nominato `test_analytics_summary_supports_exact_single_user_reporting`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/acknowledgement_test.php:223` | `test_analytics_summary_preserves_legacy_and_privacy_rules` | Callable PHP `test_analytics_summary_preserves_legacy_and_privacy_rules`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/acknowledgement_test.php:253` | `test_analytics_summary_preserves_empty_and_repeat_user_boundaries` | Verifica risultati vuoti, utenti non validi, utenti ripetuti e mascheramento privacy. |
 | `tests/activity_settings_restore_test.php:35` | `setUp` | Load the native controllers and real form callbacks on an isolated test site. |
 | `tests/activity_settings_restore_test.php:51` | `test_duplicate_preserves_all_settings_without_copying_owned_notes` | Actual single-activity duplication preserves every scalar setting and the same-course Forum. |
 | `tests/activity_settings_restore_test.php:82` | `test_course_restore_remaps_a_later_forum_without_user_data` | A Forum created after VideoTrack must be resolved after the complete course restore. |

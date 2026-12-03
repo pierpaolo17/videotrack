@@ -19,6 +19,7 @@ namespace mod_videotrack;
 use advanced_testcase;
 use mod_videotrack\local\acknowledgement;
 use mod_videotrack\local\acknowledgement_analytics;
+use mod_videotrack\local\focus_policy;
 use PHPUnit\Framework\Attributes\CoversClass;
 
 /**
@@ -111,8 +112,27 @@ final class acknowledgement_test extends advanced_testcase {
         $this->assertFalse(acknowledgement::has_reached_video_end($instance, $state));
         $this->assertFalse(acknowledgement::can_confirm($instance, $state));
 
+        $this->resetAfterTest(true);
+        $course = $this->getDataGenerator()->create_course();
+        $user = $this->getDataGenerator()->create_and_enrol($course);
+        $instance->course = $course->id;
+        $state->userid = $user->id;
+        $state->lastposition = 60;
+        $instance->pauseonfocusloss = 1;
+        set_config('focuslosspolicy', 'strict', 'mod_videotrack');
+        $this->assertFalse(acknowledgement::can_confirm($instance, $state));
+        $state->intervaljson = '[[60,75]]';
+        $this->assertFalse(acknowledgement::can_confirm($instance, $state));
+        $instance->pauseonfocusloss = 0;
+        $this->assertTrue(acknowledgement::can_confirm($instance, $state));
+        $instance->pauseonfocusloss = 1;
         $state->intervaljson = '[[0,59.2]]';
         $this->assertTrue(acknowledgement::has_reached_video_end($instance, $state));
+        $this->assertTrue(acknowledgement::can_confirm($instance, $state));
+
+        $state->intervaljson = '[[0,20]]';
+        $groupid = focus_policy::ensure_exception_group((int)$course->id);
+        $this->getDataGenerator()->create_group_member(['groupid' => $groupid, 'userid' => $user->id]);
         $this->assertTrue(acknowledgement::can_confirm($instance, $state));
     }
 

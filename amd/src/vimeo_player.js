@@ -25,8 +25,9 @@ define([
     'mod_videotrack/core/player/forum',
     'mod_videotrack/core/player/timed_text',
     'mod_videotrack/core/player/focus_guard',
+    'mod_videotrack/core/player/acknowledgement',
     'mod_videotrack/core/debug'
-], function(Log, Api, Adapter, Utils, Ui, Progress, State, Reactions, Tracker, PlayerCore, Forum, TimedText, FocusGuard, Debug) {
+], function(Log, Api, Adapter, Utils, Ui, Progress, State, Reactions, Tracker, PlayerCore, Forum, TimedText, FocusGuard, Acknowledgement, Debug) {
     'use strict';
 
 
@@ -76,7 +77,12 @@ define([
             errorMessage: 'vimeo-player-event',
             requestScope: state.ajaxRequestScope,
             wallclockstart: wallclockstart
-        }).then(updateProgress);
+        }).then(function(response) {
+            if (response && response.accepted === true) {
+                Acknowledgement.confirmCoverage(config, response.intervaljson, false);
+            }
+            return updateProgress(response);
+        });
     }
 
     function hasPlayer(methods, capability) {
@@ -537,7 +543,9 @@ define([
                     return false;
                 }
                 return player.getPaused().then(function(paused) {
-                    if (paused || document.hidden || state.playing || startSegment(safeCurrent) === false) {
+                    if (paused || document.hidden || state.playing || state.focusSuspended ||
+                            (config.pauseonfocusloss && config.focuslosspolicy === 'strict' && focusGuard &&
+                            !focusGuard.setPlaying(true)) || startSegment(safeCurrent) === false) {
                         return false;
                     }
                     startHeartbeat();
@@ -649,7 +657,7 @@ define([
     }
 
     function pollVimeoRuntime() {
-        if (!player || state.seekblocked || document.hidden) {
+        if (!player || state.focusSuspended || state.seekblocked || document.hidden) {
             return;
         }
         Promise.all([
@@ -696,6 +704,12 @@ define([
     }
 
     function handleVimeoTime(current, playbackRate, duration) {
+        if (focusGuard) {
+            focusGuard.checkStrictFocus();
+        }
+        if (state.focusSuspended) {
+            return;
+        }
         if (document.hidden) {
             return;
         }
@@ -715,6 +729,7 @@ define([
         if (isReplaySeekActive()) {
             Tracker.syncTime(state, current, rate);
             updateLiveIntervalBar(current);
+            Acknowledgement.observe(config, state, current, saveSegment);
             if (Tracker.shouldStopReplay(state, current)) {
                 state._vimeoReplaySeekUntil = 0;
                 Adapter.pause(function() {
@@ -745,6 +760,7 @@ define([
             rememberResumePosition(current);
             markAllowedForwardTime(current);
             updateLiveIntervalBar(current);
+            Acknowledgement.observe(config, state, current, saveSegment);
             return;
         }
         if (Math.abs(current - previous) > threshold) {
@@ -769,6 +785,7 @@ define([
             markAllowedForwardTime(current);
         }
         updateLiveIntervalBar(current);
+        Acknowledgement.observe(config, state, current, saveSegment);
         if (Tracker.shouldStopReplay(state, current)) {
             Adapter.pause(function() {
                 return player.pause();
@@ -1090,6 +1107,9 @@ define([
 
     function startHeartbeat() {
         Tracker.startPolling(state, function() {
+            if (focusGuard) {
+                focusGuard.checkStrictFocus();
+            }
             Tracker.runHeartbeat({
                 state: state,
                 heartbeatInterval: HEARTBEAT_INTERVAL,
@@ -1441,8 +1461,8 @@ define([
         buildVimeoSkipButtons();
 
         player.on('play', function() {
-            if (focusGuard) {
-                focusGuard.setPlaying(true);
+            if (focusGuard && !focusGuard.setPlaying(true)) {
+                return;
             }
             state.ended = false;
             markVimeoPlaybackObserved();
@@ -1577,7 +1597,10 @@ define([
             stopHeartbeat();
             rememberResumePosition(state.lasttime);
             closeSegment('ended').then(function() {
-                Ui.notifyVideoEnded();
+                if (!focusGuard || focusGuard.mayAnnounceEnd(getMaxWatchedFromIntervals(state.intervaljson))) {
+                    Acknowledgement.confirmCoverage(config, state.intervaljson, true);
+                    Ui.notifyVideoEnded();
+                }
             });
             setReactionButtons(false); // Keep learner controls available while recording the ended state.
         });
@@ -2020,6 +2043,7 @@ define([
             config: config,
             state: state,
             getCurrentTime: getCurrentVideoTime,
+            saveSegment: saveSegment,
             pause: function() {
                 return player && player.pause ? player.pause() : null;
             },

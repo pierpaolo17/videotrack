@@ -14,8 +14,9 @@ define([
     'mod_videotrack/core/player/forum',
     'mod_videotrack/core/player/timed_text',
     'mod_videotrack/core/player/focus_guard',
+    'mod_videotrack/core/player/acknowledgement',
     'mod_videotrack/core/debug'
-], function(Log, Api, Adapter, Utils, Ui, Progress, State, Reactions, Tracker, PlayerCore, Forum, TimedText, FocusGuard, Debug) {
+], function(Log, Api, Adapter, Utils, Ui, Progress, State, Reactions, Tracker, PlayerCore, Forum, TimedText, FocusGuard, Acknowledgement, Debug) {
     'use strict';
 
     var player = null;
@@ -279,7 +280,12 @@ define([
             errorMessage: 'youtube-player-event',
             requestScope: state.ajaxRequestScope,
             wallclockstart: wallclockstart
-        }).then(updateProgress);
+        }).then(function(response) {
+            if (response && response.accepted === true) {
+                Acknowledgement.confirmCoverage(config, response.intervaljson, false);
+            }
+            return updateProgress(response);
+        });
     }
 
     function hasPlayer(methods, capability) {
@@ -483,6 +489,12 @@ define([
     }
 
     function handleSeekByPolling() {
+        if (focusGuard) {
+            focusGuard.checkStrictFocus();
+        }
+        if (state.focusSuspended) {
+            return;
+        }
         if (!hasPlayer(['getCurrentTime'])) {
             return;
         }
@@ -521,6 +533,7 @@ define([
         if (Math.abs(delta) < 0.2) {
             state.lasttime = current;
             updateLiveIntervalBar(current);
+            Acknowledgement.observe(config, state, current, saveSegment);
             return;
         }
         var rate = enforceMaxPlaybackRate('YouTube seek polling playback rate');
@@ -538,6 +551,7 @@ define([
             rememberResumePosition(current);
             markAllowedForwardTime(current);
             updateLiveIntervalBar(current);
+            Acknowledgement.observe(config, state, current, saveSegment);
             return;
         }
         if (Math.abs(delta) > threshold) {
@@ -593,6 +607,7 @@ define([
             markAllowedForwardTime(current);
         }
         updateLiveIntervalBar(current);
+        Acknowledgement.observe(config, state, current, saveSegment);
         if (Tracker.shouldStopReplay(state, current)) {
             Adapter.pause(function() {
                 return player.pauseVideo();
@@ -607,8 +622,8 @@ define([
             return player.getDuration ? player.getDuration() : state.duration;
         }, Log, 'YouTube');
         if (event.data === YT.PlayerState.PLAYING) {
-            if (focusGuard) {
-                focusGuard.setPlaying(true);
+            if (focusGuard && !focusGuard.setPlaying(true)) {
+                return;
             }
             enforceMaxPlaybackRate('YouTube state-change playback rate');
             // Do not treat the first PLAYING notification as a learner seek.
@@ -642,7 +657,10 @@ define([
             state.ended = true;
             setReactionButtons(false); // Keep reactions available while recording the ended state.
             closeCurrentSegment('ended').then(function() {
-                Ui.notifyVideoEnded();
+                if (!focusGuard || focusGuard.mayAnnounceEnd(getMaxWatchedFromIntervals(state.intervaljson))) {
+                    Acknowledgement.confirmCoverage(config, state.intervaljson, true);
+                    Ui.notifyVideoEnded();
+                }
             });
         }
     }
@@ -1143,6 +1161,7 @@ define([
             config: config,
             state: state,
             getCurrentTime: getCurrentVideoTime,
+            saveSegment: saveSegment,
             pause: function() {
                 return player && player.pauseVideo ? player.pauseVideo() : null;
             },

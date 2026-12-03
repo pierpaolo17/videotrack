@@ -8,6 +8,8 @@ Per activity, a teacher may enable integrity recording, hidden/focus pause, best
 
 The recommended policy pauses when `document.visibilityState` becomes hidden. A window blur starts a grace timer and may be recorded, but it does not pause unless the administrator enables strict mode. Returning focus or interacting with a provider iframe cancels the pending action. This avoids treating screen readers, password managers, browser controls and operating-system dialogs as automatic misconduct.
 
+Under strict focus control the site grace period applies to loss of window focus. Keyboard focus inside the player iframe counts as focus within the activity. Switching windows on a second monitor starts the grace period even if the iframe remains the active element. A hidden tab pauses immediately. The current watched segment closes when the pause is requested. Returning to the activity permits playback to resume.
+
 When strict mode is required, each course containing VideoTrack receives a hidden, non-participating core group whose stable idnumber is `mod_videotrack_focus_exception`. Membership changes only the effective strict blur policy to `hiddenonly`; it never permits hidden-tab playback or bypasses server validation, seek, rate, completion or interaction rules. VideoTrack stores no reason for membership and reads the Moodle core group relation directly because hidden membership is intentionally not exposed by normal visibility-aware helpers.
 
 ## Server-authoritative playback credit
