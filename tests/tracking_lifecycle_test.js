@@ -83,6 +83,12 @@ function harness() {
                 testReplay: replayFragment,
                 init: function (`);
         }
+        if (rel === 'vimeo_player') {
+            source = source.replace(/\binit\s*:\s*function\s*\(/, `
+                testSetup: function(c, p) { config = c; player = p; },
+                testReplay: replayVimeoFragment,
+                init: function (`);
+        }
         context.define = (...args) => {
             if (typeof args[0] === 'string') args.shift();
             const deps = args[0];
@@ -92,6 +98,9 @@ function harness() {
         vm.runInContext(source, context, {filename: rel + '.js'});
         return modules.get(name);
     }
+    const resume = load('mod_videotrack/core/player/resume');
+    core.rememberResumePosition = resume.remember;
+    core.resolveResumePosition = resume.resolve;
     return {load, stubs, requests, timers, nodes, document, window, core,
         time: value => { now = value; }, emit: name => (listeners[name] || []).slice().forEach(fn => fn()),
         observerCount: () => /IntersectionObserver/.test(fs.readFileSync(path.join(root, 'amd/src/core/player/focus_guard.js'), 'utf8'))};
@@ -365,13 +374,14 @@ async function configuredEndScopeAndSeek() {
 async function focusPolicyScope() {
     for (const [policy, enabled, grace, expected] of [
         ['strict', true, 0, 1], ['strict', true, 12000, 0],
-        ['hiddenonly', true, 0, 0], ['strict', false, 0, 0]
+        ['hiddenonly', true, 0, 1], ['strict', false, 0, 0], ['exception', true, 0, 0]
     ]) {
         const h = harness();
         let pauses = 0, focused = true;
         h.document.hasFocus = () => focused;
         const guard = h.load('mod_videotrack/core/player/focus_guard').create({
-            state: {}, config: {focuslosspolicy: policy, pauseonfocusloss: enabled, focuslossgracems: grace},
+            state: {}, config: {focuslosspolicy: policy, pauseonfocusloss: enabled, focuslossgracems: grace,
+                focuswindowpause: policy !== 'exception'},
             pause: () => { pauses++; }
         });
         guard.setPlaying(true);
@@ -404,18 +414,113 @@ async function randomPause() {
     assert.strictEqual(state.intervaljson, '[[0,30]]', 'resume preserves the acknowledged earlier intervals');
     guard.destroy();
 }
+async function focusRewindAndResume() {
+    for (const accepted of [true, false]) {
+        const h = harness();
+        let focused = true, time = 20;
+        h.document.hasFocus = () => focused;
+        const state = {intervaljson: '[[0,20]]', segmentstart: null};
+        const track = h.load('mod_videotrack/core/tracker');
+        const pending = deferred();
+        const seeks = [];
+        const guard = h.load('mod_videotrack/core/player/focus_guard').create({
+            state, config: {focuswindowpause: true, pauseonfocusloss: true, focuslosspolicy: 'hiddenonly',
+                focuslossgracems: 5000}, getCurrentTime: () => time, pause() {},
+            saveSegment: (a, b) => { assert.deepStrictEqual([a, b], [20, 33]); return pending.promise; },
+            rewind: target => seeks.push(target)
+        });
+        track.openSegment(state, 20, 100, 1);
+        guard.setPlaying(true);
+        focused = false; time = 28;
+        h.emit('blur');
+        h.time(110000); time = 39;
+        guard.checkStrictFocus();
+        focused = true;
+        h.emit('focus');
+        assert.strictEqual(guard.setPlaying(true), false);
+        pending.resolve({accepted});
+        await pause();
+        assert.deepStrictEqual(seeks, [accepted ? 28 : 20]);
+        assert.strictEqual(guard.setPlaying(true), true);
+        guard.destroy();
+    }
+    const h = harness(), resume = h.load('mod_videotrack/core/player/resume');
+    const config = {resumeposition: 599, resumestoragekey: 'scoped', allowseekforward: false};
+    const hints = new Map();
+    h.window.localStorage = {getItem: k => hints.get(k) || null, setItem: (k, v) => hints.set(k, v)};
+    resume.remember(config, 592);
+    assert.strictEqual(resume.resolve(config, 585), 592);
+    resume.remember(config, 46);
+    assert.strictEqual(resume.resolve(config, 585), 46);
+    config.resumemodified = 101;
+    assert.strictEqual(resume.resolve(config, 585), 599);
+    config.resumeenabled = false;
+    assert.strictEqual(resume.resolve(config, 585), 0);
+}
+async function personalItemClickTime() {
+    for (const [module, item, time] of [['notes', 'note', 590], ['bookmarks', 'bookmark', 595]]) {
+        const h = harness();
+        let click, position = time;
+        const noop = () => {};
+        const requests = [];
+        const flush = deferred();
+        const button = {
+            setAttribute: noop, removeAttribute: noop, classList: {add: noop, remove: noop, toggle: noop},
+            addEventListener(event, handler) { if (event === 'click') click = handler; }
+        };
+        h.nodes.set('videotrack-' + item + '-save', button);
+        h.nodes.set('videotrack-' + item + '-input', {value: 'Observation', addEventListener: noop});
+        h.nodes.set('videotrack-bookmarks-list', {addEventListener: noop});
+        h.load('mod_videotrack/core/player/' + module).installHandler({
+            config: {studentnotesenabled: true, bookmarksenabled: true, cmid: 47},
+            state: {sessionid: 'timeline'},
+            Utils: {safeInt: (v, fallback) => Number(v) || fallback},
+            Api: {call(method, args) { requests.push([method, args.videotime]); return Promise.resolve({}); }},
+            getCurrentVideoTime: () => Promise.resolve(position),
+            saveCurrentProgress(reason) { assert.strictEqual(reason, item); return flush.promise; },
+            showStatusMessage: noop
+        });
+        click({preventDefault: noop});
+        position = 599;
+        await pause();
+        assert.deepStrictEqual(requests, []);
+        flush.resolve({accepted: true, savedvideotimeend: 585});
+        await pause();
+        assert.deepStrictEqual(requests, [['mod_videotrack_save_' + item, time]]);
+    }
+}
+async function vimeoReplayStorage() {
+    const h = harness(), removed = [], seeks = [];
+    const key = 'videotrack:lastposition:fixture';
+    h.window.localStorage = {removeItem: name => removed.push(name)};
+    const provider = h.load('mod_videotrack/vimeo_player');
+    const pending = deferred(); // The previous resume hint must be gone while the SDK seek is pending.
+    provider.testSetup({resumestoragekey: key}, {
+        setCurrentTime: target => { seeks.push(target); return pending.promise; }
+    });
+    provider.testReplay(42, 48, 'fixture');
+    assert.deepStrictEqual(removed, [key]);
+    assert.deepStrictEqual(seeks, [42]);
+}
 async function durationAndStaleResponses() {
     const h = harness();
     const adapter = h.load('mod_videotrack/core/adapter');
     const progress = h.load('mod_videotrack/core/progress');
     const state = {configuredduration: 1172, duration: 1172, intervaljson: '[[0,96]]'};
-    assert.strictEqual(adapter.getDuration(state, () => 2344), 1172, 'configured duration owns the denominator');
+    assert.strictEqual(adapter.getDuration(state, () => 2344), 2344, 'provider owns the player timeline');
     progress.updateProgress({accepted: true, intervaljson: '[[0,32]]'}, state, {}, h.core, {});
     assert.strictEqual(state.intervaljson, '[[0,96]]', 'out-of-order responses cannot shrink known coverage');
     h.nodes.set('videotrack-progress-percent', {});
     state.segmentstart = 96;
     state.playing = true;
     progress.updateLiveProgress(state, 96, {}, h.core, {});
+    assert.strictEqual(h.nodes.get('videotrack-progress-percent').textContent, '8.19%');
+    state.playing = false;
+    state.segmentstart = null;
+    h.nodes.set('videotrack-covered-seconds', {});
+    progress.updateProgress({accepted: false, uniquecoveredseconds: 0, completionpercent: 0, intervaljson: '[]'},
+        state, {formatSeconds: String}, h.core, {});
+    assert.strictEqual(h.nodes.get('videotrack-covered-seconds').textContent, '96');
     assert.strictEqual(h.nodes.get('videotrack-progress-percent').textContent, '8.19%');
 }
 async function youtubeHeartbeat() {
@@ -555,7 +660,7 @@ async function youtubeForbiddenSeekAfterReplay() {
 (async () => {
     for (const test of [boundaryRace, rejectionAndNewSegment, tabPauseAndScroll, strictFocusBoundary, youtubeStrictEnded,
         configuredEndDuringCredits, configuredEndScopeAndSeek, focusPolicyScope, randomPause,
-        durationAndStaleResponses, youtubeHeartbeat, programmaticSeekStateEvents,
+        personalItemClickTime, vimeoReplayStorage, focusRewindAndResume, durationAndStaleResponses, youtubeHeartbeat, programmaticSeekStateEvents,
         youtubeReportReplay, youtubeForbiddenSeekAfterReplay]) {
         if (process.env.VT_TRACKING_TEST && process.env.VT_TRACKING_TEST !== test.name) continue;
         await test();

@@ -82,7 +82,7 @@ class save_reaction extends external_api {
         $userid = (int)$USER->id;
         $reaction = self::load_active_reaction($videotrack, (int)$params['reactionid']);
         $now = time();
-        $videotime = self::normalise_video_time($videotrack, (float)$params['videotime']);
+        $videotime = self::normalise_video_time((float)$params['videotime']);
         self::require_watched_position($videotrack, $userid, $params['sessionid'], $videotime);
         self::require_burst_limit($videotrack, $userid, $now);
 
@@ -182,16 +182,13 @@ class save_reaction extends external_api {
     }
 
     /**
-     * Rounds a requested video time and clamps it to the configured duration.
+     * Rounds the validated media timestamp to the stored precision.
      *
-     * @param \stdClass $videotrack Activity record.
      * @param float $requestedtime Requested video time.
      * @return float
      */
-    private static function normalise_video_time(\stdClass $videotrack, float $requestedtime): float {
-        $videotime = max(0.0, round($requestedtime, 3));
-        $duration = (float)($videotrack->durationseconds ?? 0);
-        return $duration > 0 ? min($videotime, $duration) : $videotime;
+    private static function normalise_video_time(float $requestedtime): float {
+        return max(0.0, round($requestedtime, 3));
     }
 
     /**

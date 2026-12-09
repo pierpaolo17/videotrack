@@ -1,5 +1,12 @@
 # VideoTrack changelog
 
+## 1.8.2 - 2026-12-04
+
+- Pause after sustained focus loss in both site modes when enabled for the learner. Resume five seconds
+  before the saved boundary. A course accessibility exception still permits using another window.
+- Keep certified coverage bounded by the teacher’s cutoff while using the media timeline for resume,
+  personal notes and bookmarks. Preserve the latest viewing position after rewinding.
+
 ## 1.8.1 - 2026-12-03
 
 - Pause strict-policy learner playback when the document loses focus beyond the configured grace period,

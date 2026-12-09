@@ -566,58 +566,12 @@ define([
         return Promise.resolve(true);
     }
 
-    function getResumeStorageKey() {
-        return config && typeof config.resumestoragekey === 'string' ? config.resumestoragekey : '';
-    }
-
-    function readStoredResumePosition() {
-        var stored;
-        var allowed;
-        try {
-            stored = getResumeStorageKey() && window.localStorage
-                ? window.localStorage.getItem(getResumeStorageKey()) : null;
-        } catch (e) {
-            stored = null;
-        }
-        stored = Number(stored);
-        if (!isFinite(stored) || stored <= 2) {
-            return 0;
-        }
-        if (config && config.allowseekforward === false) {
-            allowed = getMaxWatchedFromIntervals(state.intervaljson || config.intervaljson);
-            if (allowed > 0 && stored > allowed + 0.75) {
-                return allowed;
-            }
-        }
-        return stored;
-    }
-
     function rememberResumePosition(position) {
-        position = Tracker.normaliseTime(position);
-        if (position <= 2) {
-            return;
-        }
-        try {
-            if (getResumeStorageKey() && window.localStorage) {
-                window.localStorage.setItem(getResumeStorageKey(), String(position));
-            }
-        } catch (e) {
-            // Browser storage may be disabled; DB resume remains authoritative.
-        }
+        PlayerCore.rememberResumePosition(config, Tracker.normaliseTime(position));
     }
 
     function resolveResumePosition() {
-        var serverPosition = Number(config && config.resumeposition) || 0;
-        var storedPosition = readStoredResumePosition();
-        var position = Math.max(serverPosition, storedPosition);
-        var allowed;
-        if (config && config.allowseekforward === false && (config.intervaljson || state.intervaljson)) {
-            allowed = getMaxWatchedFromIntervals(state.intervaljson || config.intervaljson);
-            if (position > allowed + 0.75) {
-                return allowed;
-            }
-        }
-        return position;
+        return PlayerCore.resolveResumePosition(config, getMaxWatchedFromIntervals(state.intervaljson || config.intervaljson));
     }
 
     function startVimeoRuntimePolling() {
@@ -671,7 +625,7 @@ define([
             var rate = Number(values[2]) || state.playbackrate || 1;
             var duration = Number(values[3]) || state.duration || config.duration || 0;
             if (duration > 0) {
-                state.duration = state.configuredduration || duration;
+                state.duration = duration;
             }
             rate = enforcePlaybackRateValue(rate, 'Vimeo runtime playback rate');
             if (paused) {
@@ -720,7 +674,7 @@ define([
         var expectedDelta;
         var threshold;
         if (duration) {
-            state.duration = state.configuredduration || Number(duration) || state.duration;
+            state.duration = Number(duration) || state.duration;
         }
         state.lastSeekPollAt = now;
         if (state.seekblocked) {
@@ -1335,8 +1289,8 @@ define([
         state._pendingResume = null;
         state._pendingReplayStart = target;
         try {
-            if (getResumeStorageKey() && window.localStorage) {
-                window.localStorage.removeItem(getResumeStorageKey());
+            if (config && config.resumestoragekey && window.localStorage) {
+                window.localStorage.removeItem(config.resumestoragekey);
             }
         } catch (storageError) {
             // Browser storage may be disabled; ignore.
@@ -1419,7 +1373,7 @@ define([
             }, Log, 'Vimeo duration');
             state.intervaljson = state.intervaljson || config.intervaljson || '[]';
             if (config.intervaljson && state.duration) {
-                PlayerCore.updateIntervalBar(config.intervaljson, state.duration, Log);
+                PlayerCore.updateIntervalBar(config.intervaljson, config.duration || state.duration, Log);
             }
             var resumePosition = resolveResumePosition();
             var directReplayStart = typeof config.replaystart === 'number' && config.replaystart >= 0
@@ -1432,7 +1386,7 @@ define([
                     typeof config.replayend === 'number' ? config.replayend : null,
                     'Vimeo direct replay'
                 );
-            } else if (resumePosition > 2) {
+            } else if (resumePosition > 0) {
                 markVimeoProgrammaticSeek(resumePosition);
                 markAllowedForwardTime(resumePosition);
                 player.setCurrentTime(resumePosition).then(function() {
@@ -1583,7 +1537,9 @@ define([
                 focusGuard.setPlaying(false);
             }
             stopHeartbeat();
-            rememberResumePosition(state.lasttime);
+            if (!state.focusSuspended) {
+                rememberResumePosition(state.lasttime);
+            }
             closeSegment('pause');
             setReactionButtons(false);
         });
@@ -1595,7 +1551,9 @@ define([
             }
             state.ended = true;
             stopHeartbeat();
-            rememberResumePosition(state.lasttime);
+            if (!state.focusSuspended) {
+                rememberResumePosition(state.lasttime);
+            }
             closeSegment('ended').then(function() {
                 if (!focusGuard || focusGuard.mayAnnounceEnd(getMaxWatchedFromIntervals(state.intervaljson))) {
                     Acknowledgement.confirmCoverage(config, state.intervaljson, true);
@@ -2033,7 +1991,15 @@ define([
         if (state.seekblocked || state._vimeoBlockedSeekInProgress || state._vimeoBlockedSeekResume) {
             return Tracker.normaliseTime(state.lasttime);
         }
-        return getCurrentVideoTime();
+        var previous = Tracker.normaliseTime(state.lasttime);
+        var frontier = getAllowedForwardLimit();
+        return Promise.resolve(readVimeoValue('getCurrentTime', previous)).then(function(value) {
+            var time = Tracker.normaliseTime(value);
+            if (config.allowseekforward === false && time > Math.max(previous, frontier) + Math.max(2, 1 + (Number(state.playbackrate) || 1))) {
+                return previous;
+            }
+            return time;
+        });
     }
 
 
@@ -2044,6 +2010,11 @@ define([
             state: state,
             getCurrentTime: getCurrentVideoTime,
             saveSegment: saveSegment,
+            rewind: function(target) {
+                markVimeoProgrammaticSeek(target);
+                rememberResumePosition(target);
+                return player.setCurrentTime(target);
+            },
             pause: function() {
                 return player && player.pause ? player.pause() : null;
             },
@@ -2186,6 +2157,7 @@ define([
     return {
         init: function(initConfig) {
             config             = resolveConfig(initConfig);
+            state.intervaljson = config.intervaljson || '[]';
             state.configuredduration = Math.max(0, Number(config.duration) || 0);
             state.duration = state.configuredduration || state.duration;
             PlayerCore.configureStatus(config);
@@ -2205,7 +2177,7 @@ define([
             initialiseFocusGuard();
             if (config.intervaljson && config.duration) {
                 state.duration = Number(config.duration) || state.duration;
-                PlayerCore.updateIntervalBar(config.intervaljson, state.duration, Log);
+                PlayerCore.updateIntervalBar(config.intervaljson, config.duration || state.duration, Log);
             }
             installGlobalListeners();
             installReactionHandler();

@@ -1,5 +1,7 @@
 # Dichiarazione di presa visione
 
+La durata configurata indica il termine della copertura certificata. Riproduzione, ripresa e annotazioni personali usano la linea temporale del video, inclusi i titoli di coda. Il server valida i segmenti per verificare i tempi delle interazioni e limita la copertura utile al completamento all’intervallo configurato.
+
 La funzione è disabilitata per default e ha una sezione autonoma nel form. Il docente inserisce testo formattato e sceglie “in qualsiasi momento” oppure “dopo l’ultimo secondo”. L’hash versione include testo, formato e modalità.
 
 Quando la visione raggiunge la durata impostata dal docente, il player invia subito il segmento a Moodle. Se il tratto salvato copre quel punto, la casella diventa disponibile anche mentre scorrono i titoli di coda. Lo studente deve spuntarla e inviare la conferma. Al termine naturale del video si applica la tolleranza di un secondo. Il server verifica nuovamente il progresso salvato quando riceve il form POST con `sesskey`.

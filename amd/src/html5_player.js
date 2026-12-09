@@ -94,19 +94,10 @@ define([
      * Clamp automatic resume to progress the server has already validated when
      * forward seeking is disabled.
      *
-     * @param {*} candidate Resume candidate in seconds.
      * @returns {number} Safe resume position.
      */
-    function resolveResumePosition(candidate) {
-        var position = Tracker.normaliseTime(candidate);
-        var allowed;
-        if (config && config.allowseekforward === false && (config.intervaljson || state.intervaljson)) {
-            allowed = getMaxWatchedFromIntervals(state.intervaljson || config.intervaljson);
-            if (position > allowed + 0.75) {
-                return allowed;
-            }
-        }
-        return position;
+    function resolveResumePosition() {
+        return PlayerCore.resolveResumePosition(config, getMaxWatchedFromIntervals(state.intervaljson || config.intervaljson));
     }
 
     function markAllowedForwardTime(current) {
@@ -1070,8 +1061,8 @@ define([
                     typeof config.replayend === 'number' ? config.replayend : null
                 );
             } else {
-                var resumePosition = resolveResumePosition(config.resumeposition);
-                if (resumePosition > 2 && resumePosition < (state.duration || Infinity)) {
+                var resumePosition = resolveResumePosition();
+                if (resumePosition > 0 && resumePosition <= (state.duration || Infinity)) {
                     startProgrammaticSeek(resumePosition);
                     Tracker.syncTime(state, resumePosition, safeNumber(media.playbackRate, 1));
                     markAllowedForwardTime(Math.max(resumePosition, getMaxWatchedFromIntervals(state.intervaljson)));
@@ -1239,6 +1230,7 @@ define([
             Tracker.syncTime(state, current, rate);
             markAllowedForwardTime(current);
             Progress.updateLiveProgress(state, current, Utils, PlayerCore, Log);
+            PlayerCore.rememberResumePosition(config, current);
             Acknowledgement.observe(config, state, current, saveSegment);
             if (Tracker.shouldStopReplay(state, current)) {
                 Adapter.pause(function() {
@@ -1524,7 +1516,15 @@ define([
         if (state.seekblocked || state._html5BlockedSeekResume) {
             return Tracker.normaliseTime(state.lasttime);
         }
-        return getCurrentVideoTime();
+        var previous = Tracker.normaliseTime(state.lasttime);
+        var frontier = getAllowedForwardLimit();
+        return Promise.resolve(media ? media.currentTime : previous).then(function(value) {
+            var time = Tracker.normaliseTime(value);
+            if (config.allowseekforward === false && time > Math.max(previous, frontier) + Math.max(2, 1 + (Number(state.playbackrate) || 1))) {
+                return previous;
+            }
+            return time;
+        });
     }
 
     /** Initialise privacy-safe integrity indicators and optional focus controls. */
@@ -1534,6 +1534,10 @@ define([
             state: state,
             getCurrentTime: getCurrentVideoTime,
             saveSegment: saveSegment,
+            rewind: function(target) {
+                startProgrammaticSeek(target);
+                PlayerCore.rememberResumePosition(config, target);
+            },
             pause: function() {
                 return media ? media.pause() : null;
             },
@@ -1659,6 +1663,7 @@ define([
         init: function(initConfig) {
             controlBar        = null;
             config             = resolveConfig(initConfig);
+            state.intervaljson = config.intervaljson || '[]';
             state.configuredduration = Math.max(0, Number(config.duration) || 0);
             state.duration = state.configuredduration || state.duration;
             PlayerCore.configureStatus(config);
