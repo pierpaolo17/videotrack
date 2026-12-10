@@ -632,6 +632,10 @@ define([
                 if (state._vimeoBlockedSeekInProgress || state._vimeoBlockedSeekResume) {
                     return;
                 }
+                // An unchanged idle sample is not a new learner position.
+                if (!state.playing && current === state.lasttime) {
+                    return;
+                }
                 handleVimeoTime(current, rate, duration);
                 pauseRuntimeSegment(current);
                 return;
@@ -1365,7 +1369,6 @@ define([
                     focusGuard.applyPictureInPicturePolicy(element);
                 }).catch(Log.debug);
             }
-            startVimeoRuntimePolling();
             return player.getDuration();
         }).then(function(d) {
             state.duration = Adapter.getDuration(state, function() {
@@ -1379,9 +1382,10 @@ define([
             var directReplayStart = typeof config.replaystart === 'number' && config.replaystart >= 0
                 ? config.replaystart : null;
             initialiseKnownProgress(directReplayStart !== null ? 0 : (resumePosition || 0));
+            var initialSeek;
             // An explicit report/replay link takes precedence over the saved resume point.
             if (directReplayStart !== null) {
-                replayVimeoFragment(
+                initialSeek = replayVimeoFragment(
                     directReplayStart,
                     typeof config.replayend === 'number' ? config.replayend : null,
                     'Vimeo direct replay'
@@ -1389,7 +1393,7 @@ define([
             } else if (resumePosition > 0) {
                 markVimeoProgrammaticSeek(resumePosition);
                 markAllowedForwardTime(resumePosition);
-                player.setCurrentTime(resumePosition).then(function() {
+                initialSeek = player.setCurrentTime(resumePosition).then(function() {
                     consumeVimeoProgrammaticSeek(resumePosition);
                     showResumeNotice(resumePosition);
                 }).catch(function() {
@@ -1402,6 +1406,11 @@ define([
             // Enforce maxplaybackrate when the media loads.
             installPlaybackRateGuard();
             enforceMaxPlaybackRate('Vimeo loaded playback rate');
+            // Read the SDK clock only after it has applied the initial playback position.
+            return initialSeek;
+        }).then(startVimeoRuntimePolling).catch(function(error) {
+            Log.debug(error);
+            startVimeoRuntimePolling();
         });
 
         // Captions: activate the pre-loaded Vimeo track matching the language code.
