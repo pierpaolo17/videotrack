@@ -97,7 +97,7 @@ class save_note extends external_api {
         }
 
         [$text, $truncated] = self::normalise_note_text($params['notetext']);
-        $videotime = self::normalise_video_time($videotrack, (float)$params['videotime']);
+        $videotime = (float)$params['videotime'];
         self::require_watched_position($videotrack, (int)$USER->id, $params['sessionid'], $videotime);
         self::require_note_rate_limit($videotrack, (int)$USER->id);
 
@@ -126,18 +126,6 @@ class save_note extends external_api {
         }
 
         return [$text, $truncated];
-    }
-
-    /**
-     * Clamps the requested timestamp to the known media duration.
-     *
-     * @param \stdClass $videotrack Activity record.
-     * @param float $rawtime Requested timestamp.
-     * @return float Normalised timestamp.
-     */
-    private static function normalise_video_time(\stdClass $videotrack, float $rawtime): float {
-        $duration = (float)($videotrack->durationseconds ?? 0);
-        return max(0.0, $duration > 0 ? min($rawtime, $duration) : $rawtime);
     }
 
     /**

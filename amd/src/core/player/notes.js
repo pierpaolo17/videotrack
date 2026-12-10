@@ -255,10 +255,9 @@ define([
             saveBtn.setAttribute('aria-disabled', 'true');
             saveBtn.setAttribute('aria-busy', 'true');
             saveBtn.classList.add('videotrack-note-save-saving');
-            Promise.resolve(saveCurrentProgress('note')).then(function(progressResponse) {
-                return Promise.resolve(getCurrentVideoTime()).then(function(time) {
-                    currentTime = resolveNoteTime(progressResponse, time);
-                });
+            Promise.resolve(getCurrentVideoTime()).then(function(time) {
+                currentTime = resolveNoteTime(null, time);
+                return saveCurrentProgress('note');
             }).then(function() {
                 return ajax('mod_videotrack_save_note', {
                     cmid: config.cmid,

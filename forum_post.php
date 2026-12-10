@@ -44,16 +44,12 @@ $context = context_module::instance($cm->id);
 require_capability('mod/videotrack:view', $context);
 
 $duration = max(0.0, (float)($videotrack->durationseconds ?? 0));
-$time = max(0, $time);
-if ($duration > 0) {
-    $time = min($time, (int)round($duration));
-}
+$time = max(0, min(86400, $time));
 $timestamp = videotrack_format_video_timestamp((float)$time, $duration);
 $replayurl = videotrack_build_replay_url(
     (int)$cm->id,
     (float)$time,
-    (int)($videotrack->clusterwindow ?? 30),
-    $duration
+    (int)($videotrack->clusterwindow ?? 30)
 );
 
 $pageparams = ['id' => $cm->id, 'time' => $time];

@@ -1,8 +1,8 @@
 # Inventario delle funzioni
 
-Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni e metodi nominati; le voci AMD includono dichiarazioni nominate, espressioni funzione assegnate e funzioni-metodo di oggetti.
+Generato dall’albero sorgente VideoTrack 1.8.2. Le voci PHP includono funzioni e metodi nominati; le voci AMD includono dichiarazioni nominate, espressioni funzione assegnate e funzioni-metodo di oggetti.
 
-**Funzioni/metodi PHP:** 1639 (1632 distribuite e 7 helper CI solo repository). **Callable AMD nominati:** 677.
+**Funzioni/metodi PHP:** 1637 (1630 distribuite e 7 helper CI solo repository). **Callable AMD nominati:** 678.
 
 | Posizione | Callable | Responsabilità |
 |---|---|---|
@@ -41,20 +41,20 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `amd/src/core/adapter.js:272` | `resolveSkipTarget` | Callable `resolveSkipTarget` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/adapter.js:302` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/adapter.js:329` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:362` | `normaliseVolume` | Callable `normaliseVolume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:380` | `getVolume` | Callable `getVolume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:408` | `setVolume` | Callable `setVolume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:432` | `isMuted` | Callable `isMuted` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:460` | `setMuted` | Callable `setMuted` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:483` | `getPlaybackRate` | Callable `getPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:514` | `setPlaybackRate` | Callable `setPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:541` | `isPaused` | Callable `isPaused` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:570` | `isEnded` | Callable `isEnded` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:615` | `run` | Callable `run` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:616` | `logFailure` | Callable `logFailure` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:648` | `play` | Callable `play` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:660` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/adapter.js:673` | `seek` | Callable `seek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:358` | `normaliseVolume` | Callable `normaliseVolume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:376` | `getVolume` | Callable `getVolume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:404` | `setVolume` | Callable `setVolume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:428` | `isMuted` | Callable `isMuted` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:456` | `setMuted` | Callable `setMuted` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:479` | `getPlaybackRate` | Callable `getPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:510` | `setPlaybackRate` | Callable `setPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:537` | `isPaused` | Callable `isPaused` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:566` | `isEnded` | Callable `isEnded` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:611` | `run` | Callable `run` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:612` | `logFailure` | Callable `logFailure` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:644` | `play` | Callable `play` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:656` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/adapter.js:669` | `seek` | Callable `seek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/api.js:63` | `call` | Callable `call` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/api.js:89` | `attemptRequest` | Callable `attemptRequest` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/api.js:138` | `buildSegmentArgs` | Callable `buildSegmentArgs` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -136,32 +136,32 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `amd/src/core/player/bookmarks.js:101` | `ajax` | Callable `ajax` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/bookmarks.js:109` | `restore` | Callable `restore` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/bookmarks.js:117` | `saveHandler` | Callable `saveHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/bookmarks.js:172` | `listHandler` | Callable `listHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/bookmarks.js:219` | `cleanup` | Callable `cleanup` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/bookmarks.js:171` | `listHandler` | Callable `listHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/bookmarks.js:218` | `cleanup` | Callable `cleanup` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/focus_guard.js:27` | `randomInteger` | Callable `randomInteger` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/focus_guard.js:44` | `create` | Callable `create` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:73` | `currentTime` | Callable `currentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:93` | `record` | Callable `record` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:115` | `clearRandomTimer` | Callable `clearRandomTimer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:123` | `clearBlurTimer` | Callable `clearBlurTimer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:135` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:147` | `pausePlayback` | Callable `pausePlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:165` | `clearDeadline` | Annulla la scadenza per la perdita di focus. |
-| `amd/src/core/player/focus_guard.js:173` | `hasDocumentFocus` | Verifica il focus del documento e dei frame incorporati. |
-| `amd/src/core/player/focus_guard.js:182` | `suspend` | Chiude il segmento visto e mette in pausa il player. |
-| `amd/src/core/player/focus_guard.js:217` | `startDeadline` | Avvia la tolleranza configurata. |
-| `amd/src/core/player/focus_guard.js:230` | `checkStrictFocus` | Verifica la perdita prolungata di focus durante la riproduzione. |
-| `amd/src/core/player/focus_guard.js:258` | `mayAnnounceEnd` | Verifica la copertura finale salvata prima di abilitare la conferma. |
-| `amd/src/core/player/focus_guard.js:264` | `scheduleRandomPause` | Callable `scheduleRandomPause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:288` | `noteAction` | Callable `noteAction` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:302` | `setPlaying` | Callable `setPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:335` | `noteProgress` | Callable `noteProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:357` | `applyPictureInPicturePolicy` | Callable `applyPictureInPicturePolicy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:388` | `onVisibilityChange` | Callable `onVisibilityChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:407` | `onWindowFocus` | Callable `onWindowFocus` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:412` | `onWindowBlur` | Callable `onWindowBlur` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:444` | `onShellInteraction` | Callable `onShellInteraction` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/focus_guard.js:469` | `destroy` | Callable `destroy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:76` | `currentTime` | Callable `currentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:99` | `record` | Callable `record` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:121` | `clearRandomTimer` | Callable `clearRandomTimer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:129` | `clearBlurTimer` | Callable `clearBlurTimer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:141` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:153` | `pausePlayback` | Callable `pausePlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:171` | `clearDeadline` | Annulla la scadenza per la perdita di focus. |
+| `amd/src/core/player/focus_guard.js:179` | `hasDocumentFocus` | Verifica il focus del documento e dei frame incorporati. |
+| `amd/src/core/player/focus_guard.js:188` | `suspend` | Chiude il segmento visto e mette in pausa il player. |
+| `amd/src/core/player/focus_guard.js:242` | `startDeadline` | Avvia la tolleranza configurata. |
+| `amd/src/core/player/focus_guard.js:255` | `checkStrictFocus` | Verifica la perdita prolungata di focus durante la riproduzione. |
+| `amd/src/core/player/focus_guard.js:285` | `mayAnnounceEnd` | Verifica la copertura finale salvata prima di abilitare la conferma. |
+| `amd/src/core/player/focus_guard.js:291` | `scheduleRandomPause` | Callable `scheduleRandomPause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:315` | `noteAction` | Callable `noteAction` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:329` | `setPlaying` | Callable `setPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:365` | `noteProgress` | Callable `noteProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:387` | `applyPictureInPicturePolicy` | Callable `applyPictureInPicturePolicy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:418` | `onVisibilityChange` | Callable `onVisibilityChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:437` | `onWindowFocus` | Callable `onWindowFocus` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:442` | `onWindowBlur` | Callable `onWindowBlur` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:474` | `onShellInteraction` | Callable `onShellInteraction` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/focus_guard.js:499` | `destroy` | Callable `destroy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/forum.js:19` | `resolveForumTime` | Callable AMD nominato `resolveForumTime`; vedere JSDoc e chiamanti per il contratto corrente. |
 | `amd/src/core/player/forum.js:34` | `install` | Callable `install` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/forum.js:43` | `setBusy` | Callable `setBusy` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -186,8 +186,8 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `amd/src/core/player/notes.js:206` | `playStateHandler` | Callable `playStateHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/notes.js:209` | `cleanupNoteHandler` | Callable `cleanupNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/notes.js:225` | `saveClickHandler` | Callable `saveClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/notes.js:295` | `noteListClickHandler` | Callable `noteListClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/player/notes.js:337` | `textareaInputHandler` | Callable `textareaInputHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/notes.js:294` | `noteListClickHandler` | Callable `noteListClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/notes.js:336` | `textareaInputHandler` | Callable `textareaInputHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/notes/row.js:19` | `appendRow` | Callable `appendRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/notes/toggle.js:19` | `install` | Callable `install` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/notes/toggle.js:34` | `setCollapsed` | Callable `setCollapsed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -202,6 +202,8 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `amd/src/core/player/reactions.js:21` | `announceAvailability` | Callable `announceAvailability` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/reactions.js:31` | `announceUnavailable` | Callable `announceUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/resume.js:16` | `showNotice` | Callable `showNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/player/resume.js:59` | `remember` | Salva l’ultima posizione di riproduzione dello studente. |
+| `amd/src/core/player/resume.js:78` | `resolve` | Determina l’ultima posizione di ripresa consentita. |
 | `amd/src/core/player/status.js:21` | `getShell` | Callable `getShell` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/status.js:34` | `configure` | Callable `configure` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/player/status.js:46` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -233,8 +235,8 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `amd/src/core/progress.js:75` | `monotonicPercent` | Callable AMD nominato `monotonicPercent`; vedere JSDoc e chiamanti per il contratto corrente. |
 | `amd/src/core/progress.js:92` | `updateFallbackProgress` | Callable `updateFallbackProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/progress.js:119` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/progress.js:189` | `buildLiveSnapshot` | Callable `buildLiveSnapshot` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/core/progress.js:245` | `updateLiveProgress` | Callable `updateLiveProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/progress.js:203` | `buildLiveSnapshot` | Callable `buildLiveSnapshot` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/core/progress.js:259` | `updateLiveProgress` | Callable `updateLiveProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/reactions.js:27` | `createState` | Callable `createState` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/reactions.js:50` | `getStatusRegion` | Callable `getStatusRegion` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/core/reactions.js:69` | `announceStatus` | Callable `announceStatus` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -398,85 +400,86 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `amd/src/html5_player.js:68` | `uuid` | Callable `uuid` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/html5_player.js:72` | `safeNumber` | Callable `safeNumber` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/html5_player.js:77` | `getMaxWatchedFromIntervals` | Callable `getMaxWatchedFromIntervals` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:100` | `resolveResumePosition` | Callable AMD nominato `resolveResumePosition`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:112` | `markAllowedForwardTime` | Callable `markAllowedForwardTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:116` | `getAllowedForwardLimit` | Callable `getAllowedForwardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:121` | `normaliseControls` | Callable `normaliseControls` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:140` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:151` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:159` | `getNaturalPlaybackTolerance` | Callable `getNaturalPlaybackTolerance` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:167` | `setSpeedButtonState` | Callable `setSpeedButtonState` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:177` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:188` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:206` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:215` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:219` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:232` | `markHTML5PlaybackObserved` | Callable `markHTML5PlaybackObserved` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:236` | `resolveHTML5SeekWasPlaying` | Callable `resolveHTML5SeekWasPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:241` | `playHTML5AfterSeek` | Callable `playHTML5AfterSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:246` | `attempt` | Callable `attempt` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:290` | `scheduleBlockedSeekResume` | Callable `scheduleBlockedSeekResume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:302` | `finishProgrammaticSeek` | Callable `finishProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:315` | `scheduleProgrammaticSeekFallback` | Callable `scheduleProgrammaticSeekFallback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:326` | `rotatePlayingSegmentForSeek` | Callable AMD nominato `rotatePlayingSegmentForSeek`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:339` | `startProgrammaticSeek` | Callable `startProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:347` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:392` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:407` | `hasMedia` | Callable `hasMedia` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:414` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:424` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:435` | `resolveReactionTime` | Callable `resolveReactionTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:444` | `isDefinitiveReactionFailure` | Callable `isDefinitiveReactionFailure` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:458` | `removeReactionRow` | Callable `removeReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:466` | `startSegment` | Callable `startSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:485` | `closeSegment` | Callable `closeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:493` | `startHeartbeat` | Callable `startHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:501` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:505` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:508` | `shouldSkip` | Callable `shouldSkip` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:516` | `stopHeartbeat` | Callable `stopHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:520` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:533` | `replayHTML5Fragment` | Callable `replayHTML5Fragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:548` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:552` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `amd/src/html5_player.js:569` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:570` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:573` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:575` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:585` | `handleReplayClick` | Callable `handleReplayClick` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:609` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:699` | `formatElapsedTime` | Callable `formatElapsedTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:715` | `updateElapsedDisplays` | Callable `updateElapsedDisplays` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:726` | `buildControlBar` | Callable `buildControlBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:952` | `updatePipPressed` | Callable `updatePipPressed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:962` | `cleanupPipHandler` | Callable `cleanupPipHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:980` | `updateFullscreenPressed` | Callable `updateFullscreenPressed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:983` | `cleanupFullscreenHandler` | Callable `cleanupFullscreenHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1099` | `makeBtn` | Callable `makeBtn` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1112` | `attachTrackingEvents` | Callable `attachTrackingEvents` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1266` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1271` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1279` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1283` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1353` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1362` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1496` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1512` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1523` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:99` | `resolveResumePosition` | Callable AMD nominato `resolveResumePosition`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:103` | `markAllowedForwardTime` | Callable `markAllowedForwardTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:107` | `getAllowedForwardLimit` | Callable `getAllowedForwardLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:112` | `normaliseControls` | Callable `normaliseControls` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:131` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:142` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:150` | `getNaturalPlaybackTolerance` | Callable `getNaturalPlaybackTolerance` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:158` | `setSpeedButtonState` | Callable `setSpeedButtonState` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:168` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:179` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:197` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:206` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:210` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:223` | `markHTML5PlaybackObserved` | Callable `markHTML5PlaybackObserved` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:227` | `resolveHTML5SeekWasPlaying` | Callable `resolveHTML5SeekWasPlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:232` | `playHTML5AfterSeek` | Callable `playHTML5AfterSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:237` | `attempt` | Callable `attempt` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:281` | `scheduleBlockedSeekResume` | Callable `scheduleBlockedSeekResume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:293` | `finishProgrammaticSeek` | Callable `finishProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:306` | `scheduleProgrammaticSeekFallback` | Callable `scheduleProgrammaticSeekFallback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:317` | `rotatePlayingSegmentForSeek` | Callable AMD nominato `rotatePlayingSegmentForSeek`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:330` | `startProgrammaticSeek` | Callable `startProgrammaticSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:338` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:383` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:398` | `hasMedia` | Callable `hasMedia` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:405` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:415` | `updateProgress` | Callable `updateProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:426` | `resolveReactionTime` | Callable `resolveReactionTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:435` | `isDefinitiveReactionFailure` | Callable `isDefinitiveReactionFailure` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:449` | `removeReactionRow` | Callable `removeReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:457` | `startSegment` | Callable `startSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:476` | `closeSegment` | Callable `closeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:484` | `startHeartbeat` | Callable `startHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:492` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:496` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:499` | `shouldSkip` | Callable `shouldSkip` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:507` | `stopHeartbeat` | Callable `stopHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:511` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:524` | `replayHTML5Fragment` | Callable `replayHTML5Fragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:539` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:543` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `amd/src/html5_player.js:560` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:561` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:564` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:566` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:576` | `handleReplayClick` | Callable `handleReplayClick` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:600` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:690` | `formatElapsedTime` | Callable `formatElapsedTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:706` | `updateElapsedDisplays` | Callable `updateElapsedDisplays` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:717` | `buildControlBar` | Callable `buildControlBar` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:943` | `updatePipPressed` | Callable `updatePipPressed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:953` | `cleanupPipHandler` | Callable `cleanupPipHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:971` | `updateFullscreenPressed` | Callable `updateFullscreenPressed` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:974` | `cleanupFullscreenHandler` | Callable `cleanupFullscreenHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1090` | `makeBtn` | Callable `makeBtn` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1103` | `attachTrackingEvents` | Callable `attachTrackingEvents` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1258` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1263` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1271` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1275` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1345` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1354` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1488` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1504` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1515` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
 | `amd/src/html5_player.js:1531` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1537` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1540` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1549` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1558` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1573` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1591` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1612` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1616` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1621` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1636` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:1641` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/html5_player.js:1659` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/html5_player.js:1694` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1537` | `rewind` | Riporta il player al punto di ripresa dopo la pausa. |
+| `amd/src/html5_player.js:1541` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1544` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1553` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1562` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1577` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1595` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1616` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1620` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1625` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1640` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:1645` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/html5_player.js:1663` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/html5_player.js:1699` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/player.js:43` | `resolveConfig` | Callable `resolveConfig` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/player.js:54` | `uuid` | Callable `uuid` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/player.js:58` | `loadApi` | Callable `loadApi` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -492,70 +495,69 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `amd/src/player.js:137` | `isForwardSeekRecoveryPlayback` | Callable `isForwardSeekRecoveryPlayback` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/player.js:142` | `resetForwardSeekRecovery` | Callable `resetForwardSeekRecovery` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/player.js:154` | `getMaxWatchedFromIntervals` | Callable `getMaxWatchedFromIntervals` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:177` | `getResumeStorageKey` | Callable `getResumeStorageKey` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:181` | `readStoredResumePosition` | Callable `readStoredResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:193` | `rememberResumePosition` | Callable `rememberResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:207` | `resolveResumePosition` | Callable `resolveResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:221` | `initialiseKnownProgress` | Callable `initialiseKnownProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:232` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:241` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:276` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:291` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:295` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:305` | `closeCurrentSegment` | Callable `closeCurrentSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:312` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:326` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:334` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:355` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:359` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:370` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:400` | `installPlaybackRateGuard` | Callable `installPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:411` | `cleanupPlaybackRateGuard` | Callable `cleanupPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:418` | `startCurrentSegment` | Callable `startCurrentSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:439` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:440` | `shouldSkip` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `amd/src/player.js:448` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:453` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:457` | `seekProgrammatically` | Callable AMD nominato `seekProgrammatically`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:478` | `replayFragment` | Callable `replayFragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:491` | `handleSeekByPolling` | Callable `handleSeekByPolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:620` | `onPlayerStateChange` | Callable `onPlayerStateChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:672` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:679` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:683` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `amd/src/player.js:701` | `onHidden` | Callable `onHidden` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:704` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:705` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:708` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:710` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:726` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:735` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:862` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:881` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:957` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:985` | `onReady` | Callable `onReady` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1017` | `onPlaybackRateChange` | Callable `onPlaybackRateChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1020` | `onAutoplayBlocked` | Callable `onAutoplayBlocked` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1034` | `removeNotice` | Callable `removeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1052` | `onError` | Callable `onError` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1068` | `buildYouTubeSkipButtons` | Callable `buildYouTubeSkipButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1140` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1151` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:1159` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1165` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1168` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1185` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1194` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1203` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1218` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1236` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1258` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1262` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1267` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1284` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:1289` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/player.js:1305` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/player.js:1342` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:177` | `rememberResumePosition` | Callable `rememberResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:181` | `resolveResumePosition` | Callable `resolveResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:185` | `initialiseKnownProgress` | Callable `initialiseKnownProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:196` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:205` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:240` | `saveSegment` | Callable `saveSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:255` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:259` | `saveCurrentProgress` | Callable `saveCurrentProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:269` | `closeCurrentSegment` | Callable `closeCurrentSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:276` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:290` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:298` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:319` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:323` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:334` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:364` | `installPlaybackRateGuard` | Callable `installPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:375` | `cleanupPlaybackRateGuard` | Callable `cleanupPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:382` | `startCurrentSegment` | Callable `startCurrentSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:403` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:404` | `shouldSkip` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `amd/src/player.js:412` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:417` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:421` | `seekProgrammatically` | Callable AMD nominato `seekProgrammatically`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:442` | `replayFragment` | Callable `replayFragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:455` | `handleSeekByPolling` | Callable `handleSeekByPolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:584` | `onPlayerStateChange` | Callable `onPlayerStateChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:640` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:647` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:651` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `amd/src/player.js:669` | `onHidden` | Callable `onHidden` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:672` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:673` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:676` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:678` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:694` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:703` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:830` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:849` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:925` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:953` | `onReady` | Callable `onReady` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:985` | `onPlaybackRateChange` | Callable `onPlaybackRateChange` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:988` | `onAutoplayBlocked` | Callable `onAutoplayBlocked` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1002` | `removeNotice` | Callable `removeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1020` | `onError` | Callable `onError` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1036` | `buildYouTubeSkipButtons` | Callable `buildYouTubeSkipButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1108` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1119` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:1135` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1141` | `rewind` | Riporta il player al punto di ripresa dopo la pausa. |
+| `amd/src/player.js:1145` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1148` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1165` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1174` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1183` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1198` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1216` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1238` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1242` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1247` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1264` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:1269` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/player.js:1285` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/player.js:1323` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/presets.js:29` | `cssEscape` | Callable `cssEscape` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/presets.js:36` | `queryByName` | Callable `queryByName` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/presets.js:43` | `findPicker` | Callable `findPicker` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
@@ -614,82 +616,81 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `amd/src/vimeo_player.js:387` | `complete` | Callable `complete` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/vimeo_player.js:407` | `attempt` | Callable `attempt` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `amd/src/vimeo_player.js:532` | `ensureVimeoRuntimePlaying` | Callable `ensureVimeoRuntimePlaying` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:569` | `getResumeStorageKey` | Callable `getResumeStorageKey` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:573` | `readStoredResumePosition` | Callable `readStoredResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:595` | `rememberResumePosition` | Callable `rememberResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:609` | `resolveResumePosition` | Callable `resolveResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:623` | `startVimeoRuntimePolling` | Callable `startVimeoRuntimePolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:631` | `stopVimeoRuntimePolling` | Callable `stopVimeoRuntimePolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:639` | `readVimeoValue` | Callable `readVimeoValue` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:649` | `pauseRuntimeSegment` | Callable `pauseRuntimeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:659` | `pollVimeoRuntime` | Callable `pollVimeoRuntime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:694` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:698` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:706` | `handleVimeoTime` | Callable `handleVimeoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:796` | `initialiseKnownProgress` | Callable `initialiseKnownProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:807` | `resumeBlockedSeekIfPaused` | Callable AMD nominato `resumeBlockedSeekIfPaused`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:826` | `scheduleBlockedSeekResume` | Callable `scheduleBlockedSeekResume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:851` | `recoverBlockedSeek` | Callable `recoverBlockedSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:868` | `finish` | Callable `finish` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:922` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:931` | `persistBlockedSeekFrontier` | Callable AMD nominato `persistBlockedSeekFrontier`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:938` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:966` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:977` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:985` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:989` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1007` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1021` | `retryPlaybackRateLimit` | Callable `retryPlaybackRateLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1036` | `enforcePlaybackRateValue` | Callable `enforcePlaybackRateValue` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1056` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1068` | `installPlaybackRateGuard` | Callable `installPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1077` | `cleanupPlaybackRateGuard` | Callable `cleanupPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1086` | `startSegment` | Callable `startSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1100` | `closeSegment` | Callable `closeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1108` | `startHeartbeat` | Callable `startHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1116` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1120` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1128` | `stopHeartbeat` | Callable `stopHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1138` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1142` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1146` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `amd/src/vimeo_player.js:1172` | `onHidden` | Callable `onHidden` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1175` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1176` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1179` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1180` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1190` | `forgetRequireModule` | Callable AMD nominato `forgetRequireModule`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:1200` | `loadVimeoSDK` | Callable `loadVimeoSDK` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1236` | `showVimeoSdkError` | Callable AMD nominato `showVimeoSdkError`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:1256` | `resolveVimeoSource` | Callable `resolveVimeoSource` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1291` | `buildVimeoIframe` | Callable `buildVimeoIframe` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1330` | `replayVimeoFragment` | Callable `replayVimeoFragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1374` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1685` | `handleReplayClick` | Callable `handleReplayClick` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1714` | `buildVimeoSkipButtons` | Callable `buildVimeoSkipButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1798` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1803` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1808` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1812` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1882` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1891` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:1995` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2015` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2032` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:2041` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2047` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2050` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2059` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2068` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2083` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2101` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2135` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2139` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2144` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2164` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:2169` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
-| `amd/src/vimeo_player.js:2187` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
-| `amd/src/vimeo_player.js:2223` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:569` | `rememberResumePosition` | Callable `rememberResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:573` | `resolveResumePosition` | Callable `resolveResumePosition` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:577` | `startVimeoRuntimePolling` | Callable `startVimeoRuntimePolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:585` | `stopVimeoRuntimePolling` | Callable `stopVimeoRuntimePolling` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:593` | `readVimeoValue` | Callable `readVimeoValue` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:603` | `pauseRuntimeSegment` | Callable `pauseRuntimeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:613` | `pollVimeoRuntime` | Callable `pollVimeoRuntime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:648` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:652` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:660` | `handleVimeoTime` | Callable `handleVimeoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:750` | `initialiseKnownProgress` | Callable `initialiseKnownProgress` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:761` | `resumeBlockedSeekIfPaused` | Callable AMD nominato `resumeBlockedSeekIfPaused`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:780` | `scheduleBlockedSeekResume` | Callable `scheduleBlockedSeekResume` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:805` | `recoverBlockedSeek` | Callable `recoverBlockedSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:822` | `finish` | Callable `finish` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:876` | `getBlockedSeekPlaybackRate` | Callable `getBlockedSeekPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:885` | `persistBlockedSeekFrontier` | Callable AMD nominato `persistBlockedSeekFrontier`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:892` | `blockForwardSeek` | Callable `blockForwardSeek` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:920` | `getConfiguredMaxPlaybackRate` | Callable `getConfiguredMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:931` | `getPlaybackRatePenalty` | Callable `getPlaybackRatePenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:939` | `applyBlockedSeekPenalty` | Callable `applyBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:943` | `retryBlockedSeekPenalty` | Callable `retryBlockedSeekPenalty` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:961` | `writePlaybackRate` | Callable `writePlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:975` | `retryPlaybackRateLimit` | Callable `retryPlaybackRateLimit` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:990` | `enforcePlaybackRateValue` | Callable `enforcePlaybackRateValue` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1010` | `enforceMaxPlaybackRate` | Callable `enforceMaxPlaybackRate` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1022` | `installPlaybackRateGuard` | Callable `installPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1031` | `cleanupPlaybackRateGuard` | Callable `cleanupPlaybackRateGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1040` | `startSegment` | Callable `startSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1054` | `closeSegment` | Callable `closeSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1062` | `startHeartbeat` | Callable `startHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1070` | `getCurrentTime` | Callable `getCurrentTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1074` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1082` | `stopHeartbeat` | Callable `stopHeartbeat` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1092` | `showResumeNotice` | Callable `showResumeNotice` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1096` | `installGlobalListeners` | Callable `installGlobalListeners` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1100` | `onVisible` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `amd/src/vimeo_player.js:1126` | `onHidden` | Callable `onHidden` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1129` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1130` | `sendBeacon` | Callable `sendBeacon` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1133` | `hasPlayer` | Callable `hasPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1134` | `sendSegment` | Callable `sendSegment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1144` | `forgetRequireModule` | Callable AMD nominato `forgetRequireModule`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:1154` | `loadVimeoSDK` | Callable `loadVimeoSDK` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1190` | `showVimeoSdkError` | Callable AMD nominato `showVimeoSdkError`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:1210` | `resolveVimeoSource` | Callable `resolveVimeoSource` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1245` | `buildVimeoIframe` | Callable `buildVimeoIframe` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1284` | `replayVimeoFragment` | Callable `replayVimeoFragment` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1328` | `buildPlayer` | Callable `buildPlayer` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1643` | `handleReplayClick` | Callable `handleReplayClick` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1672` | `buildVimeoSkipButtons` | Callable `buildVimeoSkipButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1756` | `setReactionButtons` | Callable `setReactionButtons` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1761` | `announceReactionUnavailable` | Callable `announceReactionUnavailable` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1766` | `installReactionHandler` | Callable `installReactionHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1770` | `appendReactionRow` | Callable `appendReactionRow` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1840` | `reactionKeydownHandler` | Callable `reactionKeydownHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1849` | `reactionClickHandler` | Callable `reactionClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1953` | `cleanupReactionRootHandlers` | Callable `cleanupReactionRootHandlers` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1973` | `getCurrentVideoTime` | Callable `getCurrentVideoTime` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:1990` | `getInteractionVideoTime` | Callable AMD nominato `getInteractionVideoTime`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:2007` | `initialiseFocusGuard` | Callable `initialiseFocusGuard` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2013` | `rewind` | Riporta il player al punto di ripresa dopo la pausa. |
+| `amd/src/vimeo_player.js:2018` | `pause` | Callable `pause` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2021` | `showMessage` | Callable `showMessage` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2030` | `installNotesToggle` | Callable `installNotesToggle` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2039` | `installNoteHandler` | Callable `installNoteHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2054` | `installBookmarkHandler` | Callable `installBookmarkHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2072` | `navigateTimedText` | Callable `navigateTimedText` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2106` | `installPosterHandler` | Callable `installPosterHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2110` | `removePoster` | Callable `removePoster` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2115` | `posterClickHandler` | Callable `posterClickHandler` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2135` | `_posterPlayListener` | Callable AMD nominato `_posterPlayListener`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:2140` | `_posterCleanup` | Callable AMD nominato `_posterCleanup`; vedere JSDoc e chiamanti per il contratto corrente. |
+| `amd/src/vimeo_player.js:2158` | `init` | Callable `init` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
+| `amd/src/vimeo_player.js:2195` | `getDuration` | Callable `getDuration` del modulo; JSDoc e chiamanti definiscono parametri ed effetti. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:37` | `define_my_settings` | Callable PHP `define_my_settings`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:43` | `define_my_steps` | Callable PHP `define_my_steps`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `backup/moodle2/backup_videotrack_activity_task.class.php:53` | `encode_content_links` | Callable PHP `encode_content_links`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
@@ -821,45 +822,43 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `classes/external/save_bookmark.php:44` | `execute_parameters` | Callable PHP `execute_parameters`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/save_bookmark.php:64` | `execute` | Callable PHP `execute`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/save_bookmark.php:123` | `normalise_label` | Normalizza e limita la lunghezza dell'etichetta privata prima della persistenza. |
-| `classes/external/save_bookmark.php:140` | `normalise_video_time` | Limita il timestamp richiesto tra zero e la durata configurata del media. |
-| `classes/external/save_bookmark.php:159` | `require_watched_position` | Richiede evidenza di visione validata dal server, precedente o della sessione corrente. |
-| `classes/external/save_bookmark.php:195` | `require_bookmark_rate_limit` | Applica il limite di dieci segnalibri in dieci secondi per utente/attività tra sessioni browser. |
-| `classes/external/save_bookmark.php:220` | `insert_bookmark_record` | Salva il record segnalibro canonico normalizzato. |
-| `classes/external/save_bookmark.php:261` | `trigger_bookmark_event` | Emette l'evento Moodle dedicato dopo la persistenza riuscita. |
-| `classes/external/save_bookmark.php:274` | `execute_returns` | Callable PHP `execute_returns`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/external/save_bookmark.php:147` | `require_watched_position` | Richiede evidenza di visione validata dal server, precedente o della sessione corrente. |
+| `classes/external/save_bookmark.php:183` | `require_bookmark_rate_limit` | Applica il limite di dieci segnalibri in dieci secondi per utente/attività tra sessioni browser. |
+| `classes/external/save_bookmark.php:208` | `insert_bookmark_record` | Salva il record segnalibro canonico normalizzato. |
+| `classes/external/save_bookmark.php:249` | `trigger_bookmark_event` | Emette l'evento Moodle dedicato dopo la persistenza riuscita. |
+| `classes/external/save_bookmark.php:262` | `execute_returns` | Callable PHP `execute_returns`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/save_integrity_event.php:46` | `execute_parameters` | Callable PHP `execute_parameters`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/save_integrity_event.php:64` | `execute` | Callable PHP `execute`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/save_integrity_event.php:139` | `execute_returns` | Callable PHP `execute_returns`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/save_note.php:47` | `execute_parameters` | Dichiara i parametri external stabili delle note personali temporizzate. |
 | `classes/external/save_note.php:67` | `execute` | Orchestra validazione, accesso, guard nota, persistenza e warning nell'ordine di sicurezza. |
 | `classes/external/save_note.php:119` | `normalise_note_text` | Converte l'input AJAX in testo semplice limitato e segnala il troncamento. |
-| `classes/external/save_note.php:138` | `normalise_video_time` | Limita il punto richiesto tra zero e la durata nota del media. |
-| `classes/external/save_note.php:151` | `require_watched_position` | Richiede evidenza di visione validata dal server per il punto della nota. |
-| `classes/external/save_note.php:173` | `require_note_rate_limit` | Applica cinque note ogni dieci secondi a tutte le sessioni di learner/attività. |
-| `classes/external/save_note.php:201` | `insert_note_record` | Salva la riga nota canonica senza modificarne lo schema consolidato. |
-| `classes/external/save_note.php:245` | `collect_warnings` | Emette `note_saved` e restituisce warning non bloccanti per evento e troncamento. |
-| `classes/external/save_note.php:289` | `execute_returns` | Dichiara la risposta stabile con id evento nota e warning. |
+| `classes/external/save_note.php:139` | `require_watched_position` | Richiede evidenza di visione validata dal server per il punto della nota. |
+| `classes/external/save_note.php:161` | `require_note_rate_limit` | Applica cinque note ogni dieci secondi a tutte le sessioni di learner/attività. |
+| `classes/external/save_note.php:189` | `insert_note_record` | Salva la riga nota canonica senza modificarne lo schema consolidato. |
+| `classes/external/save_note.php:233` | `collect_warnings` | Emette `note_saved` e restituisce warning non bloccanti per evento e troncamento. |
+| `classes/external/save_note.php:277` | `execute_returns` | Dichiara la risposta stabile con id evento nota e warning. |
 | `classes/external/save_reaction.php:44` | `execute_parameters` | Dichiara i parametri external stabili delle reazioni standard. |
 | `classes/external/save_reaction.php:64` | `execute` | Orchestra validazione, guard di sicurezza, persistenza sotto lock e post-insert nell'ordine documentato. |
 | `classes/external/save_reaction.php:148` | `validate_request` | Valida e normalizza ogni valore pubblico prima del caricamento del contesto. |
 | `classes/external/save_reaction.php:175` | `load_active_reaction` | Carica soltanto una definizione non eliminata appartenente all'attività corrente. |
-| `classes/external/save_reaction.php:191` | `normalise_video_time` | Arrotonda il punto richiesto e lo limita alla durata configurata del media. |
-| `classes/external/save_reaction.php:206` | `require_watched_position` | Richiede evidenza di visione server per il timestamp della reazione. |
-| `classes/external/save_reaction.php:225` | `require_burst_limit` | Applica dieci reazioni ogni dieci secondi a tutte le sessioni di utente/attività. |
-| `classes/external/save_reaction.php:252` | `has_duplicate_reaction` | Valuta sotto lock le finestre esatte per secondo visibile e reazione ripetuta. |
-| `classes/external/save_reaction.php:294` | `ignored_reaction_response` | Costruisce la risposta riuscita comune a contesa lock e duplicati ignorati. |
-| `classes/external/save_reaction.php:321` | `export_reaction_for_client` | Esporta la definizione validata per il rendering immediato nel client. |
-| `classes/external/save_reaction.php:347` | `execute_returns` | Dichiara la struttura stabile del risultato e dei warning. |
+| `classes/external/save_reaction.php:190` | `normalise_video_time` | Arrotonda il punto richiesto e lo limita alla durata configurata del media. |
+| `classes/external/save_reaction.php:203` | `require_watched_position` | Richiede evidenza di visione server per il timestamp della reazione. |
+| `classes/external/save_reaction.php:222` | `require_burst_limit` | Applica dieci reazioni ogni dieci secondi a tutte le sessioni di utente/attività. |
+| `classes/external/save_reaction.php:249` | `has_duplicate_reaction` | Valuta sotto lock le finestre esatte per secondo visibile e reazione ripetuta. |
+| `classes/external/save_reaction.php:291` | `ignored_reaction_response` | Costruisce la risposta riuscita comune a contesa lock e duplicati ignorati. |
+| `classes/external/save_reaction.php:318` | `export_reaction_for_client` | Esporta la definizione validata per il rendering immediato nel client. |
+| `classes/external/save_reaction.php:344` | `execute_returns` | Dichiara la struttura stabile del risultato e dei warning. |
 | `classes/external/save_segment.php:47` | `execute_parameters` | Callable PHP `execute_parameters`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/save_segment.php:77` | `execute` | Callable PHP `execute`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/external/save_segment.php:178` | `validated_parameters` | Valida il payload esterno prima dei controlli sesskey e contesto. |
-| `classes/external/save_segment.php:221` | `persist_segment` | Costruisce il segmento attendibile e ne aggiorna lo stato nella transazione del tracker. |
-| `classes/external/save_segment.php:291` | `finalise_accepted_segment` | Emette gli eventi significativi, sincronizza il completamento e restituisce la risposta di successo. |
-| `classes/external/save_segment.php:344` | `require_allowed_playback_rate` | Verifica le velocità ammesse prima di salvare un segmento, includendo il recupero dopo salti bloccati. |
-| `classes/external/save_segment.php:363` | `execute_returns` | Callable PHP `execute_returns`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/external/save_segment.php:177` | `validated_parameters` | Valida il payload esterno prima dei controlli sesskey e contesto. |
+| `classes/external/save_segment.php:220` | `persist_segment` | Costruisce il segmento attendibile e ne aggiorna lo stato nella transazione del tracker. |
+| `classes/external/save_segment.php:290` | `finalise_accepted_segment` | Emette gli eventi significativi, sincronizza il completamento e restituisce la risposta di successo. |
+| `classes/external/save_segment.php:343` | `require_allowed_playback_rate` | Verifica le velocità ammesse prima di salvare un segmento, includendo il recupero dopo salti bloccati. |
+| `classes/external/save_segment.php:362` | `execute_returns` | Callable PHP `execute_returns`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/start_playback.php:42` | `execute_parameters` | Callable PHP `execute_parameters`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/external/start_playback.php:60` | `execute` | Callable PHP `execute`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/external/start_playback.php:115` | `execute_returns` | Callable PHP `execute_returns`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/external/start_playback.php:112` | `execute_returns` | Callable PHP `execute_returns`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/form/forum_post_form.php:40` | `definition` | Callable PHP `definition`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/form/forum_post_form.php:116` | `validation` | Callable PHP `validation`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/form/microsoft_activity_reference_form.php:35` | `add_elements` | Add a collapsed metadata group without adding a player source option. |
@@ -880,12 +879,12 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `classes/local/acknowledgement.php:94` | `statement_hash` | Callable PHP `statement_hash`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/acknowledgement.php:108` | `progress_snapshot` | Callable PHP `progress_snapshot`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/acknowledgement.php:133` | `has_reached_video_end` | Callable PHP `has_reached_video_end`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/acknowledgement.php:167` | `can_confirm` | Callable PHP `can_confirm`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/acknowledgement.php:179` | `analytics_summary` | Delega i riepiloghi con soglia privacy al servizio di analisi delle prese visione. |
-| `classes/local/acknowledgement.php:190` | `current_record` | Callable PHP `current_record`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/acknowledgement.php:214` | `confirm` | Callable PHP `confirm`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/acknowledgement.php:272` | `require_available_confirmation` | Rifiuta la conferma se la dichiarazione è disabilitata o gli id di utente/modulo sono invalidi. |
-| `classes/local/acknowledgement.php:285` | `current_records` | Callable PHP `current_records`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/acknowledgement.php:168` | `can_confirm` | Callable PHP `can_confirm`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/acknowledgement.php:180` | `analytics_summary` | Delega i riepiloghi con soglia privacy al servizio di analisi delle prese visione. |
+| `classes/local/acknowledgement.php:191` | `current_record` | Callable PHP `current_record`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/acknowledgement.php:215` | `confirm` | Callable PHP `confirm`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/acknowledgement.php:273` | `require_available_confirmation` | Rifiuta la conferma se la dichiarazione è disabilitata o gli id di utente/modulo sono invalidi. |
+| `classes/local/acknowledgement.php:286` | `current_records` | Callable PHP `current_records`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/acknowledgement_analytics.php:38` | `summary` | Calcola conteggi, medie di avanzamento e indicatori di soppressione con soglia privacy. |
 | `classes/local/acknowledgement_analytics.php:83` | `count_analytics_records` | Conta conferme valide, studenti distinti e snapshot di avanzamento immutabili. |
 | `classes/local/acknowledgement_analytics.php:127` | `mask_counts` | Nasconde i conteggi esatti al di sotto della soglia privacy configurata. |
@@ -1304,11 +1303,11 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `classes/local/tracker.php:661` | `begin_playback` | Callable PHP `begin_playback`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/tracker.php:758` | `forward_interval_allowed` | Callable PHP `forward_interval_allowed`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/tracker.php:791` | `update_state` | Callable PHP `update_state`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/tracker.php:1037` | `update_moodle_completion_if_changed` | Callable PHP `update_moodle_completion_if_changed`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/tracker.php:1061` | `aggregate_segments` | Callable PHP `aggregate_segments`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/tracker.php:1106` | `recover_and_rebuild_state` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `classes/local/tracker.php:1137` | `rebuild_state_from_segments` | Callable PHP `rebuild_state_from_segments`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `classes/local/tracker.php:1224` | `refresh_completion` | Callable PHP `refresh_completion`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/tracker.php:1036` | `update_moodle_completion_if_changed` | Callable PHP `update_moodle_completion_if_changed`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/tracker.php:1060` | `aggregate_segments` | Callable PHP `aggregate_segments`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/tracker.php:1099` | `recover_and_rebuild_state` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
+| `classes/local/tracker.php:1130` | `rebuild_state_from_segments` | Callable PHP `rebuild_state_from_segments`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `classes/local/tracker.php:1217` | `refresh_completion` | Callable PHP `refresh_completion`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `classes/local/video_source_policy.php:39` | `is_enabled` | Verifica se la sorgente implementata è abilitata nel sito. |
 | `classes/local/video_source_policy.php:52` | `require_enabled` | Rifiuta sorgenti disabilitate o non supportate prima degli effetti. |
 | `classes/local/video_source_policy.php:75` | `options` | Filtra le sorgenti e conserva il valore disabilitato esistente. |
@@ -1512,19 +1511,19 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `tests/ajax_contract_test.php:94` | `test_sesskey_is_checked_before_context_loading` | Verifica che ogni endpoint AJAX dichiarato usi il caricamento contesto previsto dopo il controllo sesskey. |
 | `tests/ajax_contract_test.php:134` | `test_segment_rate_validation_uses_tracking_speed_contract` | Funzione/metodo PHP nominato `test_segment_rate_validation_uses_tracking_speed_contract`; vedere DocBlock e chiamanti per il contratto corrente. |
 | `tests/ajax_contract_test.php:144` | `test_interaction_progress_flushes_do_not_swallow_ajax_failures` | Funzione/metodo PHP nominato `test_interaction_progress_flushes_do_not_swallow_ajax_failures`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:159` | `test_note_and_bookmark_timestamps_fall_back_when_saved_end_is_zero` | Funzione/metodo PHP nominato `test_note_and_bookmark_timestamps_fall_back_when_saved_end_is_zero`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:176` | `test_blocked_forward_seek_persists_frontier_before_rollback` | Funzione/metodo PHP nominato `test_blocked_forward_seek_persists_frontier_before_rollback`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:212` | `test_forum_timestamp_waits_for_progress_flush` | Funzione/metodo PHP nominato `test_forum_timestamp_waits_for_progress_flush`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:240` | `test_progress_ui_preserves_monotonic_percentage` | Funzione/metodo PHP nominato `test_progress_ui_preserves_monotonic_percentage`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:252` | `test_blocked_forward_seek_shows_policy_notice` | Funzione/metodo PHP nominato `test_blocked_forward_seek_shows_policy_notice`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:272` | `test_status_alert_uses_single_bootstrap_close_icon` | Funzione/metodo PHP nominato `test_status_alert_uses_single_bootstrap_close_icon`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:283` | `test_compact_player_notices_keep_close_button_in_flow` | Funzione/metodo PHP nominato `test_compact_player_notices_keep_close_button_in_flow`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:311` | `test_resume_respects_server_validated_frontier` | Funzione/metodo PHP nominato `test_resume_respects_server_validated_frontier`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:328` | `test_closed_segment_keeps_wallclock_start_for_ajax` | Funzione/metodo PHP nominato `test_closed_segment_keeps_wallclock_start_for_ajax`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:354` | `test_seek_closes_segment_at_known_pre_seek_boundary` | Funzione/metodo PHP nominato `test_seek_closes_segment_at_known_pre_seek_boundary`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:377` | `test_interactions_use_safe_time_during_blocked_seek` | Funzione/metodo PHP nominato `test_interactions_use_safe_time_during_blocked_seek`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/ajax_contract_test.php:391` | `test_reaction_runtime_contract_contains_no_raw_html_field` | Callable PHP `test_reaction_runtime_contract_contains_no_raw_html_field`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/ajax_contract_test.php:405` | `test_interaction_writes_use_policy_aware_timestamp_validation` | Funzione/metodo PHP nominato `test_interaction_writes_use_policy_aware_timestamp_validation`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:159` | `test_personal_items_capture_the_click_time` | Test di regressione per i tempi del video e la copertura certificata. |
+| `tests/ajax_contract_test.php:173` | `test_blocked_forward_seek_persists_frontier_before_rollback` | Funzione/metodo PHP nominato `test_blocked_forward_seek_persists_frontier_before_rollback`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:209` | `test_forum_timestamp_waits_for_progress_flush` | Funzione/metodo PHP nominato `test_forum_timestamp_waits_for_progress_flush`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:237` | `test_progress_ui_preserves_monotonic_percentage` | Funzione/metodo PHP nominato `test_progress_ui_preserves_monotonic_percentage`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:249` | `test_blocked_forward_seek_shows_policy_notice` | Funzione/metodo PHP nominato `test_blocked_forward_seek_shows_policy_notice`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:269` | `test_status_alert_uses_single_bootstrap_close_icon` | Funzione/metodo PHP nominato `test_status_alert_uses_single_bootstrap_close_icon`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:280` | `test_compact_player_notices_keep_close_button_in_flow` | Funzione/metodo PHP nominato `test_compact_player_notices_keep_close_button_in_flow`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:308` | `test_resume_respects_server_validated_frontier` | Funzione/metodo PHP nominato `test_resume_respects_server_validated_frontier`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:323` | `test_closed_segment_keeps_wallclock_start_for_ajax` | Funzione/metodo PHP nominato `test_closed_segment_keeps_wallclock_start_for_ajax`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:349` | `test_seek_closes_segment_at_known_pre_seek_boundary` | Funzione/metodo PHP nominato `test_seek_closes_segment_at_known_pre_seek_boundary`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:372` | `test_interactions_use_safe_time_during_blocked_seek` | Funzione/metodo PHP nominato `test_interactions_use_safe_time_during_blocked_seek`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/ajax_contract_test.php:386` | `test_reaction_runtime_contract_contains_no_raw_html_field` | Callable PHP `test_reaction_runtime_contract_contains_no_raw_html_field`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/ajax_contract_test.php:400` | `test_interaction_writes_use_policy_aware_timestamp_validation` | Funzione/metodo PHP nominato `test_interaction_writes_use_policy_aware_timestamp_validation`; vedere DocBlock e chiamanti per il contratto corrente. |
 | `tests/analytics_performance_contract_test.php:35` | `test_teacher_activity_options_use_lightweight_modinfo_path` | Funzione/metodo PHP nominato `test_teacher_activity_options_use_lightweight_modinfo_path`; vedere DocBlock e chiamanti per il contratto corrente. |
 | `tests/analytics_performance_contract_test.php:52` | `test_course_dashboard_batches_event_summaries_and_group_scope` | Funzione/metodo PHP nominato `test_course_dashboard_batches_event_summaries_and_group_scope`; vedere DocBlock e chiamanti per il contratto corrente. |
 | `tests/analytics_performance_contract_test.php:71` | `test_course_dashboard_batches_state_and_period_reads` | Funzione/metodo PHP nominato `test_course_dashboard_batches_state_and_period_reads`; vedere DocBlock e chiamanti per il contratto corrente. |
@@ -2074,10 +2073,10 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `tests/playback_recovery_test.php:189` | `row` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
 | `tests/playback_recovery_test.php:204` | `ids` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
 | `tests/player_resume_completion_alert_contract_test.php:37` | `test_all_providers_clamp_resume_to_validated_frontier` | Funzione/metodo PHP nominato `test_all_providers_clamp_resume_to_validated_frontier`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
-| `tests/player_resume_completion_alert_contract_test.php:57` | `test_direct_replay_precedes_automatic_resume_for_all_providers` | Funzione/metodo PHP nominato `test_direct_replay_precedes_automatic_resume_for_all_providers`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
-| `tests/player_resume_completion_alert_contract_test.php:91` | `test_completion_mutations_synchronise_moodle_state` | Funzione/metodo PHP nominato `test_completion_mutations_synchronise_moodle_state`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
-| `tests/player_resume_completion_alert_contract_test.php:120` | `test_completion_transitions_avoid_redundant_events_and_writes` | Funzione/metodo PHP nominato `test_completion_transitions_avoid_redundant_events_and_writes`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
-| `tests/player_resume_completion_alert_contract_test.php:136` | `test_persistent_notices_coexist_with_transient_status_messages` | Funzione/metodo PHP nominato `test_persistent_notices_coexist_with_transient_status_messages`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
+| `tests/player_resume_completion_alert_contract_test.php:54` | `test_direct_replay_precedes_automatic_resume_for_all_providers` | Funzione/metodo PHP nominato `test_direct_replay_precedes_automatic_resume_for_all_providers`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
+| `tests/player_resume_completion_alert_contract_test.php:88` | `test_completion_mutations_synchronise_moodle_state` | Funzione/metodo PHP nominato `test_completion_mutations_synchronise_moodle_state`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
+| `tests/player_resume_completion_alert_contract_test.php:117` | `test_completion_transitions_avoid_redundant_events_and_writes` | Funzione/metodo PHP nominato `test_completion_transitions_avoid_redundant_events_and_writes`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
+| `tests/player_resume_completion_alert_contract_test.php:133` | `test_persistent_notices_coexist_with_transient_status_messages` | Funzione/metodo PHP nominato `test_persistent_notices_coexist_with_transient_status_messages`; vedere DocBlock sorgente e chiamanti per il contratto corrente. |
 | `tests/privacy_exporter_test.php:40` | `test_state_segments_and_reactions_export_without_removed_personal_content` | Implementa `test_state_segments_and_reactions_export_without_removed_personal_content` nel servizio o test dedicato; vedere PHPDoc e chiamanti. |
 | `tests/privacy_exporter_test.php:126` | `test_event_chunks_keep_insertion_order_and_separate_counters` | Verifica blocchi da 500 e contatori indipendenti. |
 | `tests/privacy_exporter_test.php:158` | `create_activity` | Crea un contesto modulo reale per i test privacy. |
@@ -2185,15 +2184,13 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `tests/report_view_test.php:265` | `test_integrity_summary_states_preserve_messages_and_privacy_table` | Copre gli stati integrità attivo, disattivato e controlli focus senza registrazione. |
 | `tests/save_bookmark_test.php:39` | `test_execute_parameters_uses_supported_moodle_parameter_types` | Callable PHP `test_execute_parameters_uses_supported_moodle_parameter_types`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `tests/save_bookmark_test.php:47` | `test_bookmark_validation_prefers_existing_watched_progress` | Callable PHP `test_bookmark_validation_prefers_existing_watched_progress`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/save_bookmark_test.php:62` | `test_video_time_normalisation_clamps_to_media_bounds` | Copertura comportamentale del limite a zero/durata del timestamp del segnalibro. |
-| `tests/save_bookmark_test.php:77` | `test_execute_keeps_validation_and_security_guards_before_insert` | Contratto sorgente che preserva l'intero ordine di validazione e sicurezza prima della persistenza. |
-| `tests/save_bookmark_test.php:108` | `test_bookmark_rate_limit_cannot_be_bypassed_with_multiple_sessions` | Contratto sorgente che preserva lo scope del rate limit per utente/attività tra sessioni. |
+| `tests/save_bookmark_test.php:62` | `test_execute_keeps_validation_and_security_guards_before_insert` | Contratto sorgente che preserva l'intero ordine di validazione e sicurezza prima della persistenza. |
+| `tests/save_bookmark_test.php:93` | `test_bookmark_rate_limit_cannot_be_bypassed_with_multiple_sessions` | Contratto sorgente che preserva lo scope del rate limit per utente/attività tra sessioni. |
 | `tests/save_integrity_event_test.php:37` | `test_execute_parameters_uses_supported_moodle_parameter_types` | Callable PHP `test_execute_parameters_uses_supported_moodle_parameter_types`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `tests/save_note_test.php:39` | `source` | Carica il sorgente corrente del servizio note per i contratti sull'ordine di sicurezza. |
 | `tests/save_note_test.php:48` | `test_execute_parameters_uses_supported_moodle_parameter_types` | Verifica la dichiarazione dei parametri external Moodle. |
-| `tests/save_note_test.php:57` | `test_video_time_normalisation_clamps_to_media_bounds` | Copre timestamp negativo, valido, oltre durata e con durata ignota. |
-| `tests/save_note_test.php:72` | `test_execute_keeps_validation_and_security_guards_before_insert` | Protegge l'intero ordine di orchestrazione dalla validazione alla persistenza. |
-| `tests/save_note_test.php:103` | `test_note_rate_limit_cannot_be_bypassed_with_multiple_sessions` | Protegge il limite note globale per learner e attività. |
+| `tests/save_note_test.php:57` | `test_execute_keeps_validation_and_security_guards_before_insert` | Protegge l'intero ordine di orchestrazione dalla validazione alla persistenza. |
+| `tests/save_note_test.php:88` | `test_note_rate_limit_cannot_be_bypassed_with_multiple_sessions` | Protegge il limite note globale per learner e attività. |
 | `tests/save_reaction_test.php:42` | `source` | Carica il sorgente reazioni corrente per i contratti di concorrenza e ordine. |
 | `tests/save_reaction_test.php:53` | `post_insert_source` | Carica il collaboratore post-insert per i contratti di ordine e mapping della risposta. |
 | `tests/save_reaction_test.php:62` | `test_same_displayed_second_is_global_across_reaction_types` | Protegge la finestra duplicati del secondo visibile tra tipi di reazione. |
@@ -2262,33 +2259,35 @@ Generato dall’albero sorgente VideoTrack 1.8.1. Le voci PHP includono funzioni
 | `tests/tracker_test.php:76` | `test_merge_intervals_and_covered_seconds_are_deterministic` | Callable PHP `test_merge_intervals_and_covered_seconds_are_deterministic`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `tests/tracker_test.php:91` | `test_simplify_intervals_never_overestimates_coverage` | Callable PHP `test_simplify_intervals_never_overestimates_coverage`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
 | `tests/tracker_test.php:108` | `test_aggregate_segments_rebuilds_state_values` | Callable PHP `test_aggregate_segments_rebuilds_state_values`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:146` | `test_start_boundary_normalisation_recovers_only_tiny_initial_gap` | Callable PHP `test_start_boundary_normalisation_recovers_only_tiny_initial_gap`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:160` | `test_natural_end_normalisation_is_bounded_and_reason_specific` | Callable PHP `test_natural_end_normalisation_is_bounded_and_reason_specific`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:178` | `test_aggregate_segments_recovers_full_watch_boundary_drift` | Callable PHP `test_aggregate_segments_recovers_full_watch_boundary_drift`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:216` | `test_update_state_recovers_boundary_drift_but_preserves_raw_segment` | Callable PHP `test_update_state_recovers_boundary_drift_but_preserves_raw_segment`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:275` | `test_rebuild_state_recovers_provider_boundary_drift` | Callable PHP `test_rebuild_state_recovers_provider_boundary_drift`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:320` | `test_cap_intervals_limits_count_and_preserves_order` | Callable PHP `test_cap_intervals_limits_count_and_preserves_order`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:339` | `test_aggregate_segments_keeps_exact_coverage_after_interval_cap` | Callable PHP `test_aggregate_segments_keeps_exact_coverage_after_interval_cap`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:359` | `test_server_credit_budget_requires_elapsed_server_time` | Callable PHP `test_server_credit_budget_requires_elapsed_server_time`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:391` | `test_server_credit_tolerance_is_cumulative_and_not_reusable` | Callable PHP `test_server_credit_tolerance_is_cumulative_and_not_reusable`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:414` | `test_server_credit_budget_scales_only_with_validated_rate` | Callable PHP `test_server_credit_budget_scales_only_with_validated_rate`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:438` | `test_forward_interval_guard_rejects_unwatched_jump` | Callable PHP `test_forward_interval_guard_rejects_unwatched_jump`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:451` | `test_watched_time_validation_ignores_unvalidated_raw_segments` | Callable PHP `test_watched_time_validation_ignores_unvalidated_raw_segments`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:480` | `test_segment_request_retry_reuses_persisted_result` | Callable PHP `test_segment_request_retry_reuses_persisted_result`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:583` | `test_playback_credit_is_bound_to_active_session_and_pause_closes_window` | PHP callable `test_playback_credit_is_bound_to_active_session_and_pause_closes_window`; see its DocBlock and callers for parameter, return-value and side-effect details. |
-| `tests/tracker_test.php:807` | `test_watched_time_validation_uses_aggregate_state_fallback` | Callable PHP `test_watched_time_validation_uses_aggregate_state_fallback`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
-| `tests/tracker_test.php:835` | `test_any_session_watched_time_validation_uses_validated_segments` | Funzione/metodo PHP nominato `test_any_session_watched_time_validation_uses_validated_segments`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/tracker_test.php:866` | `test_allowed_forward_seek_requires_validated_interaction_timestamp` | Funzione/metodo PHP nominato `test_allowed_forward_seek_requires_validated_interaction_timestamp`; vedere DocBlock e chiamanti per il contratto corrente. |
-| `tests/tracker_test.php:919` | `test_allowed_forward_seek_rejects_stale_or_different_session_interaction` | Funzione/metodo PHP nominato `test_allowed_forward_seek_rejects_stale_or_different_session_interaction`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/tracker_test.php:146` | `test_optional_tail_does_not_add_certified_coverage` | Test di regressione per i tempi del video e la copertura certificata. |
+| `tests/tracker_test.php:164` | `test_start_boundary_normalisation_recovers_only_tiny_initial_gap` | Callable PHP `test_start_boundary_normalisation_recovers_only_tiny_initial_gap`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:178` | `test_natural_end_normalisation_is_bounded_and_reason_specific` | Callable PHP `test_natural_end_normalisation_is_bounded_and_reason_specific`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:196` | `test_aggregate_segments_recovers_full_watch_boundary_drift` | Callable PHP `test_aggregate_segments_recovers_full_watch_boundary_drift`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:234` | `test_update_state_recovers_boundary_drift_but_preserves_raw_segment` | Callable PHP `test_update_state_recovers_boundary_drift_but_preserves_raw_segment`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:293` | `test_rebuild_state_recovers_provider_boundary_drift` | Callable PHP `test_rebuild_state_recovers_provider_boundary_drift`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:338` | `test_cap_intervals_limits_count_and_preserves_order` | Callable PHP `test_cap_intervals_limits_count_and_preserves_order`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:357` | `test_aggregate_segments_keeps_exact_coverage_after_interval_cap` | Callable PHP `test_aggregate_segments_keeps_exact_coverage_after_interval_cap`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:377` | `test_server_credit_budget_requires_elapsed_server_time` | Callable PHP `test_server_credit_budget_requires_elapsed_server_time`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:409` | `test_server_credit_tolerance_is_cumulative_and_not_reusable` | Callable PHP `test_server_credit_tolerance_is_cumulative_and_not_reusable`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:432` | `test_server_credit_budget_scales_only_with_validated_rate` | Callable PHP `test_server_credit_budget_scales_only_with_validated_rate`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:456` | `test_forward_interval_guard_rejects_unwatched_jump` | Callable PHP `test_forward_interval_guard_rejects_unwatched_jump`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:469` | `test_watched_time_validation_ignores_unvalidated_raw_segments` | Callable PHP `test_watched_time_validation_ignores_unvalidated_raw_segments`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:498` | `test_segment_request_retry_reuses_persisted_result` | Callable PHP `test_segment_request_retry_reuses_persisted_result`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:601` | `test_playback_credit_is_bound_to_active_session_and_pause_closes_window` | PHP callable `test_playback_credit_is_bound_to_active_session_and_pause_closes_window`; see its DocBlock and callers for parameter, return-value and side-effect details. |
+| `tests/tracker_test.php:825` | `test_watched_time_validation_uses_aggregate_state_fallback` | Callable PHP `test_watched_time_validation_uses_aggregate_state_fallback`; DocBlock e chiamanti definiscono parametri, valori restituiti ed effetti. |
+| `tests/tracker_test.php:853` | `test_any_session_watched_time_validation_uses_validated_segments` | Funzione/metodo PHP nominato `test_any_session_watched_time_validation_uses_validated_segments`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/tracker_test.php:884` | `test_allowed_forward_seek_requires_validated_interaction_timestamp` | Funzione/metodo PHP nominato `test_allowed_forward_seek_requires_validated_interaction_timestamp`; vedere DocBlock e chiamanti per il contratto corrente. |
+| `tests/tracker_test.php:937` | `test_allowed_forward_seek_rejects_stale_or_different_session_interaction` | Funzione/metodo PHP nominato `test_allowed_forward_seek_rejects_stale_or_different_session_interaction`; vedere DocBlock e chiamanti per il contratto corrente. |
 | `tests/tracking_effects_test.php:37` | `test_budget_rejection_retry_preserves_state_and_audit_row` | Verifica che il replay rifiutato mantenga credito/stato e una sola riga di audit non validata. |
 | `tests/tracking_effects_test.php:78` | `test_forward_rejection_keeps_frontier_and_does_not_replay_its_budget_reset` | Verifica frontiera conservata dopo seek rifiutato e replay incapace di azzerare un budget valido successivo. |
 | `tests/tracking_effects_test.php:118` | `test_live_interval_cap_rebuild_preserves_exact_validated_coverage` | Verifica ricostruzione reale dello stato limitato da registro validato, copertura esatta e replay idempotente. |
 | `tests/tracking_effects_test.php:165` | `test_external_completion_retry_keeps_persisted_effects_and_events_once` | Esegue due volte l’endpoint segmenti autenticato e verifica completamento nativo, registro ed eventi non duplicati. |
 | `tests/tracking_effects_test.php:215` | `test_empty_external_segment_returns_the_existing_progress` | Funzione continuità/recupero visione; vedere contratto sorgente e regressioni. |
-| `tests/tracking_effects_test.php:256` | `fixture` | Crea attività reale, studente iscritto e finestra esplicita del credito di riproduzione. |
-| `tests/tracking_effects_test.php:285` | `segment` | Costruisce un segmento grezzo con identificatori reali della fixture e chiave richiesta stabile. |
-| `tests/tracking_effects_test.php:304` | `persist` | Invoca il tracker reale con tempo deterministico e restituisce stato, esito segmento e flag replay. |
-| `tests/tracking_effects_test.php:331` | `significant_events` | Conta eventi canonici di completamento/segmento VideoTrack escludendo eventi core estranei. |
+| `tests/tracking_effects_test.php:253` | `test_personal_items_beyond_the_certified_end` | Test di regressione per i tempi del video e la copertura certificata. |
+| `tests/tracking_effects_test.php:287` | `fixture` | Crea attività reale, studente iscritto e finestra esplicita del credito di riproduzione. |
+| `tests/tracking_effects_test.php:316` | `segment` | Costruisce un segmento grezzo con identificatori reali della fixture e chiave richiesta stabile. |
+| `tests/tracking_effects_test.php:335` | `persist` | Invoca il tracker reale con tempo deterministico e restituisce stato, esito segmento e flag replay. |
+| `tests/tracking_effects_test.php:362` | `significant_events` | Conta eventi canonici di completamento/segmento VideoTrack escludendo eventi core estranei. |
 | `tests/upgrade_contract_test.php:35` | `test_modern_schema_fast_forward_precedes_legacy_steps` | Funzione/metodo PHP nominato `test_modern_schema_fast_forward_precedes_legacy_steps`; vedere DocBlock e chiamanti per il contratto corrente. |
 | `tests/upgrade_contract_test.php:84` | `test_failed_install_schema_recovery_supersedes_obsolete_lineage` | Funzione/metodo PHP nominato `test_failed_install_schema_recovery_supersedes_obsolete_lineage`; vedere DocBlock e chiamanti per il contratto corrente. |
 | `tests/upgrade_contract_test.php:114` | `test_gradebook_recovery_uses_dml_only` | Funzione/metodo PHP nominato `test_gradebook_recovery_uses_dml_only`; vedere DocBlock e chiamanti per il contratto corrente. |

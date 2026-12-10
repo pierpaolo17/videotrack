@@ -174,48 +174,12 @@ define([
     }
 
 
-    function getResumeStorageKey() {
-        return config && typeof config.resumestoragekey === 'string' ? config.resumestoragekey : '';
-    }
-
-    function readStoredResumePosition() {
-        var stored;
-        try {
-            stored = getResumeStorageKey() && window.localStorage
-                ? window.localStorage.getItem(getResumeStorageKey()) : null;
-        } catch (e) {
-            stored = null;
-        }
-        stored = Number(stored);
-        return isFinite(stored) && stored > 2 ? stored : 0;
-    }
-
     function rememberResumePosition(position) {
-        position = Tracker.normaliseTime(position);
-        if (position <= 2) {
-            return;
-        }
-        try {
-            if (getResumeStorageKey() && window.localStorage) {
-                window.localStorage.setItem(getResumeStorageKey(), String(position));
-            }
-        } catch (e) {
-            // Browser storage may be disabled; DB resume remains authoritative.
-        }
+        PlayerCore.rememberResumePosition(config, Tracker.normaliseTime(position));
     }
 
     function resolveResumePosition() {
-        var serverPosition = Number(config && config.resumeposition) || 0;
-        var storedPosition = readStoredResumePosition();
-        var position = Math.max(serverPosition, storedPosition);
-        var allowed;
-        if (config && config.allowseekforward === false && (config.intervaljson || state.intervaljson)) {
-            allowed = getMaxWatchedFromIntervals(state.intervaljson || config.intervaljson);
-            if (position > allowed + 0.75) {
-                return allowed;
-            }
-        }
-        return position;
+        return PlayerCore.resolveResumePosition(config, getMaxWatchedFromIntervals(state.intervaljson || config.intervaljson));
     }
 
     function initialiseKnownProgress(position) {
@@ -646,14 +610,18 @@ define([
                 focusGuard.setPlaying(false);
             }
             setReactionButtons(false); // Keep reactions available while recording the paused state.
-            rememberResumePosition(player && player.getCurrentTime ? player.getCurrentTime() : state.lasttime);
+            if (!state.focusSuspended) {
+                rememberResumePosition(player && player.getCurrentTime ? player.getCurrentTime() : state.lasttime);
+            }
             closeCurrentSegment('pause');
         } else if (event.data === YT.PlayerState.ENDED) {
             Api.cancelPlaybackStart(state);
             if (focusGuard) {
                 focusGuard.setPlaying(false);
             }
-            rememberResumePosition(player && player.getCurrentTime ? player.getCurrentTime() : state.lasttime);
+            if (!state.focusSuspended) {
+                rememberResumePosition(player && player.getCurrentTime ? player.getCurrentTime() : state.lasttime);
+            }
             state.ended = true;
             setReactionButtons(false); // Keep reactions available while recording the ended state.
             closeCurrentSegment('ended').then(function() {
@@ -1001,7 +969,7 @@ define([
                             typeof config.replayend === 'number' ? config.replayend : null, true);
                     } else {
                         var resumePosition = resolveResumePosition();
-                        if (resumePosition > 2) {
+                        if (resumePosition > 0) {
                             initialiseKnownProgress(resumePosition);
                             // The YouTube iframe receives the resume position through
                             // playerVars.start. Calling seekTo() again during onReady can
@@ -1152,7 +1120,15 @@ define([
         if (state.seekblocked || (state.forwardseekrecoveryuntil && Date.now() <= state.forwardseekrecoveryuntil)) {
             return Tracker.normaliseTime(state.lasttime);
         }
-        return getCurrentVideoTime();
+        var previous = Tracker.normaliseTime(state.lasttime);
+        var frontier = getAllowedForwardLimit();
+        return Promise.resolve(player && player.getCurrentTime ? player.getCurrentTime() : previous).then(function(value) {
+            var time = Tracker.normaliseTime(value);
+            if (config.allowseekforward === false && time > Math.max(previous, frontier) + Math.max(2, 1 + (Number(state.playbackrate) || 1))) {
+                return previous;
+            }
+            return time;
+        });
     }
 
     /** Initialise privacy-safe integrity indicators and optional focus controls. */
@@ -1162,6 +1138,10 @@ define([
             state: state,
             getCurrentTime: getCurrentVideoTime,
             saveSegment: saveSegment,
+            rewind: function(target) {
+                seekProgrammatically(target, 'YouTube focus rewind');
+                rememberResumePosition(target);
+            },
             pause: function() {
                 return player && player.pauseVideo ? player.pauseVideo() : null;
             },
@@ -1304,6 +1284,7 @@ define([
     return {
         init: function(initConfig) {
             config = resolveConfig(initConfig);
+            state.intervaljson = config.intervaljson || '[]';
             state.configuredduration = Math.max(0, Number(config.duration) || 0);
             state.duration = state.configuredduration || state.duration;
             PlayerCore.configureStatus(config);

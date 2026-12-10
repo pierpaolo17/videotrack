@@ -144,7 +144,8 @@ final class acknowledgement {
                 return true;
             }
         }
-        if ((float)($state->lastposition ?? 0) < $threshold) {
+        $position = (float)($state->lastposition ?? 0);
+        if ($position < $threshold || $position > $duration) {
             return false;
         }
         // Under strict focus control a resume position alone cannot authorise a new confirmation.

@@ -162,17 +162,8 @@ if ($hasactivereactions && !empty($videotrack->showreactionnotice)) {
 
 $replaystart = optional_param('replaystart', -1, PARAM_INT);
 $replayend   = optional_param('replayend', -1, PARAM_INT);
-$durationseconds = max(0, (int)($videotrack->durationseconds ?? 0));
-if ($durationseconds > 0) {
-    if ($replaystart >= 0) {
-        $replaystart = min($replaystart, $durationseconds);
-    }
-    if ($replayend >= 0) {
-        $replayend = min($replayend, $durationseconds);
-    }
-    if ($replaystart >= 0 && $replayend >= 0 && $replayend < $replaystart) {
-        $replayend = $replaystart;
-    }
+if ($replaystart >= 0 && $replayend >= 0 && $replayend < $replaystart) {
+    $replayend = $replaystart;
 }
 $speeds      = videotrack_get_playback_speeds($videotrack);
 $html5ctrl   = videotrack_get_html5controls($videotrack);
@@ -233,6 +224,8 @@ if (!empty($videotrack->forumpostingenabled)) {
 $playerconfig = [
     'cmid'                   => (int)$cm->id,
     'videoid'                => $videotrack->videoid,
+    'resumeenabled'          => !empty($videotrack->resumeplayback),
+    'resumemodified'         => (int)($state->timemodified ?? 0),
     'resumestoragekey'       => $islearner
         ? \mod_videotrack\local\resume_storage::key(
             (int)$USER->id,
@@ -293,6 +286,8 @@ $playerconfig = [
     'randompauseminseconds' => $randompausebounds['min'],
     'randompausemaxseconds' => $randompausebounds['max'],
     'focuslosspolicy'       => $focuslosspolicy,
+    'focuswindowpause'      => $islearner && !empty($videotrack->pauseonfocusloss)
+        && !\mod_videotrack\local\focus_policy::user_has_exception((int)$course->id, (int)$USER->id),
     'focuslossgracems'      => $focuslossgraceseconds * 1000,
     'focuspausedlabel'      => get_string('integrity:focuspaused', 'mod_videotrack'),
     'randompausedlabel'     => get_string('integrity:randompaused', 'mod_videotrack'),
@@ -366,8 +361,8 @@ $playerconfig = [
     'beaconurl'              => (string)(new moodle_url('/lib/ajax/service.php', ['sesskey' => sesskey()])),
     'replaystart'            => $replaystart >= 0 ? $replaystart : null,
     'replayend'              => $replayend >= 0 ? $replayend : null,
-    // Feature 1: resume from the previous position when enabled and lastposition > 5s.
-    'resumeposition'         => (!empty($videotrack->resumeplayback) && $state && (float)$state->lastposition > 5.0)
+    // Latest server-validated playback position, including the optional credits.
+    'resumeposition'         => (!empty($videotrack->resumeplayback) && $state)
                                     ? round((float)$state->lastposition, 3) : 0,
     // Feature 6: maximum playback rate in hundredths (0=unlimited, 150=1.5x, etc.).
     'maxplaybackrate'        => (int)($videotrack->maxplaybackrate ?? 0),

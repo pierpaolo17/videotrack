@@ -56,6 +56,9 @@ define([
         var lastEventAt = {};
         var shell = document.querySelector('.videotrack-player-shell');
         var strict = !!config.pauseonfocusloss && config.focuslosspolicy === 'strict';
+        // An individual course accommodation exempts sustained window blur in either site mode.
+        var windowPause = !!config.pauseonfocusloss && config.focuswindowpause !== false;
+        var rewindPending = false;
         var configuredGrace = Number(config.focuslossgracems);
         var grace = Number.isFinite(configuredGrace) ? Math.max(0, Math.min(30000, configuredGrace)) : 5000;
         var focusCheckTimer = null;
@@ -71,13 +74,16 @@ define([
          * @returns {Promise<number>} Current timestamp.
          */
         function currentTime() {
+            var lastSample = Number(state.lasttime) || 0;
             if (typeof options.getCurrentTime !== 'function') {
                 return Promise.resolve(Number(state.lasttime) || 0);
             }
             try {
                 return Promise.resolve(options.getCurrentTime()).then(function(value) {
                     value = Number(value);
-                    return Number.isFinite(value) && value > 0 ? value : 0;
+                    return Number.isFinite(value) && value > 0 ? value : lastSample;
+                }, function() {
+                    return lastSample;
                 });
             } catch (error) {
                 return Promise.resolve(Number(state.lasttime) || 0);
@@ -189,11 +195,30 @@ define([
                     });
                 }
                 Api.cancelPlaybackStart(state);
-                Tracker.closeAndSaveSegment(state, function() {
+                var cursor = state._segmentCursor;
+                var closed = Tracker.closeAndSaveSegment(state, function() {
                     return boundary;
                 }, options.saveSegment, reason === 'tabhidden' ? 'tab' : 'pause', true).catch(function(error) {
                     Debug.log('focussegmentsavefailed', {message: error});
+                    return false;
                 });
+                if (typeof options.rewind === 'function') {
+                    rewindPending = true;
+                    Promise.all([boundary, closed]).then(function(values) {
+                        if (destroyed) {
+                            return null;
+                        }
+                        var target = Math.max(0, values[0] - 5);
+                        if (!values[1] && cursor) {
+                            target = Math.min(target, cursor.start);
+                        }
+                        return options.rewind(target);
+                    }).catch(function(error) {
+                        Debug.log('focusrewindfailed', {message: error});
+                    }).finally(function() {
+                        rewindPending = false;
+                    });
+                }
                 Tracker.stopPolling(state);
                 clearRandomTimer();
                 clearDeadline();
@@ -228,13 +253,15 @@ define([
 
         /** Reconcile browser focus before recording progress and while the provider is playing. */
         function checkStrictFocus() {
-            if (!strict || !playing || destroyed) {
+            if (!config.pauseonfocusloss || !playing || destroyed) {
                 return;
             }
             if (document.hidden) {
                 suspend('tabhidden');
             } else if (state.focusSuspended) {
                 suspend('windowblur');
+            } else if (!windowPause) {
+                return;
             } else if (hasDocumentFocus()) {
                 if (observedBlur && Date.now() >= blurDeadline) {
                     suspend('windowblur');
@@ -300,20 +327,23 @@ define([
          * @returns {boolean} Whether playback can start tracking.
          */
         function setPlaying(value) {
-            if (strict && !value) {
+            if (config.pauseonfocusloss && !value) {
                 checkStrictFocus();
                 clearDeadline();
                 window.clearInterval(focusCheckTimer);
                 focusCheckTimer = null;
             }
             playing = !!value;
-            if (strict && playing) {
-                if (state.focusSuspended && !document.hidden && hasDocumentFocus()) {
+            if (config.pauseonfocusloss && playing) {
+                if (state.focusSuspended && !rewindPending && !document.hidden && (!windowPause || hasDocumentFocus())) {
                     state.focusSuspended = false;
                     lastPauseRequest = null;
                 }
                 if (focusCheckTimer === null) {
                     focusCheckTimer = window.setInterval(checkStrictFocus, 250);
+                }
+                if (rewindPending) {
+                    lastPauseRequest = null;
                 }
                 checkStrictFocus();
                 if (state.focusSuspended) {
@@ -386,7 +416,7 @@ define([
         }
 
         var onVisibilityChange = function() {
-            if (strict) {
+            if (config.pauseonfocusloss) {
                 checkStrictFocus();
                 return;
             }
@@ -410,7 +440,7 @@ define([
             noteAction('windowfocus');
         };
         var onWindowBlur = function() {
-            if (strict) {
+            if (windowPause) {
                 if (playing && !state.focusSuspended) {
                     observedBlur = observedBlur || !hasDocumentFocus();
                     startDeadline();
