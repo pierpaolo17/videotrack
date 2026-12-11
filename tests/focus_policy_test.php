@@ -105,7 +105,7 @@ final class focus_policy_test extends advanced_testcase {
         $this->resetAfterTest();
         $generator = $this->getDataGenerator();
         $course = $generator->create_course();
-        $user = $generator->create_user();
+        $user = $generator->create_and_enrol($course);
 
         $this->assertSame(
             integrity::FOCUS_POLICY_STRICT,
