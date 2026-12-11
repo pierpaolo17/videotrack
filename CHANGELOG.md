@@ -1,5 +1,10 @@
 # VideoTrack changelog
 
+## 1.8.3 - 2026-12-11
+
+- Apply the same focus checks in Recommended and Strict, including Vimeo playback recovery and saved
+  final-second coverage for end-gated acknowledgement. Honour the individual course exception in both modes.
+
 ## 1.8.2 - 2026-12-04
 
 - Pause after sustained focus loss in both site modes when enabled for the learner. Resume five seconds

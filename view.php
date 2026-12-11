@@ -287,7 +287,7 @@ $playerconfig = [
     'randompausemaxseconds' => $randompausebounds['max'],
     'focuslosspolicy'       => $focuslosspolicy,
     'focuswindowpause'      => $islearner && !empty($videotrack->pauseonfocusloss)
-        && !\mod_videotrack\local\focus_policy::user_has_exception((int)$course->id, (int)$USER->id),
+        && $focuslosspolicy === \mod_videotrack\local\integrity::FOCUS_POLICY_STRICT,
     'focuslossgracems'      => $focuslossgraceseconds * 1000,
     'focuspausedlabel'      => get_string('integrity:focuspaused', 'mod_videotrack'),
     'randompausedlabel'     => get_string('integrity:randompaused', 'mod_videotrack'),

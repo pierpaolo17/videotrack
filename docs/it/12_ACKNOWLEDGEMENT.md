@@ -6,7 +6,7 @@ La funzione è disabilitata per default e ha una sezione autonoma nel form. Il d
 
 Quando la visione raggiunge la durata impostata dal docente, il player invia subito il segmento a Moodle. Se il tratto salvato copre quel punto, la casella diventa disponibile anche mentre scorrono i titoli di coda. Lo studente deve spuntarla e inviare la conferma. Al termine naturale del video si applica la tolleranza di un secondo. Il server verifica nuovamente il progresso salvato quando riceve il form POST con `sesskey`.
 
-Se è attiva la pausa rigida per perdita di focus, una nuova conferma a fine video richiede un intervallo di visione salvato che raggiunga l’ultimo secondo. La sola posizione di ripresa del player non abilita la conferma. Le conferme già registrate conservano l’hash originale della dichiarazione.
+In entrambe le modalità, se è attiva la pausa per perdita di focus e lo studente è fuori dal gruppo di eccezione, una nuova conferma a fine video richiede un intervallo di visione salvato che raggiunga l’ultimo secondo. La sola posizione di ripresa del player non abilita la conferma. Le conferme già registrate conservano l’hash originale della dichiarazione.
 
 `videotrack_acknowledge` salva utente/attività, hash, versione attività, data e fotografia immutabile di secondi/percentuale. I record storici senza fotografia sono “non disponibili”, non zero. Cambiare testo/modalità richiede una nuova conferma corrente.
 
