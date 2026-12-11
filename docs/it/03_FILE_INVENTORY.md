@@ -1,6 +1,6 @@
 # Inventario dei file distribuiti
 
-Questo inventario è generato sull'albero repository VideoTrack 1.8.2. Elenca
+Questo inventario è generato sull'albero repository VideoTrack 1.8.3. Elenca
 sorgenti, asset, test e guide di release selezionate, inclusi nove file CI/tooling
 solo repository. Il JavaScript canonico è in `amd/src`; `amd/build` è generato.
 

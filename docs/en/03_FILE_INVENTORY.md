@@ -1,6 +1,6 @@
 # Distributed file inventory
 
-This inventory is generated against the VideoTrack 1.8.2 repository tree. It lists
+This inventory is generated against the VideoTrack 1.8.3 repository tree. It lists
 sources, assets, tests and selected release guides, including nine repository-only
 CI/tooling files. Canonical JavaScript is in `amd/src`; `amd/build` is generated.
 

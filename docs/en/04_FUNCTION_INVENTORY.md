@@ -1,6 +1,6 @@
 # Function inventory
 
-Generated from the VideoTrack 1.8.2 source tree. PHP entries include named functions and methods; AMD entries include named declarations, assigned function expressions and object-method functions.
+Generated from the VideoTrack 1.8.3 source tree. PHP entries include named functions and methods; AMD entries include named declarations, assigned function expressions and object-method functions.
 
 **PHP functions/methods:** 1637 (1630 distributed and 7 repository-only CI helpers). **Named AMD callables:** 678.
 

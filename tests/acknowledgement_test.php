@@ -121,6 +121,8 @@ final class acknowledgement_test extends advanced_testcase {
         $instance->pauseonfocusloss = 1;
         set_config('focuslosspolicy', 'strict', 'mod_videotrack');
         $this->assertFalse(acknowledgement::can_confirm($instance, $state));
+        set_config('focuslosspolicy', 'hiddenonly', 'mod_videotrack');
+        $this->assertFalse(acknowledgement::can_confirm($instance, $state));
         $state->intervaljson = '[[60,75]]';
         $this->assertFalse(acknowledgement::can_confirm($instance, $state));
         $instance->pauseonfocusloss = 0;
