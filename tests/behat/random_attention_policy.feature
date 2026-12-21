@@ -76,7 +76,7 @@ Feature: Teacher attention intervals preserve the provider tracking lifecycle
     And I click on ".videotrack-ctrl-play" "css_element"
     Then the VideoTrack HTML5 media playback is "playing"
     And the VideoTrack attention check pauses playback
-    And the playback credit window for "student1" in "HTML5 attention pause" is closed by an accepted pause
+    And the playback credit window for "student1" in "HTML5 attention pause" is closed by an accepted randompause
     And the paused VideoTrack player matches "student1" frontier in "HTML5 attention pause"
     When I click on ".videotrack-ctrl-play" "css_element"
     Then the VideoTrack HTML5 media playback is "playing"
@@ -99,7 +99,7 @@ Feature: Teacher attention intervals preserve the provider tracking lifecycle
     And I play the deterministic VideoTrack "youtube" provider
     Then the "youtube" provider playback is "playing"
     And the VideoTrack attention check pauses playback
-    And the playback credit window for "student1" in "YOUTUBE attention pause" is closed by an accepted pause
+    And the playback credit window for "student1" in "YOUTUBE attention pause" is closed by an accepted randompause
     And the paused VideoTrack player matches "student1" frontier in "YOUTUBE attention pause"
     When I play the deterministic VideoTrack "youtube" provider
     Then the "youtube" provider playback is "playing"
@@ -122,7 +122,7 @@ Feature: Teacher attention intervals preserve the provider tracking lifecycle
     And I play the deterministic VideoTrack "vimeo" provider
     Then the "vimeo" provider playback is "playing"
     And the VideoTrack attention check pauses playback
-    And the playback credit window for "student1" in "VIMEO attention pause" is closed by an accepted pause
+    And the playback credit window for "student1" in "VIMEO attention pause" is closed by an accepted randompause
     And the paused VideoTrack player matches "student1" frontier in "VIMEO attention pause"
     When I play the deterministic VideoTrack "vimeo" provider
     Then the "vimeo" provider playback is "playing"

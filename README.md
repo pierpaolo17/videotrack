@@ -19,6 +19,12 @@ Optional Microsoft resource references can now be prepared in activity settings 
 carried through course backup without local OAuth bindings. Microsoft tracked playback
 awaits live HTTPS/account validation. See the [reference guide](docs/en/41_MICROSOFT_ACTIVITY_REFERENCES.md).
 
+## Playback during a Moodle connection loss
+
+While a tracking window is open, the browser queues the original requests locally. An unconfirmed heartbeat allows a short grace period before playback pauses. The player retries every five seconds. After confirmation, active playback can resume automatically when the video window has focus. If the browser prevents autoplay, press Play. A segment rejected by Moodle earns no credit.
+
+In playback logs, S1, S2, … identify Moodle login sessions for the learner. T1, T2, … identify tabs within a session. A tab opened in another window also receives a tab label.
+
 ## Feature map
 
 | Area | Available functionality |

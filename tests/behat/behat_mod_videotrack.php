@@ -873,13 +873,15 @@ class behat_mod_videotrack extends behat_base {
     /**
      * Assert a real browser play/pause lifecycle against the server-authoritative ledger.
      *
-     * @Then /^the playback credit window for "(?P<username>[^"]+)" in "(?P<activityname>[^"]+)" is closed by an accepted pause$/
+     * @Then /^the playback credit window for "([^"]+)" in "([^"]+)" is closed by an accepted (pause|randompause)$/
      * @param string $username Moodle username.
      * @param string $activityname VideoTrack activity name.
+     * @param string $reason Expected terminal reason.
      */
     public function the_playback_credit_window_is_closed_by_an_accepted_pause(
         string $username,
-        string $activityname
+        string $activityname,
+        string $reason
     ): void {
         global $DB;
 
@@ -904,7 +906,7 @@ class behat_mod_videotrack extends behat_base {
             );
             $pauses = $DB->get_records(
                 'videotrack_seg',
-                $conditions + ['endreason' => 'pause'],
+                $conditions + ['endreason' => $reason],
                 'id DESC',
                 '*',
                 0,

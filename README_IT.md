@@ -19,6 +19,12 @@ Release corrente documentata da questo albero: **1.8.5**. Rami Moodle supportati
 nel backup corso senza associazioni OAuth locali. La riproduzione Microsoft tracciata
 attende le prove reali HTTPS/account. Vedere la [guida riferimenti](docs/it/41_MICROSOFT_ACTIVITY_REFERENCES.md).
 
+## Riproduzione in caso di interruzione del collegamento con Moodle
+
+Durante una sessione di visione già avviata, il browser conserva localmente le richieste da inviare. Se manca la conferma di un heartbeat, il video può proseguire per un breve intervallo prima della pausa. Il player riprova ogni cinque secondi. Dopo la conferma di Moodle, la riproduzione può riprendere automaticamente quando la finestra del video è attiva. Se il browser impedisce la ripartenza automatica, premi Play. Un segmento respinto da Moodle non viene conteggiato.
+
+Nei log di riproduzione, S1, S2, … identificano le sessioni di accesso dello studente. T1, T2, … distinguono le schede della stessa sessione, comprese quelle aperte in un’altra finestra.
+
 ## Mappa delle funzionalità
 
 | Area | Funzionalità disponibili |
