@@ -157,7 +157,8 @@
     gap: 0.5rem;
 }
 
-.videotrack-reaction-btn {
+.videotrack-reaction-buttons .videotrack-reaction-btn {
+    border-radius: 2rem;
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
@@ -642,6 +643,9 @@
 }
 
 .videotrack-interval-bar {
+    /* Keep watched intervals distinct in both light and dark themes. */
+    --videotrack-interval-bg: #dbeafe;
+    --videotrack-interval-fill: #166534;
     display: block;
     width: 100%;
     height: 12px;

@@ -441,6 +441,7 @@ class restore_videotrack_activity_structure_step extends restore_activity_struct
      */
     protected function after_execute() {
         $this->add_related_files('mod_videotrack', 'intro', null);
+        $this->add_related_files('mod_videotrack', 'teachercontent', null);
         $this->add_related_files('mod_videotrack', 'reactionicon', 'videotrack_react');
         $this->add_related_files('mod_videotrack', 'videocontent', null);
         $this->add_related_files('mod_videotrack', 'subtitles', null);

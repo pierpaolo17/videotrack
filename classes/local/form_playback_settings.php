@@ -111,11 +111,33 @@ final class form_playback_settings {
     }
 
     /**
-     * Add the existing maximum-rate and blocked-seek-rate choices without changing stored values.
+     * Add the playback rate applied after a blocked seek.
      *
      * @param \MoodleQuickForm $mform Activity settings form.
      */
     private static function add_rate_limit_elements(\MoodleQuickForm $mform): void {
+        $blockedseekrateoptions = [
+            50 => '0.5×',
+            75 => '0.75×',
+            100 => '1×',
+        ];
+        $mform->addElement(
+            'select',
+            'blockedseekplaybackrate',
+            get_string('blockedseekplaybackrate', 'mod_videotrack'),
+            $blockedseekrateoptions
+        );
+        $mform->setType('blockedseekplaybackrate', PARAM_INT);
+        $mform->setDefault('blockedseekplaybackrate', 50);
+        $mform->addHelpButton('blockedseekplaybackrate', 'blockedseekplaybackrate', 'mod_videotrack');
+    }
+
+    /**
+     * Add the maximum rate selector at the beginning of the speed section.
+     *
+     * @param \MoodleQuickForm $mform Activity settings form.
+     */
+    public static function add_maximum_rate(\MoodleQuickForm $mform): void {
         // Maximum playback rate limit (0 = no limit).
         $maxspeedoptions = [
             0   => get_string('maxplaybackrate_nolimit', 'mod_videotrack'),
@@ -131,20 +153,5 @@ final class form_playback_settings {
         $mform->setType('maxplaybackrate', PARAM_INT);
         $mform->setDefault('maxplaybackrate', (int)get_config('mod_videotrack', 'maxplaybackrate'));
         $mform->addHelpButton('maxplaybackrate', 'maxplaybackrate', 'mod_videotrack');
-
-        $blockedseekrateoptions = [
-            50 => '0.5×',
-            75 => '0.75×',
-            100 => '1×',
-        ];
-        $mform->addElement(
-            'select',
-            'blockedseekplaybackrate',
-            get_string('blockedseekplaybackrate', 'mod_videotrack'),
-            $blockedseekrateoptions
-        );
-        $mform->setType('blockedseekplaybackrate', PARAM_INT);
-        $mform->setDefault('blockedseekplaybackrate', 50);
-        $mform->addHelpButton('blockedseekplaybackrate', 'blockedseekplaybackrate', 'mod_videotrack');
     }
 }

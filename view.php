@@ -221,7 +221,11 @@ if (!empty($videotrack->forumpostingenabled)) {
     }
 }
 
+$deliverymedia = $islearner ? \mod_videotrack\local\analytics_scope::technical_identity($videotrack, (int)$cm->id) : null;
 $playerconfig = [
+    'deliverykey' => $deliverymedia ? \mod_videotrack\local\resume_storage::key(
+        (int)$USER->id, (int)$cm->id, $source, $deliverymedia['key']
+    ) : '',
     'cmid'                   => (int)$cm->id,
     'videoid'                => $videotrack->videoid,
     'resumeenabled'          => !empty($videotrack->resumeplayback),
@@ -289,6 +293,15 @@ $playerconfig = [
     'focuswindowpause'      => $islearner && !empty($videotrack->pauseonfocusloss)
         && $focuslosspolicy === \mod_videotrack\local\integrity::FOCUS_POLICY_STRICT,
     'focuslossgracems'      => $focuslossgraceseconds * 1000,
+    'previousstart' => $islearner
+        ? \mod_videotrack\local\tracker::latest_playback_start((int)$videotrack->id, (int)$USER->id) : '',
+    'recoveryfocus' => get_string('recovery:focus', 'mod_videotrack'),
+    'recoverymanual' => get_string('recovery:manual', 'mod_videotrack'),
+    'recoveryservice' => get_string('recovery:service', 'mod_videotrack'),
+    'recoverypending' => get_string('recovery:pending', 'mod_videotrack'),
+    'recoverystorage' => get_string('recovery:storage', 'mod_videotrack'),
+    'recoveryrejected' => get_string('recovery:rejected', 'mod_videotrack'),
+    'heartbeatpausedlabel' => get_string('warning:heartbeatpaused', 'mod_videotrack'),
     'focuspausedlabel'      => get_string('integrity:focuspaused', 'mod_videotrack'),
     'randompausedlabel'     => get_string('integrity:randompaused', 'mod_videotrack'),
     'pipblockedlabel'       => get_string('integrity:pipblocked', 'mod_videotrack'),
@@ -653,6 +666,63 @@ if ($posterurl) {
 }
 echo html_writer::end_div(); // Videotrack-player-wrap.
 
+if (!empty($videotrack->ackposition)) {
+    require(__DIR__ . '/includes/acknowledgement.php');
+}
+
+if ($showreactioncontrols) {
+    echo html_writer::start_div('videotrack-reactions mt-3', ['id' => 'videotrack-reactions']);
+    echo html_writer::tag(
+        'h3',
+        get_string('reactionsheader', 'mod_videotrack'),
+        ['class' => 'h5 mb-2']
+    );
+    echo html_writer::start_div('videotrack-reaction-buttons');
+    foreach ($reactions as $reaction) {
+        $iconwithlabel  = videotrack_render_reaction_icon($reaction, $context);
+        $icontype = clean_param((string)($reaction->icontype ?? 'emoji'), PARAM_ALPHA);
+        $iconvalue = (string)($reaction->iconvalue ?? '');
+        $iconsrc = ($icontype === 'file') ? videotrack_reaction_icon_url($context, $reaction) : '';
+        $icontext = ($icontype === 'emoji') ? ($iconvalue !== '' ? $iconvalue : (string)$reaction->label) : '';
+        echo html_writer::tag('button', $iconwithlabel, [
+            'type'                  => 'button',
+            'class'                 => 'btn btn-outline-secondary videotrack-reaction-btn' .
+                ($islearner ? '' : ' videotrack-reaction-disabled'),
+            'data-reactionid'       => $reaction->id,
+            'data-reactionlabel'    => $reaction->label,
+            'data-reactiondesc'     => $reaction->description,
+            'data-reactionicontype'  => $icontype,
+            'data-reactioniconclass' => $icontype === 'fa' ? $iconvalue : '',
+            'data-reactioniconsrc'   => $icontype === 'file' ? $iconsrc : '',
+            'data-reactionicontext'  => $icontext,
+            'title'                 => $reaction->description,
+            // Keep aria-disabled buttons focusable: keyboard and screen reader users.
+            // Can activate them to receive the explanatory live-region feedback.
+            'aria-disabled'         => $islearner ? 'false' : 'true',
+            'aria-describedby'      => 'videotrack-reactions-hint',
+            'aria-label'            => $reaction->label,
+        ]);
+    }
+    echo html_writer::end_div(); // VideoTrack-reaction-buttons.
+    // Learners may react while the player is playing or paused. The server
+    // still accepts only timestamps already covered by validated viewing data.
+    echo html_writer::tag(
+        'p',
+        $islearner
+            ? get_string('reactions_hint', 'mod_videotrack')
+            : get_string('error:learnertrackingstaff', 'mod_videotrack'),
+        ['class' => 'videotrack-reactions-hint', 'id' => 'videotrack-reactions-hint']
+    );
+    echo html_writer::tag('span', '', [
+        'id'          => 'videotrack-reactions-live-status',
+        'class'       => 'visually-hidden',
+        'role'        => 'status',
+        'aria-live'   => 'polite',
+        'aria-atomic' => 'true',
+    ]);
+    echo html_writer::end_div(); // VideoTrack-reactions.
+}
+
 if ($showchapters) {
     echo html_writer::div(
         get_string('chapters_loading', 'mod_videotrack'),
@@ -720,61 +790,8 @@ if ($showstudentreactions) {
         )
     );
 }
-echo html_writer::end_div(); // Videotrack-progress.
-if ($showreactioncontrols) {
-    echo html_writer::start_div('videotrack-reactions mt-3', ['id' => 'videotrack-reactions']);
-    echo html_writer::tag(
-        'h3',
-        get_string('reactionsheader', 'mod_videotrack'),
-        ['class' => 'h5 mb-2']
-    );
-    echo html_writer::start_div('videotrack-reaction-buttons');
-    foreach ($reactions as $reaction) {
-        $iconwithlabel  = videotrack_render_reaction_icon($reaction, $context);
-        $icontype = clean_param((string)($reaction->icontype ?? 'emoji'), PARAM_ALPHA);
-        $iconvalue = (string)($reaction->iconvalue ?? '');
-        $iconsrc = ($icontype === 'file') ? videotrack_reaction_icon_url($context, $reaction) : '';
-        $icontext = ($icontype === 'emoji') ? ($iconvalue !== '' ? $iconvalue : (string)$reaction->label) : '';
-        echo html_writer::tag('button', $iconwithlabel, [
-            'type'                  => 'button',
-            'class'                 => 'btn btn-outline-secondary videotrack-reaction-btn' .
-                ($islearner ? '' : ' videotrack-reaction-disabled'),
-            'data-reactionid'       => $reaction->id,
-            'data-reactionlabel'    => $reaction->label,
-            'data-reactiondesc'     => $reaction->description,
-            'data-reactionicontype'  => $icontype,
-            'data-reactioniconclass' => $icontype === 'fa' ? $iconvalue : '',
-            'data-reactioniconsrc'   => $icontype === 'file' ? $iconsrc : '',
-            'data-reactionicontext'  => $icontext,
-            'title'                 => $reaction->description,
-            // Keep aria-disabled buttons focusable: keyboard and screen reader users.
-            // Can activate them to receive the explanatory live-region feedback.
-            'aria-disabled'         => $islearner ? 'false' : 'true',
-            'aria-describedby'      => 'videotrack-reactions-hint',
-            'aria-label'            => $reaction->label,
-        ]);
-    }
-    echo html_writer::end_div(); // Videotrack-reaction-buttons.
-    // Learners may react while the player is playing or paused. The server
-    // still accepts only timestamps already covered by validated viewing data.
-    echo html_writer::tag(
-        'p',
-        $islearner
-            ? get_string('reactions_hint', 'mod_videotrack')
-            : get_string('error:learnertrackingstaff', 'mod_videotrack'),
-        ['class' => 'videotrack-reactions-hint', 'id' => 'videotrack-reactions-hint']
-    );
-    echo html_writer::tag('span', '', [
-        'id'          => 'videotrack-reactions-live-status',
-        'class'       => 'visually-hidden',
-        'role'        => 'status',
-        'aria-live'   => 'polite',
-        'aria-atomic' => 'true',
-    ]);
-    echo html_writer::end_div(); // Videotrack-reactions.
-}
-
-echo html_writer::end_div(); // Videotrack-player-section.
+echo html_writer::end_div(); // VideoTrack-progress.
+echo html_writer::end_div(); // VideoTrack-player-section.
 
 // Personal learner controls and saved-history sections.
 echo html_writer::start_div('videotrack-sidebar');
@@ -1248,108 +1265,27 @@ if (!empty($videotrack->forumpostingenabled)) {
 }
 
 
-if (\mod_videotrack\local\acknowledgement::is_enabled($videotrack)) {
-    echo html_writer::start_tag('section', [
-        'class' => 'videotrack-acknowledgement mt-4 mb-2',
-        'aria-labelledby' => 'videotrack-acknowledgement-title',
-    ]);
-    echo html_writer::tag(
-        'h3',
-        get_string('acknowledgement:heading', 'mod_videotrack'),
-        ['id' => 'videotrack-acknowledgement-title', 'class' => 'h5 mb-2']
+if (\mod_videotrack\local\teacher_content::visible($videotrack, $course, $cm)) {
+    $text = file_rewrite_pluginfile_urls(
+        (string)$videotrack->teachercontent,
+        'pluginfile.php',
+        $context->id,
+        'mod_videotrack',
+        'teachercontent',
+        0
     );
-    echo html_writer::div(
-        format_text(
-            (string)$videotrack->acknowledgementtext,
-            (int)$videotrack->acknowledgementformat,
-            ['context' => $context, 'trusted' => false]
-        ),
-        'videotrack-acknowledgement-statement mb-3'
-    );
-    if ($acknowledgementrecord) {
-        echo $OUTPUT->notification(
-            get_string('acknowledgement:confirmedat', 'mod_videotrack', userdate(
-                (int)$acknowledgementrecord->timeconfirmed,
-                get_string('strftimedatetimeshort', 'langconfig')
-            )),
-            \core\output\notification::NOTIFY_SUCCESS
-        );
-    } else if (!$islearner) {
-        echo $OUTPUT->notification(
-            get_string('error:learnertrackingstaff', 'mod_videotrack'),
-            \core\output\notification::NOTIFY_INFO
-        );
-    } else if (isguestuser()) {
-        echo $OUTPUT->notification(
-            get_string('acknowledgement:guestunavailable', 'mod_videotrack'),
-            \core\output\notification::NOTIFY_INFO
-        );
-    } else {
-        if ($acknowledgementrequiresend && !$acknowledgementcanconfirm) {
-            echo html_writer::div(
-                get_string('acknowledgement:pendingvideoend', 'mod_videotrack'),
-                'alert alert-info',
-                ['id' => 'videotrack-acknowledgement-pending', 'role' => 'status']
-            );
-        }
-        $form = html_writer::start_tag('form', [
-            'method' => 'post',
-            'action' => (new moodle_url('/mod/videotrack/view.php', ['id' => $cm->id]))->out(false),
-            'class' => 'videotrack-acknowledgement-form',
-            'id' => 'videotrack-acknowledgement-form',
-        ]);
-        $form .= html_writer::empty_tag('input', [
-            'type' => 'hidden',
-            'name' => 'sesskey',
-            'value' => sesskey(),
-        ]);
-        $form .= html_writer::empty_tag('input', [
-            'type' => 'hidden',
-            'name' => 'ackaction',
-            'value' => 'confirm',
-        ]);
-        $form .= html_writer::start_div('form-check mb-3');
-        $checkboxattributes = [
-            'type' => 'checkbox',
-            'name' => 'ackconfirm',
-            'id' => 'id_ackconfirm',
-            'value' => 1,
-            'class' => 'form-check-input',
-            'required' => 'required',
-        ];
-        if (!$acknowledgementcanconfirm) {
-            $checkboxattributes['disabled'] = 'disabled';
-            $checkboxattributes['aria-describedby'] = 'videotrack-acknowledgement-pending';
-        }
-        $form .= html_writer::empty_tag('input', $checkboxattributes);
-        $form .= html_writer::label(
-            get_string('acknowledgement:checkboxlabel', 'mod_videotrack'),
-            'id_ackconfirm',
-            false,
-            ['class' => 'form-check-label']
-        );
-        $form .= html_writer::end_div();
-        $buttonattributes = [
-            'type' => 'submit',
-            'class' => 'btn btn-primary',
-            'id' => 'videotrack-acknowledgement-submit',
-        ];
-        if (!$acknowledgementcanconfirm) {
-            $buttonattributes['disabled'] = 'disabled';
-        }
-        $form .= html_writer::tag(
-            'button',
-            get_string('acknowledgement:confirmbutton', 'mod_videotrack'),
-            $buttonattributes
-        );
-        echo $form . html_writer::end_tag('form');
-    }
-    echo html_writer::tag(
-        'p',
-        get_string('acknowledgement:privacyhint', 'mod_videotrack'),
-        ['class' => 'small text-muted mt-3 mb-0']
-    );
-    echo html_writer::end_tag('section');
+    $options = ['context' => $context, 'trusted' => false];
+    $formatted = format_text($text, (int)$videotrack->teachercontentformat, $options);
+    echo html_writer::div($formatted, 'videotrack-teacher-content mt-3');
 }
 
+if (empty($videotrack->ackposition)) {
+    require(__DIR__ . '/includes/acknowledgement.php');
+}
+$backtocourse = html_writer::link(
+    new moodle_url('/course/view.php', ['id' => $course->id]),
+    get_string('backtocourse', 'mod_videotrack'),
+    ['class' => 'btn btn-secondary']
+);
+echo html_writer::div($backtocourse, 'mt-3 mb-3');
 echo $OUTPUT->footer();

@@ -1,6 +1,6 @@
 # Inventario dei file distribuiti
 
-Questo inventario è generato sull'albero repository VideoTrack 1.8.3. Elenca
+Questo inventario è generato sull'albero repository VideoTrack 1.8.5. Elenca
 sorgenti, asset, test e guide di release selezionate, inclusi nove file CI/tooling
 solo repository. Il JavaScript canonico è in `amd/src`; `amd/build` è generato.
 
@@ -184,6 +184,7 @@ Voci: **444** — 435 file distribuiti e nove solo repository. L'albero completo
 | `classes/event/reaction_deleted.php` | Evento Moodle `reaction_deleted` per audit e osservabilità. |
 | `classes/event/reaction_saved.php` | Evento Moodle `reaction_saved` per audit e osservabilità. |
 | `classes/event/report_exported.php` | Evento Moodle `report_exported` per audit e osservabilità. |
+| `classes/event/playback_transition.php` | Registra gli avvii di riproduzione e le pause con segmento di visione respinto. |
 | `classes/event/segment_saved.php` | Evento Moodle `segment_saved` per audit e osservabilità. |
 | `classes/event/student_progress_reset.php` | Evento Moodle `student_progress_reset` per audit e osservabilità. |
 | `classes/external/delete_bookmark.php` | Servizio esterno AJAX `delete_bookmark` con validazione lato server. |
@@ -251,11 +252,13 @@ Voci: **444** — 435 file distribuiti e nove solo repository. L'albero completo
 | `classes/local/report_integrity_view.php` | Stati di presentazione integrità privacy-safe attivo, disattivato e soli controlli. |
 | `classes/local/report_summary_view.php` | Riepiloghi di presentazione privacy-safe per reazioni, segnalibri e prese visione. |
 | `classes/local/report_support.php` | Supporto di presentazione, opzioni, highlight e clustering reazioni del report docente. |
+| `classes/local/report_table_sort.php` | Ordinamento delle intestazioni e delle righe nei report del docente. |
 | `classes/local/report_time_filter.php` | Limiti data, parsing strutturato/legacy e controlli durata accessibili per i report docente. |
 | `classes/local/report_timeline_view.php` | Presentazione di intervalli, grafici, legenda e cluster reazioni Analytics docente. |
 | `classes/local/report_view.php` | Controlli condivisi per metodologia, avvisi privacy e download Analytics docente. |
 | `classes/local/resume_storage.php` | Identità di ripresa browser per utente, attività e sorgente. |
 | `classes/local/teacher_analytics.php` | Servizio di dominio `teacher_analytics` riusabile da pagine, report o servizi. |
+| `classes/local/teacher_content.php` | Teacher editor files and content visibility. |
 | `classes/local/timed_text.php` | Risolve file WebVTT canonici di trascrizione/capitoli e fallback sottotitoli legacy espliciti. |
 | `classes/local/tracker.php` | Servizio di dominio `tracker` riusabile da pagine, report o servizi. |
 | `classes/local/video_source_policy.php` | Impone la disponibilità delle sorgenti del sito, filtra le scelte e conta le attività senza richieste ai fornitori. |
@@ -315,6 +318,7 @@ Voci: **444** — 435 file distribuiti e nove solo repository. L'albero completo
 | `docs/it/46_RELEASE_1_8_0.md` | Ambito della release 1.8.0, aggiornamento e provenienza delle verifiche. |
 | `environment.xml` | Requisiti di ambiente verificati da Moodle. |
 | `forum_post.php` | Composer Forum temporizzato; la memorizzazione finale è delegata a mod_forum. |
+| `includes/acknowledgement.php` | Learner acknowledgement at the configured position. |
 | `index.php` | Indice delle attività del corso. |
 | `lang/de/videotrack.php` | Language pack `de`; chiavi e placeholder devono corrispondere all’inglese. |
 | `lang/en/videotrack.php` | Language pack `en`; chiavi e placeholder devono corrispondere all’inglese. |
@@ -440,6 +444,7 @@ Voci: **444** — 435 file distribuiti e nove solo repository. L'albero completo
 | `tests/save_reaction_test.php` | Contratti sorgente per finestre duplicati, limite tra sessioni, lock, delega al collaboratore, mapping stabile della risposta e ordine pre/post-insert. |
 | `tests/security_followup_test.php` | Regressioni native su accessi, cancellazione, ripresa, POST, completamento e HTML. |
 | `tests/security_hardening_test.php` | Regressioni native su permessi, privacy delle coorti, voti, HTML, lifecycle e rollback. |
+| `tests/seek_progress_test.js` | Verifiche Node di regressione per l’avanzamento durante gli spostamenti consentiti. |
 | `tests/student_view_contract_test.php` | Contratto statico della vista learner per le sezioni personali native. |
 | `tests/teacher_analytics_test.php` | Copertura PHPUnit per teacher analytics test. |
 | `tests/timed_text_test.php` | Copertura PHPUnit per validazione VTT, aree File API canoniche e precedenza del fallback legacy. |

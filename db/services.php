@@ -36,6 +36,16 @@ $functions = [
         'capabilities' => 'mod/videotrack:participate',
     ],
 
+    'mod_videotrack_report_heartbeat_delivery_failure' => [
+        'classname' => 'mod_videotrack\\external\\report_heartbeat_delivery_failure',
+        'methodname' => 'execute',
+        'description' => 'Log a delayed browser diagnostic for a heartbeat delivery failure.',
+        'type' => 'write',
+        'ajax' => true,
+        'loginrequired' => true,
+        'capabilities' => 'mod/videotrack:participate',
+    ],
+
     'mod_videotrack_start_playback' => [
         'classname' => 'mod_videotrack\\external\\start_playback',
         'methodname' => 'execute',

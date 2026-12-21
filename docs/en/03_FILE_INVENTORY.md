@@ -1,11 +1,8 @@
 # Distributed file inventory
 
-This inventory is generated against the VideoTrack 1.8.3 repository tree. It lists
+This inventory is generated against the VideoTrack 1.8.5 repository tree. It lists
 sources, assets, tests and selected release guides, including nine repository-only
 CI/tooling files. Canonical JavaScript is in `amd/src`; `amd/build` is generated.
-
-Entries: **444** — 435 distributed files and nine repository-only files. The complete
-tree has 536 repository files / 507 distributed files, including all documentation.
 
 | File | Responsibility |
 |---|---|
@@ -184,6 +181,7 @@ tree has 536 repository files / 507 distributed files, including all documentati
 | `classes/event/reaction_deleted.php` | Fired when a student soft-deletes one of their own reaction events. |
 | `classes/event/reaction_saved.php` | Fired when a student submits a reaction while watching the video. |
 | `classes/event/report_exported.php` | Fired when a teacher exports a VideoTrack report. |
+| `classes/event/playback_transition.php` | Logs playback starts and pause requests with rejected viewing segments. |
 | `classes/event/segment_saved.php` | Fired when a student's viewing segment is saved to the database. Logged on heartbeat, pause, seek, tab-change and page-hide. |
 | `classes/event/student_progress_reset.php` | Fired when a teacher resets a student's VideoTrack data for an activity. |
 | `classes/external/delete_bookmark.php` | Soft-deletes a private bookmark owned by the current user. |
@@ -251,11 +249,13 @@ tree has 536 repository files / 507 distributed files, including all documentati
 | `classes/local/report_integrity_view.php` | Privacy-safe enabled, disabled and control-only integrity presentation states. |
 | `classes/local/report_summary_view.php` | Privacy-safe reaction, bookmark and acknowledgement presentation summaries. |
 | `classes/local/report_support.php` | Teacher-report presentation, option, highlight and reaction-clustering support. |
+| `classes/local/report_table_sort.php` | Sortable teacher report table headers and rows. |
 | `classes/local/report_time_filter.php` | Date boundaries, structured/legacy request parsing and accessible duration controls for teacher reports. |
 | `classes/local/report_timeline_view.php` | Teacher Analytics interval, chart, legend and reaction-cluster presentation. |
 | `classes/local/report_view.php` | Shared teacher Analytics methodology, privacy-warning and download controls. |
 | `classes/local/resume_storage.php` | Scoped browser resume identity. |
 | `classes/local/teacher_analytics.php` | Cross-course, capability-safe dashboard aggregation for report viewers. |
+| `classes/local/teacher_content.php` | Teacher editor files and content visibility. |
 | `classes/local/timed_text.php` | Resolves canonical WebVTT transcript/chapter files and explicit legacy subtitle fallbacks. |
 | `classes/local/tracker.php` | Tracking and completion helper methods for VideoTrack. |
 | `classes/local/video_source_policy.php` | Enforces site source availability, filters form choices and counts affected activities without provider requests. |
@@ -315,6 +315,7 @@ tree has 536 repository files / 507 distributed files, including all documentati
 | `docs/it/46_RELEASE_1_8_0.md` | Dated 1.8.0 release scope, upgrade guidance and validation provenance. |
 | `environment.xml` | Environment requirements checked by Moodle. |
 | `forum_post.php` | Timestamped Forum composer bridge; delegates final storage to mod_forum. |
+| `includes/acknowledgement.php` | Learner acknowledgement at the configured position. |
 | `index.php` | Course activity index page. |
 | `lang/de/videotrack.php` | Language pack `de`; key set and placeholders must match English. |
 | `lang/en/videotrack.php` | Language pack `en`; key set and placeholders must match English. |
@@ -440,6 +441,7 @@ tree has 536 repository files / 507 distributed files, including all documentati
 | `tests/save_reaction_test.php` | Source contracts for reaction duplicate windows, cross-session limiting, locking, collaborator delegation, stable response mapping and complete pre/post-insert ordering. |
 | `tests/security_followup_test.php` | Native access, erasure, resume, POST, completion and HTML regressions. |
 | `tests/security_hardening_test.php` | Native authorisation, cohort privacy, grade clearing, HTML, lifecycle and rollback regressions. |
+| `tests/seek_progress_test.js` | Node regression checks for preserving progress during permitted seeks. |
 | `tests/student_view_contract_test.php` | Static learner-view contract for native personal disclosure sections. |
 | `tests/teacher_analytics_test.php` | PHPUnit coverage for teacher analytics test. |
 | `tests/timed_text_test.php` | PHPUnit coverage for VTT validation, canonical File API areas and legacy fallback precedence. |

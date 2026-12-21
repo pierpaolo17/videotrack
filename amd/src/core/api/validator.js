@@ -38,6 +38,7 @@ define([], function() {
         mod_videotrack_save_integrity_event: true,
         mod_videotrack_start_playback: true,
         mod_videotrack_save_segment: true,
+        mod_videotrack_report_heartbeat_delivery_failure: true,
         mod_videotrack_save_reaction: true,
         mod_videotrack_delete_reaction: true,
         mod_videotrack_save_note: true,
