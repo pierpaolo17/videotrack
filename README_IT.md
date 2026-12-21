@@ -6,7 +6,7 @@ VideoTrack è un modulo attività Moodle per video HTML5/caricati, YouTube e Vim
 visione validato dal server, strumenti di studio, completamento personalizzato, gradebook e report attenti
 alla privacy.
 
-Release corrente documentata da questo albero: **1.8.3**. Rami Moodle supportati: **5.0–5.3**.
+Release corrente documentata da questo albero: **1.8.5**. Rami Moodle supportati: **5.0–5.3**.
 
 - Panoramica inglese: [`README.md`](README.md)
 - Guida italiana completa: [`docs/it/funzionalita.md`](docs/it/funzionalita.md)
@@ -18,6 +18,12 @@ Release corrente documentata da questo albero: **1.8.3**. Rami Moodle supportati
 È possibile preparare riferimenti Microsoft facoltativi nelle impostazioni e conservarli
 nel backup corso senza associazioni OAuth locali. La riproduzione Microsoft tracciata
 attende le prove reali HTTPS/account. Vedere la [guida riferimenti](docs/it/41_MICROSOFT_ACTIVITY_REFERENCES.md).
+
+## Riproduzione in caso di interruzione del collegamento con Moodle
+
+Durante una sessione di visione già avviata, il browser conserva localmente le richieste da inviare. Se manca la conferma di un heartbeat, il video può proseguire per un breve intervallo prima della pausa. Il player riprova ogni cinque secondi. Dopo la conferma di Moodle, la riproduzione può riprendere automaticamente quando la finestra del video è attiva. Se il browser impedisce la ripartenza automatica, premi Play. Un segmento respinto da Moodle non viene conteggiato.
+
+Nei log di riproduzione, S1, S2, … identificano le sessioni di accesso dello studente. T1, T2, … distinguono le schede della stessa sessione, comprese quelle aperte in un’altra finestra.
 
 ## Mappa delle funzionalità
 

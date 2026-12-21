@@ -23,7 +23,7 @@ Feature: Student personal history uses compact collapsible sections
     And I am on "Course 1" course homepage
     When I click on "Video 1" "link"
     Then "#videotrack-interval-bar ~ #videotrack-progress-summary" "css_element" should exist
-    And "#videotrack-progress-summary ~ #videotrack-reactions" "css_element" should exist
+    And "#videotrack-reactions ~ #videotrack-interval-bar" "css_element" should exist
     And "#videotrack-reactions .videotrack-reaction-btn" "css_element" should exist
     And "#videotrack-note-composer #videotrack-note-input" "css_element" should exist
     And ".videotrack-student-section-notes #videotrack-note-input" "css_element" should not exist

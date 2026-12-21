@@ -362,14 +362,16 @@ try {
                 );
                 $expected = $proof['snapshot'];
                 $row = &$expected['tables']['videotrack'][0];
-                foreach (['randompauseminseconds', 'randompausemaxseconds'] as $field) {
-                    if (!array_key_exists($field, $row)) {
-                        $row[$field] = '0';
-                    }
-                }
-                if (!array_key_exists('microsoftreference', $row)) {
-                    $row['microsoftreference'] = null;
-                }
+                // Add only migration defaults for columns absent from the source snapshot.
+                $row += [
+                    'randompauseminseconds' => '0',
+                    'randompausemaxseconds' => '0',
+                    'microsoftreference' => null,
+                    'ackposition' => '0',
+                    'teachervisibility' => '0',
+                    'teachercontent' => null,
+                    'teachercontentformat' => '1',
+                ];
                 ksort($row);
                 unset($row);
                 $actual = videotrack_ci_snapshot($proof);

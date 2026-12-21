@@ -75,16 +75,17 @@ final class student_view_contract_test extends advanced_testcase {
         $markers = [
             "'videotrack-player-notice videotrack-inline-notice alert alert-info'",
             "start_div('videotrack-player-wrap'",
+            "start_div('videotrack-reactions mt-3'",
             "'id'         => 'videotrack-interval-bar'",
             "'id' => 'videotrack-progress-summary'",
-            "start_div('videotrack-reactions mt-3'",
             "'id' => 'videotrack-reactions-list-section'",
             "'id' => 'videotrack-note-composer'",
             "'id' => 'videotrack-notes-panel'",
             "'id' => 'videotrack-bookmark-composer'",
             "'id' => 'videotrack-bookmarks-panel'",
             "'id' => 'videotrack-forum-action'",
-            "'class' => 'videotrack-acknowledgement mt-4 mb-2'",
+            'if (empty($videotrack->ackposition))',
+            "get_string('backtocourse', 'mod_videotrack')",
         ];
         $positions = [];
         foreach ($markers as $marker) {

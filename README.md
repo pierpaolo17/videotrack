@@ -6,7 +6,7 @@ VideoTrack is a Moodle activity module for HTML5/uploaded, YouTube and Vimeo vid
 server-validated watched progress, study interactions, custom completion, gradebook integration and
 privacy-aware reporting.
 
-Current release documented by this tree: **1.8.3**. Supported Moodle branches: **5.0–5.3**.
+Current release documented by this tree: **1.8.5**. Supported Moodle branches: **5.0–5.3**.
 
 - Italian overview: [`README_IT.md`](README_IT.md)
 - Complete English guide: [`docs/en/funzionalita.md`](docs/en/funzionalita.md)
@@ -18,6 +18,12 @@ Current release documented by this tree: **1.8.3**. Supported Moodle branches: *
 Optional Microsoft resource references can now be prepared in activity settings and
 carried through course backup without local OAuth bindings. Microsoft tracked playback
 awaits live HTTPS/account validation. See the [reference guide](docs/en/41_MICROSOFT_ACTIVITY_REFERENCES.md).
+
+## Playback during a Moodle connection loss
+
+While a tracking window is open, the browser queues the original requests locally. An unconfirmed heartbeat allows a short grace period before playback pauses. The player retries every five seconds. After confirmation, active playback can resume automatically when the video window has focus. If the browser prevents autoplay, press Play. A segment rejected by Moodle earns no credit.
+
+In playback logs, S1, S2, … identify Moodle login sessions for the learner. T1, T2, … identify tabs within a session. A tab opened in another window also receives a tab label.
 
 ## Feature map
 

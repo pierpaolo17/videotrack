@@ -1,4 +1,4 @@
-%% VideoTrack 1.8.3 / 2026121100 / XMLDB 2026112401
+%% VideoTrack 1.8.5 / 2026121900 / XMLDB 2026121101
 %% FK = stable XMLDB foreign key metadata; REF(C) = conditional application reference.
 %% Moodle generates backing indexes for XMLDB foreign keys but no physical database constraints.
 erDiagram
@@ -57,6 +57,10 @@ erDiagram
         decimal durationseconds
         int randompauseminseconds "0=automatic; otherwise 60..7200 seconds"
         int randompausemaxseconds "0=automatic; otherwise 60..7200 seconds"
+        int ackposition "default 0"
+        int teachervisibility "default 0"
+        text teachercontent "nullable"
+        int teachercontentformat "default 1"
         int completionpercent
         string completionlogic
         int grade

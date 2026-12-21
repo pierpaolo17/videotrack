@@ -1,5 +1,9 @@
 # Documentation audit — 1.8.3 / 2026-12-11
 
+VideoTrack **1.8.5** (`2026121900`). Playback recovery after a network interruption.
+
+VideoTrack 1.8.4 (2026121500) adds playback settings, teacher content and acknowledgement placement, plus tracking, report and seek updates.
+
 VideoTrack **1.8.3** (`2026121100`). Strict focus handling and end-gated acknowledgement are described in [the changelog](../../CHANGELOG.md).
 
 ## Documentation audit — 1.8.0 / 2026-11-30

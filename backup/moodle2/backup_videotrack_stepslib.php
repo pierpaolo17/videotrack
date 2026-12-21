@@ -73,6 +73,7 @@ class backup_videotrack_activity_structure_step extends backup_activity_structur
             'showtranscript', 'showchapters', 'studentnotesenabled', 'bookmarksenabled',
             'integrityindicatorsenabled', 'pauseonfocusloss', 'preventpictureinpicture', 'randomfocuspauses',
             'randompauseminseconds', 'randompausemaxseconds',
+            'ackposition', 'teachervisibility', 'teachercontent', 'teachercontentformat',
             'acknowledgementenabled', 'acknowledgementtext', 'acknowledgementformat',
             'acknowledgementtiming', 'completionacknowledgement',
             'forumpostingenabled', 'linkedforumid',
@@ -244,6 +245,7 @@ class backup_videotrack_activity_structure_step extends backup_activity_structur
      */
     private function annotate_files(backup_nested_element $videotrack, backup_nested_element $reaction): void {
         $videotrack->annotate_files('mod_videotrack', 'intro', null);
+        $videotrack->annotate_files('mod_videotrack', 'teachercontent', null);
         $videotrack->annotate_files('mod_videotrack', 'videocontent', null);
         $videotrack->annotate_files('mod_videotrack', 'subtitles', null);
         $videotrack->annotate_files('mod_videotrack', 'transcripts', null);
