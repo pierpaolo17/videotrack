@@ -2,6 +2,7 @@
 
 ## 1.8.5 - 2026-12-18
 
+- Check historical upgrades against the four activity-field defaults introduced in the December migration.
 - Refresh 17 AMD modules and their source maps from the native Moodle build.
 - Complete playback-origin API documentation and resolve playback diagnostics coding-standard findings.
 
