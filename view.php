@@ -221,10 +221,15 @@ if (!empty($videotrack->forumpostingenabled)) {
     }
 }
 
-$deliverymedia = $islearner ? \mod_videotrack\local\analytics_scope::technical_identity($videotrack, (int)$cm->id) : null;
+$deliverymedia = $islearner
+    ? \mod_videotrack\local\analytics_scope::technical_identity($videotrack, (int)$cm->id)
+    : null;
 $playerconfig = [
     'deliverykey' => $deliverymedia ? \mod_videotrack\local\resume_storage::key(
-        (int)$USER->id, (int)$cm->id, $source, $deliverymedia['key']
+        (int)$USER->id,
+        (int)$cm->id,
+        $source,
+        $deliverymedia['key']
     ) : '',
     'cmid'                   => (int)$cm->id,
     'videoid'                => $videotrack->videoid,
