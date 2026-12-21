@@ -41,3 +41,5 @@ This page is a navigation map. Use the linked documents and source files for the
 
 See [`02_ARCHITECTURE.md`](02_ARCHITECTURE.md), [`06_RUNTIME_FLOWS.md`](06_RUNTIME_FLOWS.md) and the
 [database/ER reference](../VIDEOTRACK_DB_ER_SCHEMA.md).
+
+The activity table stores the acknowledgement position and the visibility, text and format of teacher content. [ER diagram](../VIDEOTRACK_DB_ER_SCHEMA.svg).
