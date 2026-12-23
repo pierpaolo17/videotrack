@@ -1,6 +1,6 @@
 # Documentation audit — 1.8.3 / 2026-12-11
 
-VideoTrack **1.8.5** (`2026122300`). Playback recovery after a network interruption.
+VideoTrack **1.8.5** (`2026122301`). Playback recovery after a network interruption.
 
 VideoTrack 1.8.4 (2026121500) adds playback settings, teacher content and acknowledgement placement, plus tracking, report and seek updates.
 
