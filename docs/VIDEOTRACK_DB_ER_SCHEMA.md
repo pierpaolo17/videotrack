@@ -1,6 +1,6 @@
 # VideoTrack database and Entity–Relationship reference
 
-- **Current tree / albero corrente:** VideoTrack 1.8.5 / 2026121900
+- **Current tree / albero corrente:** VideoTrack 1.8.5 / 2026122300
 - **XMLDB source / sorgente XMLDB:** `db/install.xml` (`2026121101`)
 - **Supported Moodle / Moodle supportato:** 5.0–5.3
 

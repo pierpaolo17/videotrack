@@ -1,6 +1,6 @@
 # Audit documentazione — 1.8.3 / 2026-12-11
 
-VideoTrack **1.8.5** (`2026121900`). Recupero dei segmenti in caso di interruzione della rete.
+VideoTrack **1.8.5** (`2026122300`). Recupero dei segmenti in caso di interruzione della rete.
 
 VideoTrack 1.8.4 (2026121500) aggiunge le impostazioni del player, il contenuto del docente e la posizione della presa visione, oltre agli aggiornamenti del tracciamento, dei report e della navigazione.
 

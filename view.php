@@ -478,7 +478,9 @@ echo html_writer::tag(
         'id' => $playerconfigid,
     ]
 );
-echo $OUTPUT->heading(format_string($videotrack->name, true, ['context' => $context]));
+if ($distractionfree) {
+    echo $OUTPUT->heading(format_string($videotrack->name, true, ['context' => $context]));
+}
 
 // SEC-5: the grade block must be rendered after OUTPUT->header() to respect the Moodle layout.
 // Report access is independent from participation: dual-role learners still see their own grade.
@@ -670,6 +672,7 @@ if ($posterurl) {
     echo html_writer::end_div();
 }
 echo html_writer::end_div(); // Videotrack-player-wrap.
+echo html_writer::div('', 'alert alert-warning videotrack-delivery-notice', ['role' => 'status', 'hidden' => 'hidden']);
 
 if (!empty($videotrack->ackposition)) {
     require(__DIR__ . '/includes/acknowledgement.php');

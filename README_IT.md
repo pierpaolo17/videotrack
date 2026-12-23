@@ -239,3 +239,7 @@ richiudibili al banner privacy. Video e strumenti mantengono la larghezza config
 [Verifica amministrativa del riferimento Microsoft salvato](docs/it/45_MICROSOFT_ACTIVITY_CHECK.md).
 
 Release **1.8.0**, 30 novembre 2026: [note di rilascio e aggiornamento](docs/it/46_RELEASE_1_8_0.md).
+
+Il messaggio di rete compare sotto il video. Gli intervalli pendenti sono provvisori fino alla conferma di Moodle. Il log distingue il guasto nel browser dalla registrazione su Moodle, entrambi nel fuso orario di chi consulta il log.
+
+Verifica futura: caratterizzare il dispositivo indicato nella prova a due schermi (https://amzn.eu/d/07siyWE2) e registrare gli eventi di focus e visibilità osservati dal browser.

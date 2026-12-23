@@ -239,3 +239,7 @@ and full content width, while media and study tools retain their configured widt
 [Administrator check of the saved Microsoft activity reference](docs/en/45_MICROSOFT_ACTIVITY_CHECK.md).
 
 Release **1.8.0**, 30 November 2026: [release and upgrade notes](docs/en/46_RELEASE_1_8_0.md).
+
+The network notice appears below the video. Queued viewing intervals remain provisional until Moodle confirms them. The diagnostic shows browser failure time and Moodle log time in the viewer’s timezone.
+
+Follow-up: verify browser focus and visibility events with the display device reported during the two-screen test (https://amzn.eu/d/07siyWE2).
